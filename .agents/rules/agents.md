@@ -34,7 +34,7 @@ Reading documentation or discussing architecture does not authorize code changes
 >  **Load and follow**: [Operator index](../standard-index.md)
 
 ### Mode 2: Engineer / Developer (Coding & Maintenance)
-> **Trigger**: User asks to add features, fix bugs, change project files, adjust Bridge protocols, run test suites, or review the project's technical architecture.
+> **Trigger**: User asks to add features, fix bugs, change project files, adjust Bridge protocols, run test suites, review technical architecture, or use development services such as repositories, merge requests, and CI pipelines.
 >  **Load and follow**: [Developer index](../dev-index.md)
 
 ### Mode 3: Redmine / Project & Issue Operations

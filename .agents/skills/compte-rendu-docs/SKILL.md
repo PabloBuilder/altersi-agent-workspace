@@ -14,16 +14,17 @@ Produire un texte directement réutilisable dans un ticket, un document ou un me
 
 - Un titre : « Procédure de [opération métier] pour le ticket #[ticket] », sans numéro de ticket s'il n'est pas connu.
 - En général 5 à 8 paragraphes courts, adaptés à la complexité réelle, environ 250 à 400 mots au maximum sauf demande contraire.
-- Français naturel, professionnel et accessible, proche du langage de l'utilisateur.
+- Français naturel, professionnel et accessible, proche du langage de l'utilisateur. Privilégier un ton simple et fluide, sans tournures mécaniques ni jargon inutile.
+- Employer des guillemets droits doubles (" ") plutôt que les guillemets français (« »), y compris autour des noms de fichiers et des libellés.
 - Narration chronologique au passé composé avec « on » : « On a commencé par… », « On a ensuite… », « Une fois… », « Pour contrôler le résultat… ».
 - Le compte rendu est rédigé du point de vue de l'utilisateur : désigner ses actions par « on », jamais par son prénom à la troisième personne, sauf demande explicite. Préserver la distinction entre ses déclarations et les contrôles indépendants sans le nommer, et ne pas inventer de résultats.
-- Un paragraphe par phase. Pas de tableaux, listes de champs exhaustives, emojis ou introduction conversationnelle. Dans Google Docs, les phases peuvent être numérotées comme dans le modèle de référence.
+- Un paragraphe par phase. Pas de tableaux, listes de champs exhaustives, emojis ou introduction conversationnelle. Dans Google Docs, les phases peuvent être numérotées comme dans le modèle de référence. Adapter librement le nombre de points au travail réel : ne pas se limiter à celui du modèle. Détailler les étapes de traitement quand cela aide à comprendre les données, les règles appliquées et les contrôles.
 - Nommer les objets métier et donner les références exactes utiles lorsqu'elles sont connues : identifiants, noms, valeurs et environnement. Expliquer simplement les rapprochements et règles ; éviter le jargon et le code.
 - Ne pas mentionner l'API, Agentic Axelor ou les moyens techniques de vérification si l'utilisateur ne le souhaite pas. Ne pas pour autant attribuer un contrôle à l'interface ou à une personne sans preuve ; conserver les limites du résultat.
 - Dans le chat, employer du texte brut sans gras, italique ou formatage Markdown. Dans Google Docs, appliquer la mise en forme du modèle de référence, y compris son titre et ses points numérotés.
 - Ne jamais utiliser le tiret cadratin « — » dans le texte ou le titre. Préférer une phrase, une virgule ou deux points.
 - Ne pas raconter tous les essais infructueux. Mentionner une difficulté seulement si elle explique la méthode finale, une limite ou un risque restant ; respecter les éléments que l'utilisateur ne souhaite pas communiquer.
-- Placer chaque question, réserve ou suggestion dans le paragraphe correspondant, plutôt que de la répéter automatiquement en conclusion. Terminer naturellement et brièvement, sans formules mécaniques, tout en respectant le niveau de validation établi.
+- Placer chaque question, réserve, résultat ou niveau de validation dans le paragraphe correspondant. Ne pas ajouter de ligne ou paragraphe de conclusion qui répète les points déjà exposés ; terminer après le dernier fait utile.
 
 ### Ordre narratif attendu
 
@@ -33,7 +34,7 @@ Produire un texte directement réutilisable dans un ticket, un document ou un me
 4. **Préparation de l'import** : résultats figés en valeurs, fichier final, identifiant de rapprochement et mécanisme d'import retenu.
 5. **Test et exécution** : environnement exact, test limité, puis lot complet uniquement s'il a réellement été exécuté.
 6. **Contrôle du résultat** : source des valeurs attendues, comparaison avec les données après traitement, champs vérifiés, volumes, anomalies et cas restants.
-7. **Conclusion** : niveau de validation strictement établi et environnement concerné.
+Le niveau de validation et l'environnement sont précisés dans les étapes pertinentes, sans conclusion répétitive.
 
 Fusionner les phases courtes ; omettre celles qui ne s'appliquent pas. Ne jamais inventer une étape pour remplir la structure.
 
@@ -55,7 +56,7 @@ Fusionner les phases courtes ; omettre celles qui ne s'appliquent pas. Ne jamais
 
 ## Formulations de validation
 
-Choisir la conclusion correspondant aux preuves :
+Exprimer le niveau de validation correspondant aux preuves dans le paragraphe pertinent, sans ajouter de conclusion redondante :
 
 - Préparation seule : « Le fichier de correction est prêt ; l'import et le contrôle du résultat restent à réaliser. »
 - Test limité : « Ce test confirme le fonctionnement de la mise à jour sur ce cas. Le lot complet reste à importer et à contrôler. »
@@ -80,8 +81,6 @@ Utiliser cette trame comme guide, sans conserver les crochets ni ajouter de fait
 > On a testé [méthode] sur [périmètre] dans [environnement]. [Résultat vérifié.] [Import complet, seulement si exécuté.]
 >
 > Pour contrôler le résultat, on a comparé [référence attendue] avec [données après traitement]. [Volumes, champs vérifiés et résultats exacts.]
->
-> [Conclusion proportionnée aux preuves.]
 
 ## Livraison et mises à jour
 
@@ -89,7 +88,7 @@ Utiliser cette trame comme guide, sans conserver les crochets ni ajouter de fait
 - Avant création, consulter [l'index de navigation Drive des projets](../../knowledge/drive-projets-index.md) pour rechercher le projet et choisir la zone selon l'intervention. Réutiliser un dossier de ticket adapté ou créer, si nécessaire et autorisé, un sous-dossier au nom explicite ; copier le modèle directement dans la destination retenue. Vérifier les accès hérités et le résultat, puis indiquer le chemin et le lien. Ne pas demander systématiquement le classement quand les éléments suffisent ; ne pas deviner si le projet ou la destination reste impossible à établir, et respecter les confirmations requises pour les permissions.
 - Utiliser comme modèle visuel le document https://docs.google.com/document/d/1oSDzf1d11ob3OtbxnsFJ7ny51ioAfwYBxF0V_pYFbEQ/edit : reproduire exactement la police, les tailles, le style du titre, les espacements et la numérotation des étapes. Inspecter le modèle ; si possible en créer une copie, puis remplacer entièrement son contenu par le nouveau compte rendu en préservant les styles. Adapter le nombre de points aux faits et vérifier qu'aucun texte du modèle ne subsiste par erreur. Ne jamais modifier le document modèle.
 - Rendre le document accessible et modifiable par le domaine de l'entreprise alter-si.fr uniquement, jamais par toute personne disposant du lien. Vérifier les permissions existantes, demander la confirmation requise avant de les modifier, puis vérifier l'accès et le contenu. Si le partage ou la création échoue, signaler précisément le résultat partiel.
-- Après création ou mise à jour, inspecter la structure des paragraphes et relire le contenu. Vérifier que la numérotation est continue, qu'aucun élément de liste vide ne subsiste et que tous les points ont une séparation visuelle régulière, équivalente à un saut de ligne, sauf préférence contraire de l'utilisateur. Ne pas se fier uniquement à l'export Markdown, qui peut masquer les paragraphes vides et les écarts d'espacement.
+- Après création ou mise à jour, inspecter la structure des paragraphes et relire le contenu. Vérifier que la numérotation est continue, qu'aucun élément de liste vide ne subsiste et que tous les points ont une séparation visuelle régulière, équivalente à un saut de ligne, sauf préférence contraire de l'utilisateur. Supprimer les paragraphes vides irréguliers entre les points et appliquer un espacement uniforme aux paragraphes de la liste. Ne pas se fier uniquement à l'export Markdown, qui peut masquer les paragraphes vides et les écarts d'espacement.
 - Lors du remplacement de texte dans une liste numérotée, éviter les doubles retours à la ligne qui créent des paragraphes numérotés vides. Séparer les points par des paragraphes non vides et régler uniformément l'espace vertical entre eux, sans insérer d'éléments de liste vides. Dans Google Docs, un espacement de paragraphe peut être réduit entre éléments de liste : si nécessaire, utiliser le mode `NEVER_COLLAPSE` en plus de l'espacement. Vérifier le rendu visuel lorsque possible, ou demander confirmation à l'utilisateur ; un succès de l'API ou un export Markdown ne prouvent pas que l'espace est visible. Si nécessaire, supprimer les paragraphes vides concernés et relire la numérotation et la structure après correction, sans modifier le texte.
-- Si l'utilisateur demande une mise à jour, conserver le style, corriger les faits obsolètes et ajuster la conclusion aux nouvelles preuves.
+- Si l'utilisateur demande une mise à jour, conserver le style, corriger les faits obsolètes et ajuster le niveau de validation aux nouvelles preuves, sans ajouter de conclusion redondante.
 - Ne pas publier automatiquement dans Redmine ou un autre service, ni créer de walkthrough ou de fichier walkthrough.md.

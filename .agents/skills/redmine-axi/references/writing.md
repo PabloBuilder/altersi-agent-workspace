@@ -7,8 +7,9 @@ Regles strictes pour les ecritures dans Redmine :
 3. Appliquer uniquement les modifications demandees.
 
 ```bash
-# Ajouter une note / commentaire
+# Ajouter une note / commentaire (public ou prive)
 node scripts/redmine-axi.cjs issue update <id> --notes "Texte du commentaire"
+node scripts/redmine-axi.cjs issue update <id> --notes "Texte du commentaire" --private
 
 # Changer le statut
 node scripts/redmine-axi.cjs issue update <id> --status <status_id>

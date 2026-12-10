@@ -13,6 +13,7 @@ Rédiger un message directement réutilisable dans un ticket ou un échange prof
 ## Style
 
 - Français professionnel, simple et naturel.
+- Employer des guillemets droits doubles (" ") plutôt que les guillemets français (« »), y compris autour des libellés, noms et citations.
 - Pour les environnements, utiliser « prod » et « pprod » plutôt que « production » et « préproduction », sauf si une citation ou une dénomination exacte doit être conservée.
 - Tutoiement par défaut, sauf demande explicite de vouvoiement ou contexte l'imposant.
 - Répondre à la personne à l'origine de la demande ou de la dernière intervention pertinente dans le ticket ; si l'identité du destinataire est ambiguë, demander une précision plutôt que la deviner. Lire le ticket et son historique si nécessaire.

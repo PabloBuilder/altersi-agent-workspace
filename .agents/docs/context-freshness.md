@@ -15,6 +15,8 @@ Paths below are repository-relative, explicit files; do not replace them with re
 | `.agents/n8n-index.md` | `.agents/knowledge/n8n-axi/index.md`, `.agents/knowledge/n8n-axi/references/axelor-nodes.md`, `.agents/docs/n8n-axelor-engineering.md` | `5279081` | `reviewed-clean` |
 | `.agents/missions/cdp-ticket-writer/SKILL.md` | `.agents/rules/agents.md`, `.agents/missions/cdp-ticket-writer/assets/template-ticket.md`, `.agents/missions/cdp-ticket-writer/references/qualification-guide.md`, `.agents/missions/cdp-ticket-writer/references/mermaid-rules.md`, `.agents/Axelor-index.md`, `.agents/standard-index.md`, `.agents/redmine-index.md`, `.agents/google-workspace-index.md` | `5279081` | `reviewed-clean` |
 | `.agents/missions-index.md` | `.agents/rules/agents.md`, `.agents/missions/cdp-ticket-writer/SKILL.md` | `5279081` | `reviewed-clean` |
+| `.agents/skills/project-context-architecture/SKILL.md` | `.agents/skills/project-context-architecture/references/bootstrap.md`, `.agents/skills/project-context-architecture/references/update.md`, `.agents/skills/context-architecture-maintainer/SKILL.md` | — | `pending-local-changes` |
+| `.agents/skills/classeur-traitement-export/SKILL.md` | `.agents/skills/xlsx/SKILL.md`, `.agents/standard-index.md`, `.agents/skills/axelor-xml-data-import/SKILL.md` | — | `pending-local-changes` |
 | `.agents/knowledge/task-memory-contract.md` | `.agents/skills/project-retrospective/assets/03_task_memory.md`, `.agents/skills/project-retrospective/SKILL.md`, `.agents/skills/contexte-ticket/SKILL.md` | `5279081` | `reviewed-clean` |
 
 ## Review States

@@ -38,16 +38,20 @@ The template combines warm light surfaces, high-contrast dark teal/burgundy text
 
 | Extracted asset | Content and use |
 |---|---|
-| `assets/image1.png` | Overlapping teal and pale gold organic shapes. |
-| `assets/image2.png`, `assets/image6.png` | Burgundy organic shapes. |
+| `assets/image1.png` | Overlapping teal and pale gold organic shapes. Essential background corner anchor. |
+| `assets/image2.png`, `assets/image6.png` | Burgundy organic shapes. Ideal for security/warning accents in slide corners. |
 | `assets/image3.png` | Deep teal organic shape. |
-| `assets/image4.png` | Black ALTER SI wordmark; preserve proportions, clear space and contrast. |
-| `assets/icon assets/image5.png` | White dimensional speech bubble; secondary, use sparingly. |
-| `assets/image7.png` | Pale gold organic shape. |
-| `assets/icon assets/image8.png` | White paper plane illustration; secondary, use sparingly. |
+| `assets/image4.png` | Black ALTER SI wordmark; place top-right on every content slide at `(8.15, 0.38, 1.40, 0.26)`. |
+| `assets/image7.png` | Pale gold organic shape. Excellent warm backdrop for content stacks and hero slides. |
 | `assets/image9.png`, `assets/image11.png` | Coral organic shapes. |
 | `assets/image10.png` | Mint organic shape. |
-| `assets/icon assets/image12.png`–`assets/icon assets/image21.png` | Secondary white dimensional illustrations: clipboard, plant, growth chart, light bulb, books, mug, handshake, robot, rocket and illuminated bulb, respectively; use sparingly. |
+| `assets/icon assets/image12.png` | White 3D Clipboard / Checklist: framing, audits, specifications, methodology. |
+| `assets/icon assets/image14.png` | White 3D Growth chart: performance, business impact, ROI. |
+| `assets/icon assets/image15.png` | White 3D Light bulb: ideas, business use cases, innovation. |
+| `assets/icon assets/image18.png` | White 3D Handshake: partnership, Alter-SI engagement, trusted integration. |
+| `assets/icon assets/image19.png` | White 3D Robot: AI agent, automation, intelligent assistant. |
+| `assets/icon assets/image20.png` | White 3D Rocket: deployment, fast results, execution, scaling. |
+| `assets/icon assets/image5.png`, `image8.png`, `image13.png`, `image16.png`, `image17.png`, `image21.png` | Additional 3D illustrations: speech bubble, paper plane, plant, books, mug, glowing bulb. |
 
 ## Reference slide compositions
 
@@ -63,16 +67,54 @@ The following describes the user's supplied source and screenshot, not a generic
 
 The supplied screenshot is a visual reference for composition, not proof of font fidelity in every environment. In particular, visible text rendering can differ when fonts are substituted. Reproduce the actual source geometry and inspect rendering on the target system.
 
-## Creative content slides
+## Creative content slides & Anti-Monotony Rule
 
-The user approved `Work_data/Quintessence-risques-IA-MCP-nouveau.pptx` as a stylistic direction: a concise, varied and editable presentation grounded in the Alter-SI template. It is a workspace reference, not a replacement for the canonical template or a visually verified brand specification. If available, inspect it alongside the actual template; do not copy its client-specific text or assume its rendering was verified.
+**CRITICAL ANTI-MONOTONY RULE**: Never repeat the exact same card layout across consecutive slides. Varying layouts and incorporating background assets is mandatory to maintain executive engagement and deliver high-value presentations.
 
-- Start from the real template slides and assets, then compose each slide around its message rather than repeating one text block and one decorative layout. Alternate suitable arrangements: short causal sequences, two contrasting blocks, a highlighted example, a three-step data journey, or a compact grid of takeaways.
-- Make the hierarchy immediately visible: a clear headline, a short supporting line, and a small number of distinct, readable content units. Use scale, weight, whitespace and the template palette to distinguish the main idea, explanatory detail and consequence. Avoid long uniformly styled paragraphs and crowded all-bold banners.
-- Place organic assets deliberately as part of the background composition. Vary position, size and cropping where appropriate while respecting aspect ratio, template identity and clear text areas. Do not place the same small blob in the same corner on every slide or cover content for decoration.
-- Use soft pale-gold, coral or off-white editable blocks only where they help group information. Preserve contrast and generous margins. Use illustrations sparingly and only when relevant; do not force assets onto every slide.
-- Keep page numbering and the Alter-SI wordmark consistent and legible. Tailor text to fit each slide without sacrificing key qualifications; use concrete examples and conditional wording rather than implying an unverified risk has occurred.
-- Compare the source and every output slide visually when a renderer is available. Check text wrapping, inherited indents and bullets, slide edges, logo clearance, contrast and substituted fonts. When visual verification is unavailable, disclose this limitation.
+### Mandatory Asset Integration
+1. **Background Organic Shapes (Never a bare clinical white canvas)**:
+   - Every content slide MUST integrate at least one bundled organic backdrop shape (`image1.png`, `image2.png`, `image7.png`, `image9.png`) positioned in an edge or corner (e.g. `(7.5, 3.2, 2.5, 2.3)` inches), slightly cropped by the slide boundary.
+2. **Iconic 3D White Illustrations**:
+   - The white dimensional illustrations in `assets/icon assets/` are signature brand assets. Use them prominently on key commercial, technical and conclusion slides:
+     - `image19.png` (3D Robot) for AI agent capabilities.
+     - `image12.png` (3D Clipboard) for rules, framing, and governance.
+     - `image20.png` (3D Rocket) for quick wins and immediate results.
+     - `image18.png` (3D Handshake) for partnership, trust, and Alter-SI value proposition.
+     - `image15.png` (3D Lightbulb) for business use cases and ROI.
+   - Placement pattern: Place the 3D illustration overlapping the top edge of rounded cards (as demonstrated on Slide 4 of the template), or anchored dynamically on a hero block.
+
+### Repertoire of Validated Alter-SI Compositions
+Alternate deliberately among these 5 proven patterns across a deck:
+1. **The Iconic 3D Triptych (Slide 4 of Template)**:
+   - 3 tall vertical cards side-by-side (`w=2.85`, `h=2.45`, `top=1.85`).
+   - Each card is topped with an overlapping 3D white illustration (`image12.png`, `image19.png`, `image20.png`).
+   - Corner organic shape (`image1.png`) at bottom-right.
+   - Ideal for: 3 core promises, 3 offerings, 3 strategic pillars.
+2. **Asymmetric Hero + Stack**:
+   - Left: 1 prominent Hero Card (`w=4.20`, `h=2.80`) featuring the primary value message with an embedded 3D illustration.
+   - Right: 3 stacked horizontal compact cards (`w=4.60`, `h=0.85` each) detailing supporting factors.
+   - Corner organic shape (`image7.png`).
+   - Ideal for: Deep-dive topics, Architecture, Methodology.
+3. **Contrast Split-Screen (Before/After or Incompatible Worlds)**:
+   - 2 large cards side-by-side (`w=4.40`, `h=2.75` each) with distinct border weights and colors:
+     - Left: Warning / Danger / Unframed approach (Warm off-white with Burgundy `773344` border).
+     - Right: Serenity / Alter-SI integrated approach (Warm off-white with Deep Teal `115B6C` border, accented with `image18.png` Handshake icon).
+   - Ideal for: Problem vs Solution, Commercial differentiation, Deterministic vs Probabilistic.
+4. **Linear Step Flow / Cascade (Domino Effect)**:
+   - 4 horizontal step cards (`w=2.12`, `h=2.55`) connected by directional arrows (`Right Arrow` shape).
+   - Progressive border colors showing escalation (Teal ➔ Burgundy).
+   - Ideal for: Causal chains, Process flows, Error propagation.
+5. **Security Shield / 4 Quadrants**:
+   - 2 thematic columns of paired horizontal cards (`w=4.40`, `h=1.35`), each addressing a specific layer (e.g. Tools vs Access, Permissions vs Audit).
+   - Accented with `image2.png` (Burgundy organic shape) and `image12.png` (Clipboard/Audit icon).
+
+### Card Micro-Typography & Scannability Contract
+- **Never write long continuous prose or dense text walls inside cards.**
+- Every card must follow this exact atomic anatomy:
+  1. `Category Tag`: 9pt uppercase bold in Burgundy (`773344`).
+  2. `Display Title`: 12.5-14pt in Changa One Deep Teal (`115B6C`).
+  3. `Bullets`: Maximum 2 concise bullets per card formatted as `• Bold keyword : 10-15 word punchy explanation`.
+- **Takeaway Callout Banner**: Include a rounded rectangle banner at the bottom (`top=4.50-4.55`, `w=9.10`, `h=0.72-0.75`) with a sequence arrow synthesis (`Step A ➔ Step B ➔ Outcome`).
 
 ## Composition guide
 

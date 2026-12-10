@@ -1,0 +1,49 @@
+{
+  "titre": "Couverture du cahier des charges — <client>",
+  "aos_version": "9.1.9",
+  "date": "AAAA-MM-JJ",
+  "requirements": [
+    {
+      "id": "3.1",
+      "section": "3 Exigences fonctionnelles",
+      "text": "<texte de l'exigence, tel qu'extrait>",
+      "verdict": "GO",
+      "module": "axelor-account",
+      "couvert": "Oui",
+      "explication": "<ce que fait AOS, ce qui manque>",
+      "preuves": [
+        "aos/axelor-account/9.1.9/java/com/axelor/apps/account/service/<Fichier>.java:<ligne>",
+        "https://docs.axelor.com/<page ouverte>"
+      ],
+      "confiance": "élevée",
+      "licence_enterprise": false
+    },
+    {
+      "id": "3.2",
+      "section": "3 Exigences fonctionnelles",
+      "text": "<texte>",
+      "verdict": "NO GO",
+      "module": "",
+      "couvert": "Non",
+      "explication": "<ce qui manque>",
+      "preuves": [
+        "code_search « <motif 1> » (aos 9.1.9) : aucun résultat",
+        "code_search « <motif 2> » (aos 9.1.9) : aucun résultat"
+      ],
+      "confiance": "moyenne",
+      "licence_enterprise": false
+    },
+    {
+      "id": "5.1",
+      "section": "5 Accompagnement",
+      "text": "<texte>",
+      "verdict": "Hors logiciel",
+      "module": "",
+      "couvert": "",
+      "explication": "Prestation de formation, pas une fonctionnalité du logiciel.",
+      "preuves": [],
+      "confiance": "élevée",
+      "licence_enterprise": false
+    }
+  ]
+}

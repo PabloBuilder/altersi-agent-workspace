@@ -38,12 +38,14 @@ Paths below are relative to `.agents/skills/` and end in `/SKILL.md`. The map de
 | Skill | Stated role |
 |---|---|
 | `context-architecture-maintainer` | Review conversation knowledge, place it in context, and audit selected context freshness. Uses this map to identify candidates. |
+| `project-context-architecture` | On request, bootstrap or update a technical project's semantic context graph; writes require appropriate authorization. |
 | `skill-creator` | Create, repair, restructure, and validate skills. |
 | `read-only-consultant` | Critical architectural analysis in read-only mode, without edits. |
 | `stepwise-planner` | Code-grounded implementation planning in steps. |
 | `setup-assistant` | Local installation, MCP configuration, Bridge, and extension setup. |
 | `axelor-xml-data-import` | Prepare and validate XML binding files for Axelor CSV imports. |
 | `xlsx` | Read, create, or modify local spreadsheet files. |
+| `classeur-traitement-export` | Explainable source-to-treatment-to-results workbook with fixed-value export; manual invocation or explicit user agreement only. |
 | `powerpoint` | Create and modify PowerPoint presentations. |
 | `compte-rendu-docs` | Write factual procedure or ERP intervention reports. |
 | `contexte-ticket` | Present the context, purpose, and user role for a Redmine ticket. |

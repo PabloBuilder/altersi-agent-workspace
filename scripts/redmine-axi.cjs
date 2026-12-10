@@ -71,7 +71,7 @@ function printHelp() {
 Usage:
   redmine-axi issue view <id> [--notes] [--json]
   redmine-axi issue list [--project <id|identifier>] [--assigned <me|id>] [--status <id>] [--limit <n>]
-  redmine-axi issue update <id> [--notes <texte>] [--status <id>] [--assigned <id>]
+  redmine-axi issue update <id> [--notes <texte>] [--private] [--status <id>] [--assigned <id>]
   redmine-axi project list [--limit <n>]
   redmine-axi user me
 `);
@@ -192,6 +192,7 @@ async function main() {
         const updatePayload = { issue: {} };
         for (let i = 3; i < args.length; i++) {
           if (args[i] === '--notes' && args[i+1]) updatePayload.issue.notes = args[++i];
+          if (args[i] === '--private') updatePayload.issue.private_notes = true;
           if (args[i] === '--status' && args[i+1]) updatePayload.issue.status_id = parseInt(args[++i], 10);
           if (args[i] === '--assigned' && args[i+1]) updatePayload.issue.assigned_to_id = args[++i] === 'me' ? 'me' : parseInt(args[++i], 10);
         }

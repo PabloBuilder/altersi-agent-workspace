@@ -10,7 +10,16 @@ CLI wrapper around [office-powerpoint-mcp-server](https://github.com/GongRzhe/Of
 
 ## Default design for new presentations
 
-For new presentations, read and follow [the Alter-si design system](alter-si/DESIGN.md) and its bundled template and assets by default. Reuse actual example slides and their existing objects and embedded assets, or verified matching layouts from the bundled template. When adding a logo, illustration or organic shape, use the relevant bundled asset rather than a generic or generated substitute; use the secondary illustrations in `alter-si/assets/icon assets/` sparingly, only when relevant. Starting from a blank slide and merely applying the palette, a generic theme or a logo is not an acceptable substitute. Verify the presentation visually against the source before claiming fidelity; if that is not possible, report the limitation. Use another design only when the user explicitly opts out or requests an alternative design or template. When editing an existing presentation, preserve its design unless the user requests a redesign. This route does not authorize overwriting the source template or other unrequested writes.
+For new presentations, read and follow [the Alter-si design system](alter-si/DESIGN.md) and its bundled template and assets by default. Reuse actual example slides and their existing objects and embedded assets, or verified matching layouts from the bundled template.
+
+**Key Design & Layout Rules**:
+- **Anti-Monotony Rule**: Never repeat the exact same card layout across consecutive slides. Deliberately alternate among the 5 validated compositions: *Iconic 3D Triptych* (overlapping 3D icons), *Asymmetric Hero + Stack*, *Contrast Split-Screen*, *Linear Step Flow*, and *Security Shield Quadrants*.
+- **Mandatory Organic Assets**: Never leave bare, clinical white backgrounds on content slides. Place a bundled organic shape (`image1.png`, `image7.png`, `image2.png`, `image9.png`) in an edge or corner, cropped by the slide border.
+- **Brand 3D White Illustrations**: Actively feature the official 3D dimensional illustrations (`assets/icon assets/`) on key slides: `image19.png` (Robot/AI), `image12.png` (Clipboard/Framing), `image20.png` (Rocket/Fast Results), `image18.png` (Handshake/Partnership), `image15.png` (Lightbulb/Use Cases).
+- **Card Micro-Typography**: Inside cards, never write continuous prose. Enforce: `Category Tag (Burgundy)` + `Display Title (Changa One Teal)` + `Max 2 concise bullets (• Keyword in bold : 10-15 words)` + `Takeaway Callout Banner with sequence arrows (A ➔ B ➔ C)`.
+- **Alter-SI Wordmark**: Always position `assets/image4.png` at top-right `(8.15, 0.38, 1.40, 0.26)` on every content slide.
+
+Starting from a blank slide and merely applying the palette, a generic theme or a logo is not an acceptable substitute. Verify the presentation visually against the source before claiming fidelity; if that is not possible, report the limitation. Use another design only when the user explicitly opts out or requests an alternative design or template. When editing an existing presentation, preserve its design unless the user requests a redesign. This route does not authorize overwriting the source template or other unrequested writes.
 
 ## Batch Mode (recommended)
 

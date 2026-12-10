@@ -1,0 +1,328 @@
+Title	Path	Source URL	Version
+Axelor Open Suite 10.0 functional documentation	index.md	https://docs.axelor.com/aos/en/	10.0
+CRM	aom/crm/crm_intro/index.md	https://docs.axelor.com/aos/en/aom/crm/crm_intro	10.0
+Custom filters	aom/custom-filters/index.md	https://docs.axelor.com/aos/en/aom/custom-filters/	10.0
+DMS	aom/dms/dms_intro/index.md	https://docs.axelor.com/aos/en/aom/dms/dms_intro	10.0
+Connexion biométrique	aom/general_presentation/advanced/Biometrique/index.md	https://docs.axelor.com/aos/en/aom/general_presentation/advanced/Biometrique	10.0
+OCR	aom/general_presentation/advanced/OCR/index.md	https://docs.axelor.com/aos/en/aom/general_presentation/advanced/OCR	10.0
+Offline mode	aom/general_presentation/advanced/offline/index.md	https://docs.axelor.com/aos/en/aom/general_presentation/advanced/offline	10.0
+General features & Configuration	aom/general_presentation/basic/basic_features_config/index.md	https://docs.axelor.com/aos/en/aom/general_presentation/basic/basic_features_config	10.0
+General overview	aom/general_presentation/basic/introduction/index.md	https://docs.axelor.com/aos/en/aom/general_presentation/basic/introduction	10.0
+Helpdesk	aom/helpdesk/helpdesk_intro/index.md	https://docs.axelor.com/aos/en/aom/helpdesk/helpdesk_intro	10.0
+Human Ressources	aom/hr/hr_intro/index.md	https://docs.axelor.com/aos/en/aom/hr/hr_intro	10.0
+Inbox Module	aom/inbox/index.md	https://docs.axelor.com/aos/en/aom/inbox/	10.0
+Intervention	aom/intervention/intervention_intro/index.md	https://docs.axelor.com/aos/en/aom/intervention/intervention_intro	10.0
+Maintenance module	aom/maintenance/index.md	https://docs.axelor.com/aos/en/aom/maintenance/	10.0
+Manufacturing	aom/manufacturing/manufacturing_intro/index.md	https://docs.axelor.com/aos/en/aom/manufacturing/manufacturing_intro	10.0
+Additional features	aom/other_features/index.md	https://docs.axelor.com/aos/en/aom/other_features/	10.0
+Project	aom/project/project_intro/index.md	https://docs.axelor.com/aos/en/aom/project/project_intro	10.0
+Purchases	aom/purchase/purchase_intro/index.md	https://docs.axelor.com/aos/en/aom/purchase/purchase_intro	10.0
+Quality	aom/quality/quality_intro/index.md	https://docs.axelor.com/aos/en/aom/quality/quality_intro	10.0
+Sales	aom/sale/sale_intro/index.md	https://docs.axelor.com/aos/en/aom/sale/sale_intro	10.0
+Stock	aom/stock/stock_intro/index.md	https://docs.axelor.com/aos/en/aom/stock/stock_intro	10.0
+Accounting	aos/accounting/index.md	https://docs.axelor.com/aos/en/aos/accounting	10.0
+Analytical accounting	aos/accounting/analytic/index.md	https://docs.axelor.com/aos/en/aos/accounting/analytic	10.0
+Bank orders | Axelor Open Suite	aos/accounting/bank-orders/index.md	https://docs.axelor.com/aos/en/aos/accounting/bank-orders	10.0
+Accounting bank order entries	aos/accounting/bank-orders/bank-order-entry/index.md	https://docs.axelor.com/aos/en/aos/accounting/bank-orders/bank-order-entry	10.0
+Types of bank orders	aos/accounting/bank-orders/bank-order-types/index.md	https://docs.axelor.com/aos/en/aos/accounting/bank-orders/bank-order-types	10.0
+Create/cancel a bank order	aos/accounting/bank-orders/bank-orders/index.md	https://docs.axelor.com/aos/en/aos/accounting/bank-orders/bank-orders	10.0
+Configure bank orders	aos/accounting/bank-orders/configuration/index.md	https://docs.axelor.com/aos/en/aos/accounting/bank-orders/configuration	10.0
+Bank reconciliations | Axelor Open Suite	aos/accounting/bank-reconciliations/index.md	https://docs.axelor.com/aos/en/aos/accounting/bank-reconciliations	10.0
+Create and perform a bank reconciliation	aos/accounting/bank-reconciliations/bank-reconciliations/index.md	https://docs.axelor.com/aos/en/aos/accounting/bank-reconciliations/bank-reconciliations	10.0
+Principles of bank reconciliation and configurations	aos/accounting/bank-reconciliations/configuration/index.md	https://docs.axelor.com/aos/en/aos/accounting/bank-reconciliations/configuration	10.0
+Bank statements	aos/accounting/bank-statements/index.md	https://docs.axelor.com/aos/en/aos/accounting/bank-statements	10.0
+Accounting closure	aos/accounting/closure/index.md	https://docs.axelor.com/aos/en/aos/accounting/closure	10.0
+Accounting app configurations	aos/accounting/configuration/index.md	https://docs.axelor.com/aos/en/aos/accounting/configuration	10.0
+Cut-off | Axelor Open Suite	aos/accounting/cut-off/index.md	https://docs.axelor.com/aos/en/aos/accounting/cut-off	10.0
+Cut-off batch (forecasted supplier/customer invoices)	aos/accounting/cut-off/batch-fnp/index.md	https://docs.axelor.com/aos/en/aos/accounting/cut-off/batch-fnp	10.0
+Cut-off batch (prepaid expenses / deferred incomes)	aos/accounting/cut-off/batch-pca/index.md	https://docs.axelor.com/aos/en/aos/accounting/cut-off/batch-pca	10.0
+Cut-off settings	aos/accounting/cut-off/configuration/index.md	https://docs.axelor.com/aos/en/aos/accounting/cut-off/configuration	10.0
+Entering a cut-off period from an invoice / accounting entry (move)	aos/accounting/cut-off/cut-off-entries/index.md	https://docs.axelor.com/aos/en/aos/accounting/cut-off/cut-off-entries	10.0
+Cut-off principles	aos/accounting/cut-off/overview/index.md	https://docs.axelor.com/aos/en/aos/accounting/cut-off/overview	10.0
+Debt recovery	aos/accounting/debt-recovery/index.md	https://docs.axelor.com/aos/en/aos/accounting/debt-recovery	10.0
+Factoring	aos/accounting/factoring/index.md	https://docs.axelor.com/aos/en/aos/accounting/factoring	10.0
+FEC Import	aos/accounting/fec-import/index.md	https://docs.axelor.com/aos/en/aos/accounting/fec-import	10.0
+Fixed assets | Axelor Open Suite	aos/accounting/fixed-assets/index.md	https://docs.axelor.com/aos/en/aos/accounting/fixed-assets	10.0
+General and accounting configurations of fixed assets	aos/accounting/fixed-assets/configuration/index.md	https://docs.axelor.com/aos/en/aos/accounting/fixed-assets/configuration	10.0
+Depreciation & move lines	aos/accounting/fixed-assets/depreciation/index.md	https://docs.axelor.com/aos/en/aos/accounting/fixed-assets/depreciation	10.0
+Create a fixed asset in AOS	aos/accounting/fixed-assets/fixed-assets/index.md	https://docs.axelor.com/aos/en/aos/accounting/fixed-assets/fixed-assets	10.0
+Split or dispose of a fixed asset	aos/accounting/fixed-assets/other-actions/index.md	https://docs.axelor.com/aos/en/aos/accounting/fixed-assets/other-actions	10.0
+Fixed assets : an introduction	aos/accounting/fixed-assets/overview/index.md	https://docs.axelor.com/aos/en/aos/accounting/fixed-assets/overview	10.0
+Reporting	aos/accounting/fixed-assets/reports/index.md	https://docs.axelor.com/aos/en/aos/accounting/fixed-assets/reports	10.0
+Accounting lettering	aos/accounting/lettering/index.md	https://docs.axelor.com/aos/en/aos/accounting/lettering	10.0
+Loans	aos/accounting/loans/index.md	https://docs.axelor.com/aos/en/aos/accounting/loans	10.0
+Loan configuration	aos/accounting/loans-configuration/index.md	https://docs.axelor.com/aos/en/aos/accounting/loans-configuration	10.0
+Mass entry	aos/accounting/mass-entry/index.md	https://docs.axelor.com/aos/en/aos/accounting/mass-entry	10.0
+Move templates	aos/accounting/move-templates/index.md	https://docs.axelor.com/aos/en/aos/accounting/move-templates	10.0
+Accounting entries	aos/accounting/moves/index.md	https://docs.axelor.com/aos/en/aos/accounting/moves	10.0
+Payments | Axelor Open Suite	aos/accounting/payments/index.md	https://docs.axelor.com/aos/en/aos/accounting/payments	10.0
+Cheque deposit	aos/accounting/payments/cheque-remittance/index.md	https://docs.axelor.com/aos/en/aos/accounting/payments/cheque-remittance	10.0
+Payment entries	aos/accounting/payments/configuration/index.md	https://docs.axelor.com/aos/en/aos/accounting/payments/configuration	10.0
+Enter payments via the payment assistant	aos/accounting/payments/payment-assistant/index.md	https://docs.axelor.com/aos/en/aos/accounting/payments/payment-assistant	10.0
+Entering payments from the invoice / move	aos/accounting/payments/payment-entry-invoicing/index.md	https://docs.axelor.com/aos/en/aos/accounting/payments/payment-entry-invoicing	10.0
+Copy the selected accounts in the other companies	aos/accounting/propagate-accounts/index.md	https://docs.axelor.com/aos/en/aos/accounting/propagate-accounts	10.0
+Accounting exports/reports | Axelor Open Suite	aos/accounting/reports/index.md	https://docs.axelor.com/aos/en/aos/accounting/reports	10.0
+Accounting reports	aos/accounting/reports/accounting-reports/index.md	https://docs.axelor.com/aos/en/aos/accounting/reports/accounting-reports	10.0
+Custom Reports	aos/accounting/reports/custom-reports/index.md	https://docs.axelor.com/aos/en/aos/accounting/reports/custom-reports	10.0
+Fee statement	aos/accounting/reports/das2/index.md	https://docs.axelor.com/aos/en/aos/accounting/reports/das2	10.0
+Taxes	aos/accounting/taxes/index.md	https://docs.axelor.com/aos/en/aos/accounting/taxes	10.0
+Administration	aos/admin/index.md	https://docs.axelor.com/aos/en/aos/admin	10.0
+Groups management	aos/admin/groups/index.md	https://docs.axelor.com/aos/en/aos/admin/groups	10.0
+Model & view management	aos/admin/models-views/index.md	https://docs.axelor.com/aos/en/aos/admin/models-views	10.0
+Management of rights	aos/admin/rights/index.md	https://docs.axelor.com/aos/en/aos/admin/rights	10.0
+Role management	aos/admin/roles/index.md	https://docs.axelor.com/aos/en/aos/admin/roles	10.0
+Management of schedules, modules and help	aos/admin/schedulers-modules-help/index.md	https://docs.axelor.com/aos/en/aos/admin/schedulers-modules-help	10.0
+Application Config	aos/app-config/index.md	https://docs.axelor.com/aos/en/aos/app-config	10.0
+Backup	aos/app-config/backup/index.md	https://docs.axelor.com/aos/en/aos/app-config/backup	10.0
+Base app configurations	aos/app-config/base-app-configuration/index.md	https://docs.axelor.com/aos/en/aos/app-config/base-app-configuration	10.0
+Company file	aos/app-config/companies/index.md	https://docs.axelor.com/aos/en/aos/app-config/companies	10.0
+Indicator configuration	aos/app-config/indicator-configurator/index.md	https://docs.axelor.com/aos/en/aos/app-config/indicator-configurator	10.0
+OSM Configurator	aos/app-config/map-configurator/index.md	https://docs.axelor.com/aos/en/aos/app-config/map-configurator	10.0
+Partner File	aos/app-config/partners/index.md	https://docs.axelor.com/aos/en/aos/app-config/partners	10.0
+Product file	aos/app-config/products/index.md	https://docs.axelor.com/aos/en/aos/app-config/products	10.0
+API Sirene	aos/app-config/sirene-api/index.md	https://docs.axelor.com/aos/en/aos/app-config/sirene-api	10.0
+User management	aos/app-config/users/index.md	https://docs.axelor.com/aos/en/aos/app-config/users	10.0
+Assets management	aos/assets-management/index.md	https://docs.axelor.com/aos/en/aos/assets-management	10.0
+Equipment and park models	aos/assets-management/assets-management/index.md	https://docs.axelor.com/aos/en/aos/assets-management/assets-management	10.0
+Budget management	aos/budget/index.md	https://docs.axelor.com/aos/en/aos/budget	10.0
+Budget key	aos/budget/budget-keys/index.md	https://docs.axelor.com/aos/en/aos/budget/budget-keys	10.0
+Configuration of a budget	aos/budget/budgets/index.md	https://docs.axelor.com/aos/en/aos/budget/budgets	10.0
+Budget distribution	aos/budget/distribution/index.md	https://docs.axelor.com/aos/en/aos/budget/distribution	10.0
+Budget follow-up	aos/budget/follow-up/index.md	https://docs.axelor.com/aos/en/aos/budget/follow-up	10.0
+Introduction into budget management	aos/budget/overview/index.md	https://docs.axelor.com/aos/en/aos/budget/overview	10.0
+Budget report	aos/budget/regulatory-reports/index.md	https://docs.axelor.com/aos/en/aos/budget/regulatory-reports	10.0
+Budget versions management	aos/budget/versions/index.md	https://docs.axelor.com/aos/en/aos/budget/versions	10.0
+Calendar	aos/calendar/index.md	https://docs.axelor.com/aos/en/aos/calendar	10.0
+Events, synchronization and sharing	aos/calendar/calendar/index.md	https://docs.axelor.com/aos/en/aos/calendar/calendar	10.0
+Cash management	aos/cash-management/index.md	https://docs.axelor.com/aos/en/aos/cash-management	10.0
+Entering and tracking forecasts	aos/cash-management/cash-forecasts/index.md	https://docs.axelor.com/aos/en/aos/cash-management/cash-forecasts	10.0
+Contracts	aos/contracts/index.md	https://docs.axelor.com/aos/en/aos/contracts	10.0
+Contract batch	aos/contracts/batches/index.md	https://docs.axelor.com/aos/en/aos/contracts/batches	10.0
+YEB/YER Contracts	aos/contracts/bfa-rfa-contracts/index.md	https://docs.axelor.com/aos/en/aos/contracts/bfa-rfa-contracts	10.0
+Contract templates	aos/contracts/contract-templates/index.md	https://docs.axelor.com/aos/en/aos/contracts/contract-templates	10.0
+Create a contract	aos/contracts/contracts/index.md	https://docs.axelor.com/aos/en/aos/contracts/contracts	10.0
+CRM	aos/crm/index.md	https://docs.axelor.com/aos/en/aos/crm	10.0
+Catalogs	aos/crm/catalogs/index.md	https://docs.axelor.com/aos/en/aos/crm/catalogs	10.0
+Contacts	aos/crm/customer-follow-up/index.md	https://docs.axelor.com/aos/en/aos/crm/customer-follow-up	10.0
+Events	aos/crm/events/index.md	https://docs.axelor.com/aos/en/aos/crm/events	10.0
+Leads	aos/crm/leads/index.md	https://docs.axelor.com/aos/en/aos/crm/leads	10.0
+Opportunities	aos/crm/opportunities/index.md	https://docs.axelor.com/aos/en/aos/crm/opportunities	10.0
+CRM app settings	aos/crm/overview-configuration/index.md	https://docs.axelor.com/aos/en/aos/crm/overview-configuration	10.0
+Prospects	aos/crm/prospects/index.md	https://docs.axelor.com/aos/en/aos/crm/prospects	10.0
+Reportings	aos/crm/reports/index.md	https://docs.axelor.com/aos/en/aos/crm/reports	10.0
+Tour	aos/crm/tours/index.md	https://docs.axelor.com/aos/en/aos/crm/tours	10.0
+Documents	aos/documents/index.md	https://docs.axelor.com/aos/en/aos/documents	10.0
+Document management	aos/documents/documents/index.md	https://docs.axelor.com/aos/en/aos/documents/documents	10.0
+Fleet	aos/fleet/index.md	https://docs.axelor.com/aos/en/aos/fleet	10.0
+Vehicles, contracts and fleet follow-up	aos/fleet/fleet/index.md	https://docs.axelor.com/aos/en/aos/fleet/fleet	10.0
+GDPR	aos/gdpr/index.md	https://docs.axelor.com/aos/en/aos/gdpr	10.0
+Pseudonymisation, GDPR requests and processing register	aos/gdpr/gdpr/index.md	https://docs.axelor.com/aos/en/aos/gdpr/gdpr	10.0
+Getting started	aos/getting-started/index.md	https://docs.axelor.com/aos/en/aos/getting-started	10.0
+Ergonomics & AOS settings	aos/getting-started/ergonomics/index.md	https://docs.axelor.com/aos/en/aos/getting-started/ergonomics	10.0
+Helpdesk	aos/helpdesk/index.md	https://docs.axelor.com/aos/en/aos/helpdesk	10.0
+Helpdesk configuration	aos/helpdesk/configuration/index.md	https://docs.axelor.com/aos/en/aos/helpdesk/configuration	10.0
+Helpdesk overview	aos/helpdesk/overview/index.md	https://docs.axelor.com/aos/en/aos/helpdesk/overview	10.0
+Helpdesk reports	aos/helpdesk/reports/index.md	https://docs.axelor.com/aos/en/aos/helpdesk/reports	10.0
+Tickets	aos/helpdesk/tickets/index.md	https://docs.axelor.com/aos/en/aos/helpdesk/tickets	10.0
+HR	aos/hr/index.md	https://docs.axelor.com/aos/en/aos/hr	10.0
+Employee file	aos/hr/employees/index.md	https://docs.axelor.com/aos/en/aos/hr/employees	10.0
+Expenses and extra hours	aos/hr/expenses/index.md	https://docs.axelor.com/aos/en/aos/hr/expenses	10.0
+Batch leave request	aos/hr/leave-mass-requests/index.md	https://docs.axelor.com/aos/en/aos/hr/leave-mass-requests	10.0
+Management of leave requests	aos/hr/leave-requests/index.md	https://docs.axelor.com/aos/en/aos/hr/leave-requests	10.0
+Introduction to the HR app	aos/hr/overview/index.md	https://docs.axelor.com/aos/en/aos/hr/overview	10.0
+Bonuses / Lunch vouchers / Payroll Preparation	aos/hr/payroll-lunch-vouchers-bonuses/index.md	https://docs.axelor.com/aos/en/aos/hr/payroll-lunch-vouchers-bonuses	10.0
+Hiring Process	aos/hr/recruitment/index.md	https://docs.axelor.com/aos/en/aos/hr/recruitment	10.0
+Timesheets	aos/hr/timesheets/index.md	https://docs.axelor.com/aos/en/aos/hr/timesheets	10.0
+Training and Appraisal	aos/hr/training-appraisals/index.md	https://docs.axelor.com/aos/en/aos/hr/training-appraisals	10.0
+Intervention	aos/intervention/index.md	https://docs.axelor.com/aos/en/aos/intervention	10.0
+Contracts and batches	aos/intervention/contracts-batches/index.md	https://docs.axelor.com/aos/en/aos/intervention/contracts-batches	10.0
+Customer requests	aos/intervention/customer-requests/index.md	https://docs.axelor.com/aos/en/aos/intervention/customer-requests	10.0
+Configure an intervention	aos/intervention/interventions/index.md	https://docs.axelor.com/aos/en/aos/intervention/interventions	10.0
+Introduction into Intervention module	aos/intervention/overview/index.md	https://docs.axelor.com/aos/en/aos/intervention/overview	10.0
+Survey generation	aos/intervention/questionnaires/index.md	https://docs.axelor.com/aos/en/aos/intervention/questionnaires	10.0
+Invoicing	aos/invoicing/index.md	https://docs.axelor.com/aos/en/aos/invoicing	10.0
+Invoicing app settings	aos/invoicing/configuration/index.md	https://docs.axelor.com/aos/en/aos/invoicing/configuration	10.0
+Credit note	aos/invoicing/credit-notes/index.md	https://docs.axelor.com/aos/en/aos/invoicing/credit-notes	10.0
+Statements on invoices	aos/invoicing/invoice-mentions/index.md	https://docs.axelor.com/aos/en/aos/invoicing/invoice-mentions	10.0
+Payment schedule & discount	aos/invoicing/invoice-terms-discounts/index.md	https://docs.axelor.com/aos/en/aos/invoicing/invoice-terms-discounts	10.0
+Create an invoice	aos/invoicing/invoices/index.md	https://docs.axelor.com/aos/en/aos/invoicing/invoices	10.0
+Invoicing late payments	aos/invoicing/late-payment-interest/index.md	https://docs.axelor.com/aos/en/aos/invoicing/late-payment-interest	10.0
+Maintenance	aos/maintenance/index.md	https://docs.axelor.com/aos/en/aos/maintenance	10.0
+Maintenance configuration	aos/maintenance/configuration/index.md	https://docs.axelor.com/aos/en/aos/maintenance/configuration	10.0
+Machines unavailable	aos/maintenance/machine-unavailability/index.md	https://docs.axelor.com/aos/en/aos/maintenance/machine-unavailability	10.0
+Maintenance orders	aos/maintenance/maintenance-orders/index.md	https://docs.axelor.com/aos/en/aos/maintenance/maintenance-orders	10.0
+Maintenance equipment and requests	aos/maintenance/maintenance-requests/index.md	https://docs.axelor.com/aos/en/aos/maintenance/maintenance-requests	10.0
+Maintenance: overview	aos/maintenance/overview/index.md	https://docs.axelor.com/aos/en/aos/maintenance/overview	10.0
+Marketing	aos/marketing/index.md	https://docs.axelor.com/aos/en/aos/marketing	10.0
+Targets and campaigns	aos/marketing/marketing/index.md	https://docs.axelor.com/aos/en/aos/marketing/marketing	10.0
+Messaging	aos/messenger/index.md	https://docs.axelor.com/aos/en/aos/messenger	10.0
+Discussions and inbox	aos/messenger/messenger/index.md	https://docs.axelor.com/aos/en/aos/messenger/messenger	10.0
+Manufacturing	aos/production/index.md	https://docs.axelor.com/aos/en/aos/production	10.0
+Barcode	aos/production/barcodes/index.md	https://docs.axelor.com/aos/en/aos/production/barcodes	10.0
+Bill of materials: create a product, a bill of materials and a production process	aos/production/boms-processes/index.md	https://docs.axelor.com/aos/en/aos/production/boms-processes	10.0
+Capacity & scheduling	aos/production/capacity-scheduling/index.md	https://docs.axelor.com/aos/en/aos/production/capacity-scheduling	10.0
+Configurators	aos/production/configurators/index.md	https://docs.axelor.com/aos/en/aos/production/configurators	10.0
+Cost calculation	aos/production/cost-calculations/index.md	https://docs.axelor.com/aos/en/aos/production/cost-calculations	10.0
+Manufacturing orders	aos/production/manufacturing-orders/index.md	https://docs.axelor.com/aos/en/aos/production/manufacturing-orders	10.0
+Outsourcing	aos/production/outsourcing/index.md	https://docs.axelor.com/aos/en/aos/production/outsourcing	10.0
+Machines and work centers	aos/production/overview-work-centers/index.md	https://docs.axelor.com/aos/en/aos/production/overview-work-centers	10.0
+Sales and Operations planning (S&OP) / Master manufacturing Schedule (MPS)	aos/production/sop-mps/index.md	https://docs.axelor.com/aos/en/aos/production/sop-mps	10.0
+Workshop management	aos/production/workshops/index.md	https://docs.axelor.com/aos/en/aos/production/workshops	10.0
+Project management	aos/project/index.md	https://docs.axelor.com/aos/en/aos/project	10.0
+Favorite projects & Observer users	aos/project/favourite-projects/index.md	https://docs.axelor.com/aos/en/aos/project/favourite-projects	10.0
+Time planning	aos/project/planning/index.md	https://docs.axelor.com/aos/en/aos/project/planning	10.0
+Create and configure a project	aos/project/projects/index.md	https://docs.axelor.com/aos/en/aos/project/projects	10.0
+Resource booking	aos/project/resource-bookings/index.md	https://docs.axelor.com/aos/en/aos/project/resource-bookings	10.0
+Create a task	aos/project/tasks/index.md	https://docs.axelor.com/aos/en/aos/project/tasks	10.0
+Purchases	aos/purchases/index.md	https://docs.axelor.com/aos/en/aos/purchases	10.0
+Calls for tenders	aos/purchases/call-for-tenders/index.md	https://docs.axelor.com/aos/en/aos/purchases/call-for-tenders	10.0
+Purchases app settings	aos/purchases/configuration/index.md	https://docs.axelor.com/aos/en/aos/purchases/configuration	10.0
+Internal Purchase Request	aos/purchases/internal-purchase-requests/index.md	https://docs.axelor.com/aos/en/aos/purchases/internal-purchase-requests	10.0
+Supplier price list	aos/purchases/price-lists/index.md	https://docs.axelor.com/aos/en/aos/purchases/price-lists	10.0
+Product file	aos/purchases/products-services/index.md	https://docs.axelor.com/aos/en/aos/purchases/products-services	10.0
+Purchase order	aos/purchases/purchase-orders/index.md	https://docs.axelor.com/aos/en/aos/purchases/purchase-orders	10.0
+Purchase quotations	aos/purchases/purchase-quotations/index.md	https://docs.axelor.com/aos/en/aos/purchases/purchase-quotations	10.0
+Supplier disputes	aos/purchases/supplier-disputes/index.md	https://docs.axelor.com/aos/en/aos/purchases/supplier-disputes	10.0
+Supplier score	aos/purchases/supplier-score/index.md	https://docs.axelor.com/aos/en/aos/purchases/supplier-score	10.0
+Supplier file	aos/purchases/suppliers/index.md	https://docs.axelor.com/aos/en/aos/purchases/suppliers	10.0
+Quality	aos/quality/index.md	https://docs.axelor.com/aos/en/aos/quality	10.0
+Quality: characteristics and compliance control	aos/quality/characteristics/index.md	https://docs.axelor.com/aos/en/aos/quality/characteristics	10.0
+Chemical Products safety	aos/quality/chemical-safety/index.md	https://docs.axelor.com/aos/en/aos/quality/chemical-safety	10.0
+Quality module configurations	aos/quality/configuration/index.md	https://docs.axelor.com/aos/en/aos/quality/configuration	10.0
+Control plan & control entries	aos/quality/control-plans-entries/index.md	https://docs.axelor.com/aos/en/aos/quality/control-plans-entries	10.0
+Non-compliant receptions and quarantine	aos/quality/non-compliant-receptions/index.md	https://docs.axelor.com/aos/en/aos/quality/non-compliant-receptions	10.0
+Quality alerts	aos/quality/quality-alerts/index.md	https://docs.axelor.com/aos/en/aos/quality/quality-alerts	10.0
+Links between quality audits, control entries and quality improvements	aos/quality/quality-audit/index.md	https://docs.axelor.com/aos/en/aos/quality/quality-audit	10.0
+Quality audits	aos/quality/quality-audits/index.md	https://docs.axelor.com/aos/en/aos/quality/quality-audits	10.0
+Quality improvement sheet	aos/quality/quality-improvements/index.md	https://docs.axelor.com/aos/en/aos/quality/quality-improvements	10.0
+Release notes for version 10.0	aos/release-notes/index.md	https://docs.axelor.com/aos/en/aos/release-notes	10.0
+Sales	aos/sales/index.md	https://docs.axelor.com/aos/en/aos/sales	10.0
+Blockings	aos/sales/blocking/index.md	https://docs.axelor.com/aos/en/aos/sales/blocking	10.0
+Cart	aos/sales/cart/index.md	https://docs.axelor.com/aos/en/aos/sales/cart	10.0
+Complementary products	aos/sales/complementary-products/index.md	https://docs.axelor.com/aos/en/aos/sales/complementary-products	10.0
+Sales app configuration	aos/sales/configuration/index.md	https://docs.axelor.com/aos/en/aos/sales/configuration	10.0
+Sales configurators	aos/sales/configurators/index.md	https://docs.axelor.com/aos/en/aos/sales/configurators	10.0
+Customer file	aos/sales/customers/index.md	https://docs.axelor.com/aos/en/aos/sales/customers	10.0
+Packs management	aos/sales/packs/index.md	https://docs.axelor.com/aos/en/aos/sales/packs	10.0
+Partial validation of sale quotation lines	aos/sales/partial-validation/index.md	https://docs.axelor.com/aos/en/aos/sales/partial-validation	10.0
+Sales price list	aos/sales/price-lists/index.md	https://docs.axelor.com/aos/en/aos/sales/price-lists	10.0
+Pricing	aos/sales/pricing-scales/index.md	https://docs.axelor.com/aos/en/aos/sales/pricing-scales	10.0
+Product file	aos/sales/products-services/index.md	https://docs.axelor.com/aos/en/aos/sales/products-services	10.0
+Quotation template	aos/sales/quotation-templates/index.md	https://docs.axelor.com/aos/en/aos/sales/quotation-templates	10.0
+Sale orders	aos/sales/sale-orders/index.md	https://docs.axelor.com/aos/en/aos/sales/sale-orders	10.0
+Sale quotation	aos/sales/sale-quotations/index.md	https://docs.axelor.com/aos/en/aos/sales/sale-quotations	10.0
+Stock management	aos/stock/index.md	https://docs.axelor.com/aos/en/aos/stock	10.0
+Allocations & reservations	aos/stock/allocations-reservations/index.md	https://docs.axelor.com/aos/en/aos/stock/allocations-reservations	10.0
+Transporting hazardous products	aos/stock/dangerous-goods/index.md	https://docs.axelor.com/aos/en/aos/stock/dangerous-goods	10.0
+Delivery/receipt delay	aos/stock/delivery-delays/index.md	https://docs.axelor.com/aos/en/aos/stock/delivery-delays	10.0
+Inventory	aos/stock/inventories/index.md	https://docs.axelor.com/aos/en/aos/stock/inventories	10.0
+Logistical forms	aos/stock/logistical-forms/index.md	https://docs.axelor.com/aos/en/aos/stock/logistical-forms	10.0
+MRP : material requirement planning	aos/stock/mrp/index.md	https://docs.axelor.com/aos/en/aos/stock/mrp	10.0
+Configuration of Stock Management app	aos/stock/overview/index.md	https://docs.axelor.com/aos/en/aos/stock/overview	10.0
+Packaging	aos/stock/packaging/index.md	https://docs.axelor.com/aos/en/aos/stock/packaging	10.0
+Managing transport rates	aos/stock/shipping-rate-scales/index.md	https://docs.axelor.com/aos/en/aos/stock/shipping-rate-scales	10.0
+Stock location	aos/stock/stock-locations/index.md	https://docs.axelor.com/aos/en/aos/stock/stock-locations	10.0
+Internal stock moves	aos/stock/stock-moves/index.md	https://docs.axelor.com/aos/en/aos/stock/stock-moves	10.0
+Stock revaluation	aos/stock/stock-revaluation/index.md	https://docs.axelor.com/aos/en/aos/stock/stock-revaluation	10.0
+Tracking numbers	aos/stock/tracking-numbers/index.md	https://docs.axelor.com/aos/en/aos/stock/tracking-numbers	10.0
+Teamwork	aos/teamwork/index.md	https://docs.axelor.com/aos/en/aos/teamwork	10.0
+Teams and tasks	aos/teamwork/teamwork/index.md	https://docs.axelor.com/aos/en/aos/teamwork/teamwork	10.0
+Purchase | Axelor Open Suite	category/achat/index.md	https://docs.axelor.com/aos/en/category/achat	10.0
+Cashmag | Axelor Open Suite	category/cashmag/index.md	https://docs.axelor.com/aos/en/category/cashmag	10.0
+CRM | Axelor Open Suite	category/crm/index.md	https://docs.axelor.com/aos/en/category/crm	10.0
+Data capture | Axelor Open Suite	category/data-capture/index.md	https://docs.axelor.com/aos/en/category/data-capture	10.0
+EBICS | Axelor Open Suite	category/ebics/index.md	https://docs.axelor.com/aos/en/category/ebics	10.0
+Facturation Électronique | Axelor Open Suite	category/facturation-%C3%A9lectronique/index.md	https://docs.axelor.com/aos/en/category/facturation-%C3%A9lectronique	10.0
+File Generator | Axelor Open Suite	category/file-generator/index.md	https://docs.axelor.com/aos/en/category/file-generator	10.0
+Custom filters | Axelor Open Suite	category/filtres-personnalis%C3%A9s/index.md	https://docs.axelor.com/aos/en/category/filtres-personnalis%C3%A9s	10.0
+Additional features | Axelor Open Suite	category/fonctionnalit%C3%A9s-annexes/index.md	https://docs.axelor.com/aos/en/category/fonctionnalit%C3%A9s-annexes	10.0
+Advanced features | Axelor Open Suite	category/fonctionnalit%C3%A9s-avanc%C3%A9es/index.md	https://docs.axelor.com/aos/en/category/fonctionnalit%C3%A9s-avanc%C3%A9es	10.0
+Basic features | Axelor Open Suite	category/fonctionnalit%C3%A9s-de-base/index.md	https://docs.axelor.com/aos/en/category/fonctionnalit%C3%A9s-de-base	10.0
+DMS | Axelor Open Suite	category/ged/index.md	https://docs.axelor.com/aos/en/category/ged	10.0
+Business project | Axelor Open Suite	category/gestion-%C3%A0-laffaire/index.md	https://docs.axelor.com/aos/en/category/gestion-%C3%A0-laffaire	10.0
+Gsuite | Axelor Open Suite	category/gsuite/index.md	https://docs.axelor.com/aos/en/category/gsuite	10.0
+Intervention | Axelor Open Suite	category/intervention/index.md	https://docs.axelor.com/aos/en/category/intervention	10.0
+Kardex | Axelor Open Suite	category/kardex/index.md	https://docs.axelor.com/aos/en/category/kardex	10.0
+Maintenance | Axelor Open Suite	category/maintenance/index.md	https://docs.axelor.com/aos/en/category/maintenance	10.0
+Message Module | Axelor Open Suite	category/module-message/index.md	https://docs.axelor.com/aos/en/category/module-message	10.0
+Paybox | Axelor Open Suite	category/paybox/index.md	https://docs.axelor.com/aos/en/category/paybox	10.0
+General presentation of the mobile application | Axelor Open Suite	category/pr%C3%A9sentation-g%C3%A9n%C3%A9rale-de-lapplication-mobile/index.md	https://docs.axelor.com/aos/en/category/pr%C3%A9sentation-g%C3%A9n%C3%A9rale-de-lapplication-mobile	10.0
+Manufacturing | Axelor Open Suite	category/production/index.md	https://docs.axelor.com/aos/en/category/production	10.0
+Production pro | Axelor Open Suite	category/production-pro/index.md	https://docs.axelor.com/aos/en/category/production-pro	10.0
+Project | Axelor Open Suite	category/projet/index.md	https://docs.axelor.com/aos/en/category/projet	10.0
+Quality | Axelor Open Suite	category/qualit%C3%A9/index.md	https://docs.axelor.com/aos/en/category/qualit%C3%A9	10.0
+Reporting | Axelor Open Suite	category/reporting/index.md	https://docs.axelor.com/aos/en/category/reporting	10.0
+HR | Axelor Open Suite	category/rh/index.md	https://docs.axelor.com/aos/en/category/rh	10.0
+Sale Channel | Axelor Open Suite	category/sale-channel/index.md	https://docs.axelor.com/aos/en/category/sale-channel	10.0
+Scheduler | Axelor Open Suite	category/scheduler/index.md	https://docs.axelor.com/aos/en/category/scheduler	10.0
+Shopify | Axelor Open Suite	category/shopify/index.md	https://docs.axelor.com/aos/en/category/shopify	10.0
+Stock | Axelor Open Suite	category/stock/index.md	https://docs.axelor.com/aos/en/category/stock	10.0
+Helpdesk | Axelor Open Suite	category/support-client/index.md	https://docs.axelor.com/aos/en/category/support-client	10.0
+Survey | Axelor Open Suite	category/survey/index.md	https://docs.axelor.com/aos/en/category/survey	10.0
+Sale | Axelor Open Suite	category/vente/index.md	https://docs.axelor.com/aos/en/category/vente	10.0
+Xivo | Axelor Open Suite	category/xivo/index.md	https://docs.axelor.com/aos/en/category/xivo	10.0
+Yousign | Axelor Open Suite	category/yousign/index.md	https://docs.axelor.com/aos/en/category/yousign	10.0
+Follow-up of sale orders on business projects	enterprise/case_manage/add_case_order6/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/add_case_order6	10.0
+Project management	enterprise/case_manage/create_project1/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/create_project1	10.0
+Create task	enterprise/case_manage/create_task2/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/create_task2	10.0
+Expenses & Reporting	enterprise/case_manage/expense_account8/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/expense_account8	10.0
+Business project invoicing	enterprise/case_manage/facturation9/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/facturation9	10.0
+Generate a business project from a sale quotation	enterprise/case_manage/generate_case5/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/generate_case5	10.0
+Time planning	enterprise/case_manage/plan_work_hours3/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/plan_work_hours3	10.0
+Purchase via business project	enterprise/case_manage/purchase_from_case7/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/purchase_from_case7	10.0
+Business project Batch	enterprise/case_manage/reporting/batch-reporting/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/reporting/batch-reporting	10.0
+Reinvoicing configurations	enterprise/case_manage/reporting/config-refacturation/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/reporting/config-refacturation	10.0
+Project reporting configuration	enterprise/case_manage/reporting/config-reporting/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/reporting/config-reporting	10.0
+Create a business project from the business project menu	enterprise/case_manage/reporting/create-business_project/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/reporting/create-business_project	10.0
+Other actions	enterprise/case_manage/reporting/diver/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/reporting/diver	10.0
+Project reporting	enterprise/case_manage/reporting/intro-reporting/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/reporting/intro-reporting	10.0
+Project/task reports	enterprise/case_manage/reporting/project-reporting/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/reporting/project-reporting	10.0
+Sale quotation - business project tab	enterprise/case_manage/reporting/quote-tab-businessproject/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/reporting/quote-tab-businessproject	10.0
+Resource booking	enterprise/case_manage/reserve_ressource4/index.md	https://docs.axelor.com/aos/en/enterprise/case_manage/reserve_ressource4	10.0
+Cashmag	enterprise/cashmag/index.md	https://docs.axelor.com/aos/en/enterprise/cashmag/	10.0
+EDI	enterprise/data-capture/EDI/index.md	https://docs.axelor.com/aos/en/enterprise/data-capture/EDI	10.0
+Installation & Configuration	enterprise/data-capture/Installation/index.md	https://docs.axelor.com/aos/en/enterprise/data-capture/Installation	10.0
+OCR connector	enterprise/data-capture/OCR/index.md	https://docs.axelor.com/aos/en/enterprise/data-capture/OCR	10.0
+Technical architecture	enterprise/data-capture/architecture/index.md	https://docs.axelor.com/aos/en/enterprise/data-capture/architecture	10.0
+Data Capture: Introduction	enterprise/data-capture/data-capture_intro/index.md	https://docs.axelor.com/aos/en/enterprise/data-capture/data-capture_intro	10.0
+Factur-X	enterprise/data-capture/factur-x/index.md	https://docs.axelor.com/aos/en/enterprise/data-capture/factur-x	10.0
+Rossum Connector	enterprise/data-capture/rossum/index.md	https://docs.axelor.com/aos/en/enterprise/data-capture/rossum	10.0
+EBICS	enterprise/ebics/index.md	https://docs.axelor.com/aos/en/enterprise/ebics/	10.0
+Batchs et automatisation	enterprise/facturation_electronique/batchs-et-automatisation/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/batchs-et-automatisation	10.0
+Cycle de vie	enterprise/facturation_electronique/cycle-de-vie/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/cycle-de-vie	10.0
+E-reporting	enterprise/facturation_electronique/e-reporting/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/e-reporting	10.0
+Émission des factures	enterprise/facturation_electronique/emission-de-factures/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/emission-de-factures	10.0
+Installation et configuration	enterprise/facturation_electronique/installation-et-configuration/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/installation-et-configuration	10.0
+Introduction et concepts	enterprise/facturation_electronique/introduction-et-concepts/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/introduction-et-concepts	10.0
+Paiements et affacturage	enterprise/facturation_electronique/paiements-et-affacturage/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/paiements-et-affacturage	10.0
+Plateforme agréée et règles de routage	enterprise/facturation_electronique/plateforme-agreee-et-routage/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/plateforme-agreee-et-routage	10.0
+Réception des factures	enterprise/facturation_electronique/reception-de-factures/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/reception-de-factures	10.0
+Suivi et dépannage	enterprise/facturation_electronique/suivi-et-depannage/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/suivi-et-depannage	10.0
+Tiers et annuaire	enterprise/facturation_electronique/tiers-et-annuaire/index.md	https://docs.axelor.com/aos/en/enterprise/facturation_electronique/tiers-et-annuaire	10.0
+Edifact format	enterprise/file_generator/edifact/index.md	https://docs.axelor.com/aos/en/enterprise/file_generator/edifact	10.0
+Introduction into File generator	enterprise/file_generator/fg_intro/index.md	https://docs.axelor.com/aos/en/enterprise/file_generator/fg_intro	10.0
+Install & Configure File Generator	enterprise/file_generator/installation/index.md	https://docs.axelor.com/aos/en/enterprise/file_generator/installation	10.0
+Gsuite : introduction	enterprise/g-suite/g-suite_intro/index.md	https://docs.axelor.com/aos/en/enterprise/g-suite/g-suite_intro	10.0
+Kardex	enterprise/kardex/index.md	https://docs.axelor.com/aos/en/enterprise/kardex/	10.0
+Paybox	enterprise/paybox/index.md	https://docs.axelor.com/aos/en/enterprise/paybox/	10.0
+Configurations	enterprise/prod-pro/config_prod-pro/index.md	https://docs.axelor.com/aos/en/enterprise/prod-pro/config_prod-pro	10.0
+Production Pro	enterprise/prod-pro/intro-prodpro/index.md	https://docs.axelor.com/aos/en/enterprise/prod-pro/intro-prodpro	10.0
+Sales Channels: Loyalty & Global Discount	enterprise/sale-channel/index.md	https://docs.axelor.com/aos/en/enterprise/sale-channel/	10.0
+Calculate expenses	enterprise/scheduler/calculatecharges/index.md	https://docs.axelor.com/aos/en/enterprise/scheduler/calculatecharges	10.0
+Colour code	enterprise/scheduler/code-color/index.md	https://docs.axelor.com/aos/en/enterprise/scheduler/code-color	10.0
+Configure project planning	enterprise/scheduler/config-plan-projet/index.md	https://docs.axelor.com/aos/en/enterprise/scheduler/config-plan-projet	10.0
+Configure Scheduler module	enterprise/scheduler/configuration/index.md	https://docs.axelor.com/aos/en/enterprise/scheduler/configuration	10.0
+Events & planning lines	enterprise/scheduler/event&planlines/index.md	https://docs.axelor.com/aos/en/enterprise/scheduler/event&planlines	10.0
+Include non-working days	enterprise/scheduler/non-workdays/index.md	https://docs.axelor.com/aos/en/enterprise/scheduler/non-workdays	10.0
+Planning a project on an employee file	enterprise/scheduler/planning-project/index.md	https://docs.axelor.com/aos/en/enterprise/scheduler/planning-project	10.0
+Planning a task	enterprise/scheduler/task/index.md	https://docs.axelor.com/aos/en/enterprise/scheduler/task	10.0
+Shopify	enterprise/shopify/index.md	https://docs.axelor.com/aos/en/enterprise/shopify/	10.0
+Consult the responses	enterprise/survey/consulter-les-reponses/index.md	https://docs.axelor.com/aos/en/enterprise/survey/consulter-les-reponses	10.0
+Create and configure a survey	enterprise/survey/creer-et-configurer/index.md	https://docs.axelor.com/aos/en/enterprise/survey/creer-et-configurer	10.0
+Survey lifecycle	enterprise/survey/cycle-de-vie/index.md	https://docs.axelor.com/aos/en/enterprise/survey/cycle-de-vie	10.0
+Distribute a survey	enterprise/survey/distribuer/index.md	https://docs.axelor.com/aos/en/enterprise/survey/distribuer	10.0
+Navigation and prior setup	enterprise/survey/navigation-et-parametrage/index.md	https://docs.axelor.com/aos/en/enterprise/survey/navigation-et-parametrage	10.0
+Overview and concepts	enterprise/survey/presentation-et-concepts/index.md	https://docs.axelor.com/aos/en/enterprise/survey/presentation-et-concepts	10.0
+Fill in a survey (respondent side)	enterprise/survey/remplir-un-sondage/index.md	https://docs.axelor.com/aos/en/enterprise/survey/remplir-un-sondage	10.0
+Xivo	enterprise/xivo/index.md	https://docs.axelor.com/aos/en/enterprise/xivo/	10.0
+Yousign	enterprise/yousign/index.md	https://docs.axelor.com/aos/en/enterprise/yousign/	10.0

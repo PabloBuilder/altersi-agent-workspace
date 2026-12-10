@@ -7,9 +7,23 @@
         "C:/Users/Pablo/Documents/Alter-si/AgenticAxelor/dist/index.js"
       ]
     },
+    "axelor-lookup": {
+      "url": "http://ia.alter-si.com:8790/mcp",
+      "description": "Recherche et lecture du code source Axelor",
+      "enabled": false
+    },
     "google-alter-si": {
       "url": "https://google-mcp.alter-si.com/mcp",
-      "description": "Suite Google Alter-SI (Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Chat, Tasks, Contacts, Apps Script)"
+      "description": "Suite Google Alter-SI (Gmail, Drive, Calendar, Docs, Sheets, Slides, Forms, Chat, Tasks, Contacts, Apps Script)",
+      "exposure": "direct"
+    },
+    "talkspirit": {
+      "url": "https://mcp.talkspirit.com/mcp",
+      "headers": {
+        "X-Api-Key": "tsk_075eee3fbaef4fddbc9cb81670fd1eb11d30fb781e0902b3e3eefd802a09f2df"
+      },
+      "description": "Talkspirit MCP (Holacratie, gouvernance, triage, publications, salons, membres)",
+      "enabled": false
     }
   }
 }

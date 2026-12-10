@@ -23,14 +23,15 @@ Comprehensive lifecycle playbook for authoring and restructuring AgentSkills and
     3. *50-Item Stress Test*: Ensure the capability belongs in a scalable domain index rather than polluting high-level entry points.
 - **Done when:** Domain owner (Skill vs Mission), target L1 index, triggers, and completion criteria are explicitly defined.
 
-### 2. Choose Invocation & Frontmatter
-- **Model-discoverable**: Write a concise, trigger-rich, third-person `description`; omit `disable-model-invocation`.
-- **Manual-only**: Set `disable-model-invocation: true`; write a clear human-facing summary in `description`.
-- **User-invocable**: Set `user-invocable: true` if the skill should appear in user slash-command palettes.
-- **Frontmatter Fields**: Required: `name`, `description`. Supported: `disable-model-invocation`, `user-invocable`, `argument-hint`, `allowed-tools`. Add optional fields only when they alter runtime discovery or behavior.
-- **Done when:** Frontmatter matches the actual execution pathway without unnecessary tags.
+### 2. Set Manual Invocation & Frontmatter
+- **Manual-only by default for every skill created or revised:** set `disable-model-invocation: true`. Never omit it or make a skill model-discoverable unless the user explicitly requests an exception for that specific skill.
+- Set `user-invocable: true` so the user can invoke the skill from the slash-command palette, unless the user explicitly requests otherwise. Do not treat index registration as permission to invoke it automatically.
+- Write a clear human-facing `description`; required fields are `name` and `description`. Supported optional fields include `argument-hint` and `allowed-tools`; add them only when they alter runtime behavior.
+- When revising an existing model-discoverable skill, flag the change to manual invocation and update its routes to preserve this boundary; do not silently change unrelated skills.
+- **Done when:** frontmatter and routes consistently require manual invocation, except for a specific user-authorized exception.
 
 ### 3. Structure the Procedure (Progressive Disclosure)
+- **Authoring language (mandatory):** Write all new and revised skill or mission authoring text in English, including frontmatter descriptions, instructions, and explanatory reference files. When revising an existing skill or mission, translate its authoring text to English. Preserve required user-facing output languages, literal labels, quotations, source data, and technical identifiers.
 - **Lean Core (`SKILL.md`)**:
   - Keep under 150 lines. Focus strictly on the primary operational sequence.
   - End every major step with a checkable completion criterion.
@@ -42,7 +43,7 @@ Comprehensive lifecycle playbook for authoring and restructuring AgentSkills and
 - **Done when:** Every planned resource has a single responsibility and a direct pointer from `SKILL.md`.
 
 ### 4. Draft, Test, and Validate
-- **Draft files**: Use clear, concise markdown with high semantic density.
+- **Draft files**: Use clear, concise English Markdown with high semantic density. Review the authored files for compliance with the language rule before running the validator.
 - **Syntax & Schema Validation**:
   - Run `python {baseDir}/scripts/quick_validate.py <skill-directory>` to verify frontmatter, schema, and local relative link integrity.
   - Execute focused tests for any bundled scripts in `scripts/`.

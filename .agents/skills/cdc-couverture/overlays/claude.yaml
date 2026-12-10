@@ -1,0 +1,3 @@
+frontmatter:
+  allowed-tools: "Read, Write, Glob, Grep, AskUserQuestion, WebFetch, Bash(python3:*), Bash(python:*), Bash(py:*), mcp__axelor-lookup__code_versions, mcp__axelor-lookup__code_search, mcp__axelor-lookup__code_resolve, mcp__axelor-lookup__code_read"
+  argument-hint: "<fichier du CDC (.xlsx, .docx, .md)> [version AOS, ex. 9.1.9]"

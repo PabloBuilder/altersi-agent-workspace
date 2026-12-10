@@ -4,12 +4,17 @@ Routing map for maintaining the MCP server, separate Bridge, and session-sync ex
 
 ---
 
+## Development service operations
+- **Axelor source lookup**: For standard Axelor source evidence, use `axelor-lookup` (`code_search`, `code_read`), disabled by default in `.pi/mcp.json`; enable it manually and reload the client if needed. Discover runtime schemas before use. If unavailable, report the limitation rather than inventing evidence. For live ERP data, models, views and configuration, prefer Agentic Axelor MCP; source lookup does not establish instance state.
+- **GitLab** (repositories, merge requests, pipelines, CI): [GitLab CLI guidance](knowledge/gitlab/cli.md). CLI installation is separate; writes require explicit authorization.
+
 ## 1. Technical Documentation & Specs
 - **Setup and supported workflow**: [README](../README.md) (Bridge startup, browser session sync, MCP configuration).
 - **Architecture and Bridge contract**: Read [Architecture](docs/ARCHITECTURE.md) or [Bridge protocol](docs/bridge-protocol.md) only when the touched behavior depends on them (separate processes, session persistence, registry endpoints).
 - **Developer commands and CLI**: [Developer guide](docs/DEV_GUIDE.md).
 - **Axelor Open Suite XML matrix**: [Axelor index](Axelor-index.md).
 - **Context refresh**: When architecture or agent docs may have drifted, use the [on-demand refresh skill](skills/context-architecture-maintainer/SKILL.md) with its [dependency register](docs/context-freshness.md); do not run it on every task.
+- **Project context graph**: On request, [bootstrap or update a technical project's semantic context architecture](skills/project-context-architecture/SKILL.md); discussion alone does not authorize edits.
 
 The session handoff is not an evergreen architecture reference.
 

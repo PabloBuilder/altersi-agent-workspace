@@ -1,0 +1,250 @@
+Title	Path	Source URL	Version
+Introduction	index.md	https://docs.axelor.com/aos/en/8.4/	8.4
+CRM	aom/crm/crm_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/crm/crm_intro	8.4
+Custom filters	aom/custom-filters/index.md	https://docs.axelor.com/aos/en/8.4/aom/custom-filters/	8.4
+DMS	aom/dms/dms_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/dms/dms_intro	8.4
+Connexion biométrique	aom/general_presentation/advanced/Biometrique/index.md	https://docs.axelor.com/aos/en/8.4/aom/general_presentation/advanced/Biometrique	8.4
+OCR	aom/general_presentation/advanced/OCR/index.md	https://docs.axelor.com/aos/en/8.4/aom/general_presentation/advanced/OCR	8.4
+Offline mode	aom/general_presentation/advanced/offline/index.md	https://docs.axelor.com/aos/en/8.4/aom/general_presentation/advanced/offline	8.4
+General features & Configuration	aom/general_presentation/basic/basic_features_config/index.md	https://docs.axelor.com/aos/en/8.4/aom/general_presentation/basic/basic_features_config	8.4
+General overview	aom/general_presentation/basic/introduction/index.md	https://docs.axelor.com/aos/en/8.4/aom/general_presentation/basic/introduction	8.4
+Helpdesk	aom/helpdesk/helpdesk_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/helpdesk/helpdesk_intro	8.4
+Human Ressources	aom/hr/hr_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/hr/hr_intro	8.4
+Inbox Module	aom/inbox/index.md	https://docs.axelor.com/aos/en/8.4/aom/inbox/	8.4
+Intervention	aom/intervention/intervention_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/intervention/intervention_intro	8.4
+Manufacturing	aom/manufacturing/manufacturing_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/manufacturing/manufacturing_intro	8.4
+Additional features	aom/other_features/index.md	https://docs.axelor.com/aos/en/8.4/aom/other_features/	8.4
+Project	aom/project/project_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/project/project_intro	8.4
+Purchases	aom/purchase/purchase_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/purchase/purchase_intro	8.4
+Quality	aom/quality/quality_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/quality/quality_intro	8.4
+Sales	aom/sale/sale_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/sale/sale_intro	8.4
+Stock	aom/stock/stock_intro/index.md	https://docs.axelor.com/aos/en/8.4/aom/stock/stock_intro	8.4
+Employee file	aos/RH/employe_file/index.md	https://docs.axelor.com/aos/en/8.4/aos/RH/employe_file	8.4
+Expenses and extra hours	aos/RH/expenses/index.md	https://docs.axelor.com/aos/en/8.4/aos/RH/expenses	8.4
+Hiring Process	aos/RH/job_offer/index.md	https://docs.axelor.com/aos/en/8.4/aos/RH/job_offer	8.4
+Management of leave requests	aos/RH/off_days/index.md	https://docs.axelor.com/aos/en/8.4/aos/RH/off_days	8.4
+Introduction to the HR app	aos/RH/rh_intro/index.md	https://docs.axelor.com/aos/en/8.4/aos/RH/rh_intro	8.4
+Bonuses / Lunch vouchers / Payroll Preparation	aos/RH/tickets/index.md	https://docs.axelor.com/aos/en/8.4/aos/RH/tickets	8.4
+Timesheets	aos/RH/time_manag/index.md	https://docs.axelor.com/aos/en/8.4/aos/RH/time_manag	8.4
+Training and Appraisal	aos/RH/training/index.md	https://docs.axelor.com/aos/en/8.4/aos/RH/training	8.4
+Accounting entries	aos/accounting/acc_entry/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/acc_entry	8.4
+Analytical accounting	aos/accounting/analytic/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/analytic	8.4
+Invoicing late payments	aos/accounting/billing_interest/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/billing_interest	8.4
+Accounting closure	aos/accounting/close_account/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/close_account	8.4
+Accounting app configurations	aos/accounting/config_accounting/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/config_accounting	8.4
+Accounting reports	aos/accounting/custom_reports/account-reports/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/custom_reports/account-reports	8.4
+Cut-off batch (forecasted supplier/customer invoices)	aos/accounting/cut_off/batch_FNP/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/cut_off/batch_FNP	8.4
+Cut-off batch (prepaid expenses / deferred incomes)	aos/accounting/cut_off/batch_PCA/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/cut_off/batch_PCA	8.4
+Cut-off settings	aos/accounting/cut_off/config_cut_off/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/cut_off/config_cut_off	8.4
+Entering a cut-off period from an invoice / accounting entry (move)	aos/accounting/cut_off/cut_off_entry/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/cut_off/cut_off_entry	8.4
+Cut-off	aos/accounting/cut_off/intro/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/cut_off/intro	8.4
+Fee statement	aos/accounting/das2/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/das2	8.4
+Debt recovery	aos/accounting/debt_recovery/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/debt_recovery	8.4
+Payment schedule & discount	aos/accounting/duedate&discount/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/duedate&discount	8.4
+Factoring	aos/accounting/factoring/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/factoring	8.4
+General and accounting configurations of fixed assets	aos/accounting/fixed_assets/config_immo/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/fixed_assets/config_immo	8.4
+Create a fixed asset in AOS	aos/accounting/fixed_assets/create_asset/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/fixed_assets/create_asset	8.4
+Depreciation & move lines	aos/accounting/fixed_assets/depreciation/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/fixed_assets/depreciation	8.4
+Fixed assets : an introduction	aos/accounting/fixed_assets/intro/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/fixed_assets/intro	8.4
+Split or dispose of a fixed asset	aos/accounting/fixed_assets/other_actions/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/fixed_assets/other_actions	8.4
+Reporting	aos/accounting/fixed_assets/report/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/fixed_assets/report	8.4
+FEC Import	aos/accounting/import-fec/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/import-fec	8.4
+Accounting lettering	aos/accounting/lettering/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/lettering	8.4
+Mass entry	aos/accounting/mass_entry/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/mass_entry	8.4
+Move templates	aos/accounting/move_line_model/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/move_line_model	8.4
+Taxes	aos/accounting/taxes/index.md	https://docs.axelor.com/aos/en/8.4/aos/accounting/taxes	8.4
+Backup	aos/admin/backup/index.md	https://docs.axelor.com/aos/en/8.4/aos/admin/backup	8.4
+Management of schedules, modules and help	aos/admin/diver/index.md	https://docs.axelor.com/aos/en/8.4/aos/admin/diver	8.4
+Groups management	aos/admin/manage_groups/index.md	https://docs.axelor.com/aos/en/8.4/aos/admin/manage_groups	8.4
+Management of rights	aos/admin/manage_rights/index.md	https://docs.axelor.com/aos/en/8.4/aos/admin/manage_rights	8.4
+Role management	aos/admin/manage_roles/index.md	https://docs.axelor.com/aos/en/8.4/aos/admin/manage_roles	8.4
+User management	aos/admin/manage_users/index.md	https://docs.axelor.com/aos/en/8.4/aos/admin/manage_users	8.4
+Model & view management	aos/admin/manage_view/index.md	https://docs.axelor.com/aos/en/8.4/aos/admin/manage_view	8.4
+API Siren	aos/base/api-siren/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/api-siren	8.4
+Calendar	aos/base/calendar/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/calendar	8.4
+Company file	aos/base/company/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/company	8.4
+Base app configurations	aos/base/config_base/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/config_base	8.4
+Document management	aos/base/doc_management/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/doc_management	8.4
+Ergonomics & AOS settings	aos/base/ergonomy/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/ergonomy	8.4
+Messenger	aos/base/messenger/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/messenger	8.4
+Partner File	aos/base/partner/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/partner	8.4
+Product file	aos/base/product/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/product	8.4
+Teamwork	aos/base/teamwork/index.md	https://docs.axelor.com/aos/en/8.4/aos/base/teamwork	8.4
+Introduction into budget management	aos/budget/Intro/index.md	https://docs.axelor.com/aos/en/8.4/aos/budget/Intro	8.4
+Budget distribution	aos/budget/budget_distrib/index.md	https://docs.axelor.com/aos/en/8.4/aos/budget/budget_distrib	8.4
+Budget follow-up	aos/budget/budget_followup/index.md	https://docs.axelor.com/aos/en/8.4/aos/budget/budget_followup	8.4
+Budget key	aos/budget/budget_key/index.md	https://docs.axelor.com/aos/en/8.4/aos/budget/budget_key	8.4
+Budget report	aos/budget/budget_rapport/index.md	https://docs.axelor.com/aos/en/8.4/aos/budget/budget_rapport	8.4
+Configuration of a budget	aos/budget/config_budget/index.md	https://docs.axelor.com/aos/en/8.4/aos/budget/config_budget	8.4
+Budget versions management	aos/budget/versions/index.md	https://docs.axelor.com/aos/en/8.4/aos/budget/versions	8.4
+Follow-up of sale orders on business projects	aos/case_manage/add_case_order6/index.md	https://docs.axelor.com/aos/en/8.4/aos/case_manage/add_case_order6	8.4
+Project management	aos/case_manage/create_project1/index.md	https://docs.axelor.com/aos/en/8.4/aos/case_manage/create_project1	8.4
+Create task	aos/case_manage/create_task2/index.md	https://docs.axelor.com/aos/en/8.4/aos/case_manage/create_task2	8.4
+Expenses & Reporting	aos/case_manage/expense_account8/index.md	https://docs.axelor.com/aos/en/8.4/aos/case_manage/expense_account8	8.4
+Business project invoicing	aos/case_manage/facturation9/index.md	https://docs.axelor.com/aos/en/8.4/aos/case_manage/facturation9	8.4
+Generate a business project from a sale quotation	aos/case_manage/generate_case5/index.md	https://docs.axelor.com/aos/en/8.4/aos/case_manage/generate_case5	8.4
+Time planning	aos/case_manage/plan_work_hours3/index.md	https://docs.axelor.com/aos/en/8.4/aos/case_manage/plan_work_hours3	8.4
+Purchase via business project	aos/case_manage/purchase_from_case7/index.md	https://docs.axelor.com/aos/en/8.4/aos/case_manage/purchase_from_case7	8.4
+Resource booking	aos/case_manage/reserve_ressource4/index.md	https://docs.axelor.com/aos/en/8.4/aos/case_manage/reserve_ressource4	8.4
+Contract batch	aos/contracts/batch_contract/index.md	https://docs.axelor.com/aos/en/8.4/aos/contracts/batch_contract	8.4
+YEB/YER Contracts	aos/contracts/bfa-rfa/index.md	https://docs.axelor.com/aos/en/8.4/aos/contracts/bfa-rfa	8.4
+Create a contract	aos/contracts/create_contract/index.md	https://docs.axelor.com/aos/en/8.4/aos/contracts/create_contract	8.4
+Contract templates	aos/contracts/model_contract/index.md	https://docs.axelor.com/aos/en/8.4/aos/contracts/model_contract	8.4
+Catalogs	aos/crm/catalog/index.md	https://docs.axelor.com/aos/en/8.4/aos/crm/catalog	8.4
+CRM app settings	aos/crm/config_crm/index.md	https://docs.axelor.com/aos/en/8.4/aos/crm/config_crm	8.4
+Contacts	aos/crm/contact_lead/index.md	https://docs.axelor.com/aos/en/8.4/aos/crm/contact_lead	8.4
+Events	aos/crm/event/index.md	https://docs.axelor.com/aos/en/8.4/aos/crm/event	8.4
+Leads	aos/crm/lead/index.md	https://docs.axelor.com/aos/en/8.4/aos/crm/lead	8.4
+Opportunities	aos/crm/opportunity/index.md	https://docs.axelor.com/aos/en/8.4/aos/crm/opportunity	8.4
+Prospects	aos/crm/prospect/index.md	https://docs.axelor.com/aos/en/8.4/aos/crm/prospect	8.4
+Reportings	aos/crm/report/index.md	https://docs.axelor.com/aos/en/8.4/aos/crm/report	8.4
+Tour	aos/crm/tour/index.md	https://docs.axelor.com/aos/en/8.4/aos/crm/tour	8.4
+Fleet	aos/fleet/index.md	https://docs.axelor.com/aos/en/8.4/aos/fleet	8.4
+Cash management	aos/forecast/index.md	https://docs.axelor.com/aos/en/8.4/aos/forecast	8.4
+Configure an intervention	aos/intervention/configure-intervention/index.md	https://docs.axelor.com/aos/en/8.4/aos/intervention/configure-intervention	8.4
+Contracts and batches	aos/intervention/contrat-batch/index.md	https://docs.axelor.com/aos/en/8.4/aos/intervention/contrat-batch	8.4
+Customer requests	aos/intervention/demande-client/index.md	https://docs.axelor.com/aos/en/8.4/aos/intervention/demande-client	8.4
+Introduction into Intervention module	aos/intervention/intervention_intro/index.md	https://docs.axelor.com/aos/en/8.4/aos/intervention/intervention_intro	8.4
+Survey generation	aos/intervention/quiz/index.md	https://docs.axelor.com/aos/en/8.4/aos/intervention/quiz	8.4
+Invoicing app settings	aos/invoicing/config_invoice/index.md	https://docs.axelor.com/aos/en/8.4/aos/invoicing/config_invoice	8.4
+Create an invoice	aos/invoicing/create_invoice/index.md	https://docs.axelor.com/aos/en/8.4/aos/invoicing/create_invoice	8.4
+Credit note	aos/invoicing/credit_note/index.md	https://docs.axelor.com/aos/en/8.4/aos/invoicing/credit_note	8.4
+Invoicing late payments	aos/invoicing/late_payments/index.md	https://docs.axelor.com/aos/en/8.4/aos/invoicing/late_payments	8.4
+Statements on invoices	aos/invoicing/mentions/index.md	https://docs.axelor.com/aos/en/8.4/aos/invoicing/mentions	8.4
+Marketing	aos/marketing/index.md	https://docs.axelor.com/aos/en/8.4/aos/marketing	8.4
+Assets management	aos/parc-client/index.md	https://docs.axelor.com/aos/en/8.4/aos/parc-client	8.4
+Workshop management	aos/production/atelier/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/atelier	8.4
+Barcode	aos/production/barcode/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/barcode	8.4
+Cost calculation	aos/production/calculate_costs/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/calculate_costs	8.4
+Capacity & scheduling	aos/production/capacity/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/capacity	8.4
+Configurators	aos/production/configurator/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/configurator	8.4
+Manufacturing app	aos/production/machines_posts/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/machines_posts	8.4
+Bill of materials: create a product, a bill of materials and a production process	aos/production/nomenclature/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/nomenclature	8.4
+Manufacturing orders	aos/production/of/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/of	8.4
+Sales and Operations planning (S&OP) / Master manufacturing Schedule (MPS)	aos/production/pic_pdp/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/pic_pdp	8.4
+Outsourcing	aos/production/sous_traitance/index.md	https://docs.axelor.com/aos/en/8.4/aos/production/sous_traitance	8.4
+Purchases app settings	aos/purchases/config_purchase/index.md	https://docs.axelor.com/aos/en/8.4/aos/purchases/config_purchase	8.4
+Product file	aos/purchases/product/index.md	https://docs.axelor.com/aos/en/8.4/aos/purchases/product	8.4
+Purchase order	aos/purchases/purchase_order/index.md	https://docs.axelor.com/aos/en/8.4/aos/purchases/purchase_order	8.4
+Internal Purchase Request	aos/purchases/purchase_request/index.md	https://docs.axelor.com/aos/en/8.4/aos/purchases/purchase_request	8.4
+Supplier file	aos/purchases/supplier/index.md	https://docs.axelor.com/aos/en/8.4/aos/purchases/supplier	8.4
+Supplier price list	aos/purchases/supplier-price-list/index.md	https://docs.axelor.com/aos/en/8.4/aos/purchases/supplier-price-list	8.4
+Purchase quotations	aos/purchases/supplier_quote/index.md	https://docs.axelor.com/aos/en/8.4/aos/purchases/supplier_quote	8.4
+Quality module configurations	aos/quality/config_quality/index.md	https://docs.axelor.com/aos/en/8.4/aos/quality/config_quality	8.4
+Quality improvement sheet	aos/quality/create_quality_file/index.md	https://docs.axelor.com/aos/en/8.4/aos/quality/create_quality_file	8.4
+Control plan & control entries	aos/quality/gamme_control/index.md	https://docs.axelor.com/aos/en/8.4/aos/quality/gamme_control	8.4
+Quality alerts	aos/quality/quality_alert/index.md	https://docs.axelor.com/aos/en/8.4/aos/quality/quality_alert	8.4
+Quality control	aos/quality/quality_control/index.md	https://docs.axelor.com/aos/en/8.4/aos/quality/quality_control	8.4
+GDPR	aos/rgpd/index.md	https://docs.axelor.com/aos/en/8.4/aos/rgpd	8.4
+Complementary products	aos/sales/add_product/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/add_product	8.4
+Managing transport rates	aos/sales/bareme-transport/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/bareme-transport	8.4
+Pricing	aos/sales/baremes/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/baremes	8.4
+Cart	aos/sales/basket/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/basket	8.4
+Blockings	aos/sales/blocage/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/blocage	8.4
+Customer file	aos/sales/client_file/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/client_file	8.4
+Sale orders	aos/sales/commande_client/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/commande_client	8.4
+Sales app configuration	aos/sales/configuration/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/configuration	8.4
+Sales configurators	aos/sales/configurator/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/configurator	8.4
+Sale quotation	aos/sales/devis-client/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/devis-client	8.4
+Packs management	aos/sales/manage_packs/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/manage_packs	8.4
+Partial validation of sale quotation lines	aos/sales/partial-validation/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/partial-validation	8.4
+Sales price list	aos/sales/price_list_sales/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/price_list_sales	8.4
+Product file	aos/sales/product_file/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/product_file	8.4
+Quotation template	aos/sales/quote_model/index.md	https://docs.axelor.com/aos/en/8.4/aos/sales/quote_model	8.4
+Allotment & reservation	aos/stock/allocations/index.md	https://docs.axelor.com/aos/en/8.4/aos/stock/allocations	8.4
+Logistical forms	aos/stock/file_log/index.md	https://docs.axelor.com/aos/en/8.4/aos/stock/file_log	8.4
+Inventory	aos/stock/inventories/index.md	https://docs.axelor.com/aos/en/8.4/aos/stock/inventories	8.4
+Internal stock moves	aos/stock/moves/index.md	https://docs.axelor.com/aos/en/8.4/aos/stock/moves	8.4
+Configuration of Stock Management app	aos/stock/stock_intro/index.md	https://docs.axelor.com/aos/en/8.4/aos/stock/stock_intro	8.4
+Stock location	aos/stock/stock_location/index.md	https://docs.axelor.com/aos/en/8.4/aos/stock/stock_location	8.4
+Tracking numbers	aos/stock/track_number/index.md	https://docs.axelor.com/aos/en/8.4/aos/stock/track_number	8.4
+MRP : material requirement planning	aos/supplychain/CBN_stock_rules/index.md	https://docs.axelor.com/aos/en/8.4/aos/supplychain/CBN_stock_rules	8.4
+Allocations & reservations	aos/supplychain/allocations2/index.md	https://docs.axelor.com/aos/en/8.4/aos/supplychain/allocations2	8.4
+Cheque deposit	aos/treasury/cheque_remittance/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/cheque_remittance	8.4
+Types of bank orders	aos/treasury/ordre_bancaire/bank_order_type/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/ordre_bancaire/bank_order_type	8.4
+Configure bank orders	aos/treasury/ordre_bancaire/config_bank_order/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/ordre_bancaire/config_bank_order	8.4
+Create/cancel a bank order	aos/treasury/ordre_bancaire/create_bank_order/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/ordre_bancaire/create_bank_order	8.4
+Accounting bank order entries	aos/treasury/ordre_bancaire/enter_bank_order/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/ordre_bancaire/enter_bank_order	8.4
+Payment entries	aos/treasury/payment-entry/config-payment_entry/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/payment-entry/config-payment_entry	8.4
+Enter payments via the payment assistant	aos/treasury/payment-entry/payment-entry-assistant/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/payment-entry/payment-entry-assistant	8.4
+Entering payments from the invoice / move	aos/treasury/payment-entry/payment_entry-invoicing/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/payment-entry/payment_entry-invoicing	8.4
+Bank statements	aos/treasury/rappro_bancaire/bank_statement/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/rappro_bancaire/bank_statement	8.4
+Principles of bank reconciliation and configurations	aos/treasury/rappro_bancaire/config_rappro/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/rappro_bancaire/config_rappro	8.4
+Create and perform a bank reconciliation	aos/treasury/rappro_bancaire/create_bank_reconcile/index.md	https://docs.axelor.com/aos/en/8.4/aos/treasury/rappro_bancaire/create_bank_reconcile	8.4
+Purchase | Axelor Open Suite	category/achat/index.md	https://docs.axelor.com/aos/en/8.4/category/achat	8.4
+Purchases | Axelor Open Suite	category/achats/index.md	https://docs.axelor.com/aos/en/8.4/category/achats	8.4
+Administration | Axelor Open Suite	category/administration/index.md	https://docs.axelor.com/aos/en/8.4/category/administration	8.4
+Base | Axelor Open Suite	category/base/index.md	https://docs.axelor.com/aos/en/8.4/category/base	8.4
+Cashmag | Axelor Open Suite	category/cashmag/index.md	https://docs.axelor.com/aos/en/8.4/category/cashmag	8.4
+Accounting | Axelor Open Suite	category/comptabilit%C3%A9/index.md	https://docs.axelor.com/aos/en/8.4/category/comptabilit%C3%A9	8.4
+Contracts | Axelor Open Suite	category/contrats/index.md	https://docs.axelor.com/aos/en/8.4/category/contrats	8.4
+CRM | Axelor Open Suite	category/crm/index.md	https://docs.axelor.com/aos/en/8.4/category/crm	8.4
+CRM | Axelor Open Suite	category/crm-1/index.md	https://docs.axelor.com/aos/en/8.4/category/crm-1	8.4
+Cut-off | Axelor Open Suite	category/cut-off/index.md	https://docs.axelor.com/aos/en/8.4/category/cut-off	8.4
+Data capture | Axelor Open Suite	category/data-capture/index.md	https://docs.axelor.com/aos/en/8.4/category/data-capture	8.4
+EBICS | Axelor Open Suite	category/ebics/index.md	https://docs.axelor.com/aos/en/8.4/category/ebics	8.4
+Invoicing | Axelor Open Suite	category/facturation/index.md	https://docs.axelor.com/aos/en/8.4/category/facturation	8.4
+File Generator | Axelor Open Suite	category/file-generator/index.md	https://docs.axelor.com/aos/en/8.4/category/file-generator	8.4
+Custom filters | Axelor Open Suite	category/filtres-personnalis%C3%A9s/index.md	https://docs.axelor.com/aos/en/8.4/category/filtres-personnalis%C3%A9s	8.4
+Additional features | Axelor Open Suite	category/fonctionnalit%C3%A9s-annexes/index.md	https://docs.axelor.com/aos/en/8.4/category/fonctionnalit%C3%A9s-annexes	8.4
+Advanced features | Axelor Open Suite	category/fonctionnalit%C3%A9s-avanc%C3%A9es/index.md	https://docs.axelor.com/aos/en/8.4/category/fonctionnalit%C3%A9s-avanc%C3%A9es	8.4
+Basic features | Axelor Open Suite	category/fonctionnalit%C3%A9s-de-base/index.md	https://docs.axelor.com/aos/en/8.4/category/fonctionnalit%C3%A9s-de-base	8.4
+DMS | Axelor Open Suite	category/ged/index.md	https://docs.axelor.com/aos/en/8.4/category/ged	8.4
+Business project | Axelor Open Suite	category/gestion-%C3%A0-laffaire/index.md	https://docs.axelor.com/aos/en/8.4/category/gestion-%C3%A0-laffaire	8.4
+Budget management | Axelor Open Suite	category/gestion-budg%C3%A9taire/index.md	https://docs.axelor.com/aos/en/8.4/category/gestion-budg%C3%A9taire	8.4
+Gsuite | Axelor Open Suite	category/gsuite/index.md	https://docs.axelor.com/aos/en/8.4/category/gsuite	8.4
+Fixed assets | Axelor Open Suite	category/immobilisations/index.md	https://docs.axelor.com/aos/en/8.4/category/immobilisations	8.4
+Intervention | Axelor Open Suite	category/intervention/index.md	https://docs.axelor.com/aos/en/8.4/category/intervention	8.4
+Intervention | Axelor Open Suite	category/intervention-1/index.md	https://docs.axelor.com/aos/en/8.4/category/intervention-1	8.4
+Kardex | Axelor Open Suite	category/kardex/index.md	https://docs.axelor.com/aos/en/8.4/category/kardex	8.4
+Message Module | Axelor Open Suite	category/module-message/index.md	https://docs.axelor.com/aos/en/8.4/category/module-message	8.4
+Banking order | Axelor Open Suite	category/ordres-bancaires/index.md	https://docs.axelor.com/aos/en/8.4/category/ordres-bancaires	8.4
+Paybox | Axelor Open Suite	category/paybox/index.md	https://docs.axelor.com/aos/en/8.4/category/paybox	8.4
+General presentation of the mobile application | Axelor Open Suite	category/pr%C3%A9sentation-g%C3%A9n%C3%A9rale-de-lapplication-mobile/index.md	https://docs.axelor.com/aos/en/8.4/category/pr%C3%A9sentation-g%C3%A9n%C3%A9rale-de-lapplication-mobile	8.4
+Manufacturing | Axelor Open Suite	category/production/index.md	https://docs.axelor.com/aos/en/8.4/category/production	8.4
+Manufacturing | Axelor Open Suite	category/production-1/index.md	https://docs.axelor.com/aos/en/8.4/category/production-1	8.4
+Project | Axelor Open Suite	category/projet/index.md	https://docs.axelor.com/aos/en/8.4/category/projet	8.4
+Quality | Axelor Open Suite	category/qualit%C3%A9/index.md	https://docs.axelor.com/aos/en/8.4/category/qualit%C3%A9	8.4
+Quality | Axelor Open Suite	category/qualit%C3%A9-1/index.md	https://docs.axelor.com/aos/en/8.4/category/qualit%C3%A9-1	8.4
+Rapports comptables | Axelor Open Suite	category/rapports-comptables/index.md	https://docs.axelor.com/aos/en/8.4/category/rapports-comptables	8.4
+Bank reconciliation | Axelor Open Suite	category/rapprochement-bancaire/index.md	https://docs.axelor.com/aos/en/8.4/category/rapprochement-bancaire	8.4
+HR | Axelor Open Suite	category/rh/index.md	https://docs.axelor.com/aos/en/8.4/category/rh	8.4
+HR | Axelor Open Suite	category/rh-1/index.md	https://docs.axelor.com/aos/en/8.4/category/rh-1	8.4
+Payment entries | Axelor Open Suite	category/saisie-de-paiement/index.md	https://docs.axelor.com/aos/en/8.4/category/saisie-de-paiement	8.4
+Sale Channel | Axelor Open Suite	category/sale-channel/index.md	https://docs.axelor.com/aos/en/8.4/category/sale-channel	8.4
+Scheduler | Axelor Open Suite	category/scheduler/index.md	https://docs.axelor.com/aos/en/8.4/category/scheduler	8.4
+Shopify | Axelor Open Suite	category/shopify/index.md	https://docs.axelor.com/aos/en/8.4/category/shopify	8.4
+Stock management | Axelor Open Suite	category/stock/index.md	https://docs.axelor.com/aos/en/8.4/category/stock	8.4
+Stock | Axelor Open Suite	category/stock-1/index.md	https://docs.axelor.com/aos/en/8.4/category/stock-1	8.4
+Supplychain | Axelor Open Suite	category/supplychain/index.md	https://docs.axelor.com/aos/en/8.4/category/supplychain	8.4
+Helpdesk | Axelor Open Suite	category/support-client/index.md	https://docs.axelor.com/aos/en/8.4/category/support-client	8.4
+Financial management | Axelor Open Suite	category/tr%C3%A9sorerie/index.md	https://docs.axelor.com/aos/en/8.4/category/tr%C3%A9sorerie	8.4
+Sale | Axelor Open Suite	category/vente/index.md	https://docs.axelor.com/aos/en/8.4/category/vente	8.4
+Sales | Axelor Open Suite	category/ventes/index.md	https://docs.axelor.com/aos/en/8.4/category/ventes	8.4
+Xivo | Axelor Open Suite	category/xivo/index.md	https://docs.axelor.com/aos/en/8.4/category/xivo	8.4
+Cashmag	enterprise/cashmag/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/cashmag/	8.4
+EDI	enterprise/data-capture/EDI/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/data-capture/EDI	8.4
+Installation & Configuration	enterprise/data-capture/Installation/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/data-capture/Installation	8.4
+OCR connector	enterprise/data-capture/OCR/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/data-capture/OCR	8.4
+Technical architecture	enterprise/data-capture/architecture/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/data-capture/architecture	8.4
+Data Capture: Introduction	enterprise/data-capture/data-capture_intro/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/data-capture/data-capture_intro	8.4
+Factur-X	enterprise/data-capture/factur-x/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/data-capture/factur-x	8.4
+Rossum Connector	enterprise/data-capture/rossum/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/data-capture/rossum	8.4
+EBICS	enterprise/ebics/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/ebics/	8.4
+Edifact format	enterprise/file_generator/edifact/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/file_generator/edifact	8.4
+Introduction into File generator	enterprise/file_generator/fg_intro/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/file_generator/fg_intro	8.4
+Install & Configure File Generator	enterprise/file_generator/installation/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/file_generator/installation	8.4
+Gsuite : introduction	enterprise/g-suite/g-suite_intro/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/g-suite/g-suite_intro	8.4
+Kardex	enterprise/kardex/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/kardex/	8.4
+Paybox	enterprise/paybox/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/paybox/	8.4
+Sales Channels: Loyalty & Global Discount	enterprise/sale-channel/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/sale-channel/	8.4
+Calculate expenses	enterprise/scheduler/calculatecharges/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/scheduler/calculatecharges	8.4
+Colour code	enterprise/scheduler/code-color/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/scheduler/code-color	8.4
+Configure project planning	enterprise/scheduler/config-plan-projet/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/scheduler/config-plan-projet	8.4
+Configure Scheduler module	enterprise/scheduler/configuration/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/scheduler/configuration	8.4
+Events & planning lines	enterprise/scheduler/event&planlines/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/scheduler/event&planlines	8.4
+Include non-working days	enterprise/scheduler/non-workdays/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/scheduler/non-workdays	8.4
+Planning a project on an employee file	enterprise/scheduler/planning-project/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/scheduler/planning-project	8.4
+Planning a task	enterprise/scheduler/task/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/scheduler/task	8.4
+Shopify	enterprise/shopify/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/shopify/	8.4
+Xivo	enterprise/xivo/index.md	https://docs.axelor.com/aos/en/8.4/enterprise/xivo/	8.4
