@@ -10,13 +10,14 @@ CLI wrapper around [office-powerpoint-mcp-server](https://github.com/GongRzhe/Of
 
 ## Default design for new presentations
 
-For new presentations, read and follow [the Alter-si design system](alter-si/DESIGN.md) and its bundled template and assets by default. Reuse actual example slides and their existing objects and embedded assets, or verified matching layouts from the bundled template.
+For new presentations, read and follow [the Alter-si design system](alter-si/DESIGN.md) and its bundled template and assets by default. Reuse actual example slides or compose freely using the Alter-SI visual grammar and atomic components.
 
-**Art Direction Principles (details in `alter-si/DESIGN.md`)**:
-- **DA over rigid blocks**: Treat the Alter-si theme as a visual identity and design philosophy (palette, `Changa One` / `Poppins`, generous whitespace, `assets/image4.png` wordmark top-right on content slides) — never as a mandatory template of cards, footers, or arrow banners.
-- **Content-first & anti-monotony**: Choose each slide's layout from the message and vary compositions organically across consecutive slides.
-- **Optional accents**: Organic background shapes and 3D white illustrations are available accents, not mandatory decorations on every slide.
-- **No forced takeaway bars**: Only use a bottom banner or arrow sequence (`A ➔ B ➔ C`) when the content genuinely expresses a process, causal chain, or explicit summary.
+**Key Design Philosophy (details in `alter-si/DESIGN.md`)**:
+- **Art direction over templates**: Treat the Alter-SI theme as a visual identity and philosophy (palette, `Changa One` / `Poppins`, airy contrast, clear hierarchy) — never as a preset of blocks to repeat.
+- **Airy & Contrast-Driven**: Dominant white canvas with generous negative space. Drive hierarchy through typographic contrast (bold black display text, burgundy `#773344` accents/emphasis, clean black body text) and light pastel highlights (`#FFDB9C` pale gold, `#FFAB9A` coral) rather than heavy colored surfaces.
+- **Content-first & anti-monotony**: Let each slide's message dictate its own unique structure and rhythm; vary compositions naturally across consecutive slides.
+- **Optional brand accents**: Organic shapes, 3D white illustrations, and the `assets/image4.png` wordmark are optional — use them sparingly only when they genuinely strengthen balance or meaning.
+- **Full creative freedom**: Invent the layout that best serves each slide within this visual spirit.
 
 Starting from a blank slide and merely applying the palette, a generic theme or a logo is not an acceptable substitute. Verify the presentation visually against the source before claiming fidelity; if that is not possible, report the limitation. Use another design only when the user explicitly opts out or requests an alternative design or template. When editing an existing presentation, preserve its design unless the user requests a redesign. This route does not authorize overwriting the source template or other unrequested writes.
 

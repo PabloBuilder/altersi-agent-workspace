@@ -67,32 +67,23 @@ The following describes the user's supplied source and screenshot, not a generic
 
 The supplied screenshot is a visual reference for composition, not proof of font fidelity in every environment. In particular, visible text rendering can differ when fonts are substituted. Reproduce the actual source geometry and inspect rendering on the target system.
 
-## Design philosophy & optional composition patterns
+## Design philosophy
 
-Treat this file as an **art direction**, not a mandatory block template. Let the message dictate the layout — never force specific blocks, cards, arrows, or decorations onto every slide.
+Treat this file as an **art direction**, not a catalog of layouts to replicate. Let the message alone dictate how each slide is composed, while keeping the deck unmistakably Alter-SI through its visual tone and discipline.
 
 ### Core Principles
-- **Content-first hierarchy**: Choose the lightest structure that makes the slide's single core idea instantly scannable.
-- **Anti-monotony**: Avoid repeating the exact same layout across consecutive slides; vary rhythm naturally (e.g., editorial text, visual split, data/table, timeline, key metric, structured blocks) to match each slide's purpose.
-- **Generous whitespace**: Keep slides open and breathable. Negative space is part of the brand look.
-- **Subordinate brand accents**: Keep decorative graphics secondary to the message.
+- **Content-first**: Start from the single idea the slide must communicate, then invent the lightest, clearest visual structure for it.
+- **Anti-monotony**: Let consecutive slides breathe with different rhythms and visual weight so the deck never feels stamped from a single mold.
+- **Airy minimalism**: Keep the canvas predominantly white with generous negative space. Simplicity and breathing room are central to the brand look.
+- **Subordinate decoration**: Visual accents support comprehension and never compete with the message.
+- **Creative autonomy**: You have full freedom to design original compositions — never feel boxed into repeating any specific structure or element across slides.
 
-### Optional Asset Usage
-- **Organic background shapes** (`image1.png`, `image2.png`, `image7.png`, `image9.png`, etc.): Available to warm up a canvas or anchor a corner slightly cropped by the slide edge. Optional — leave a slide clean if it already feels balanced.
-- **3D white illustrations** (`assets/icon assets/`): Signature accents to use sparingly when the metaphor directly fits the content (e.g. `image19.png` AI/robot, `image12.png` framing/audit, `image20.png` launch/results, `image18.png` partnership, `image15.png` ideas/use cases). Do not force them as default decoration.
-
-### Optional Pattern Repertoire
-Use these as inspiration when they fit the message — never as a fixed checklist or rigid coordinate grid:
-- **3-Column Triptych** (echoes Slide 4): Useful for 3 parallel pillars, offerings, or steps; optionally accented with matching 3D illustrations.
-- **Asymmetric Hero + Stack**: One focal statement paired with concise supporting points (good for deep dives or architecture).
-- **Contrast Split-Screen**: Two side-by-side panels highlighting opposites (e.g., Before/After, Problem/Solution) using subtle Burgundy vs. Deep Teal accents.
-- **Linear Flow / Cascade**: Sequential stages linked with directional arrows — use **only** when illustrating a genuine process, causal chain, or escalation.
-- **Quadrants / Grid**: Compact grouped dimensions (e.g., governance layers, 2×2 comparisons).
-- **Editorial / Data / Timeline**: Freeform headline + concise body, big KPI callouts, clean tables/charts styled in the palette, or horizontal timelines (echoes Slide 6).
-
-### Scannability & Component Guidelines
-- Avoid dense prose walls; favor clear titles, short keywords, and tight supporting points (adapt typography and structure to the content rather than forcing a single card formula on every slide).
-- **Bottom banners & arrows are optional, never default**: Do **not** systematically add a bottom callout banner or `Step A ➔ Step B ➔ Outcome` arrow bar. Only include a synthesis footer or arrow sequence when the slide explicitly calls for a takeaway summary or a linear flow.
+### Visual Grammar
+- **Contrast-Driven Hierarchy**: Use scale, weight, and spacing first. Bold black for primary titles and numbers; Burgundy (`#773344`) for secondary emphasis and key figures; Warm off-white (`#FEF9F3`) for soft surfaces; Deep teal (`#115B6C`) sparingly as an accent.
+- **Light Pastel Highlights**: Favor pale gold (`#FFDB9C`) and coral (`#FFAB9A`) as light touches of emphasis rather than heavy filled blocks.
+- **Optional Brand Assets**: Organic shapes and 3D white illustrations are available from `assets/` to warm up a canvas or reinforce a concept when appropriate — omit them whenever a cleaner slide works better.
+- **Optional Wordmark**: Place `assets/image4.png` top-right `(8.15, 0.38, 1.40, 0.26)` when branding fits the slide, rather than mechanically on every page.
+- **Instant Scannability**: Favor crisp titles, short phrases, and purposeful visual grouping so every slide reads effortlessly at a glance.
 
 ## Composition guide
 
