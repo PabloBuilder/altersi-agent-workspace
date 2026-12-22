@@ -67,37 +67,22 @@ The following describes the user's supplied source and screenshot, not a generic
 
 The supplied screenshot is a visual reference for composition, not proof of font fidelity in every environment. In particular, visible text rendering can differ when fonts are substituted. Reproduce the actual source geometry and inspect rendering on the target system.
 
-## Creative content slides & Anti-Monotony Rule
+## Design Philosophy & Atomic Components
 
-**CRITICAL ANTI-MONOTONY RULE**: Never repeat the exact same card layout across consecutive slides. Varying layouts and incorporating background assets is mandatory to maintain executive engagement and deliver high-value presentations.
+**Core Principle**: Compose freely using the Alter-SI visual grammar rather than forcing rigid, identical card templates. Let the content dictate the structure while preserving the brand's airy, high-contrast aesthetic.
 
-### Mandatory Asset Integration
-1. **Background Organic Shapes (Never a bare clinical white canvas)**:
-   - Every content slide MUST integrate at least one bundled organic backdrop shape (`image1.png`, `image2.png`, `image7.png`, `image9.png`) positioned in an edge or corner (e.g. `(7.5, 3.2, 2.5, 2.3)` inches), slightly cropped by the slide boundary.
-2. **Iconic 3D White Illustrations**:
-   - The white dimensional illustrations in `assets/icon assets/` are signature brand assets. Use them prominently on key commercial, technical and conclusion slides:
-     - `image19.png` (3D Robot) for AI agent capabilities.
-     - `image12.png` (3D Clipboard) for rules, framing, and governance.
-     - `image20.png` (3D Rocket) for quick wins and immediate results.
-     - `image18.png` (3D Handshake) for partnership, trust, and Alter-SI value proposition.
-     - `image15.png` (3D Lightbulb) for business use cases and ROI.
-   - Placement pattern: Place the 3D illustration overlapping the top edge of rounded cards (as demonstrated on Slide 4 of the template), or anchored dynamically on a hero block.
+### Visual Grammar
+- **White Space & Lightness**: Keep the canvas predominantly white. Never overcrowd slides with heavy colored backgrounds or dense bullet lists.
+- **Highlight-Driven Hierarchy**: Use pale gold (`#FFDB9C`) or coral (`#FFAB9A`) highlight bars/tags behind `01..06` numbers, section labels, or key subtitles instead of full-color boxes.
+- **Color Roles**: Black for primary titles and numbers; Burgundy (`#773344`) for subtitles, key metrics/KPIs, and secondary emphasis; Warm off-white (`#FEF9F3`) for card surfaces; Deep teal (`#115B6C`) only as a secondary accent when needed.
+- **Organic Corner Anchors**: Frame slides with a bundled organic blob (`image1.png`, `image2.png`, `image7.png`, `image9.png`) cropped at a bottom corner or edge, keeping it subordinate to the content.
 
-### Repertoire of Validated Alter-SI Compositions
-Alternate deliberately among these 5 proven patterns across a deck:
-1. **The Iconic 3D Triptych (Slide 4 of Template)**:
-   - 3 tall vertical cards side-by-side (`w=2.85`, `h=2.45`, `top=1.85`).
-   - Each card is topped with an overlapping 3D white illustration (`image12.png`, `image19.png`, `image20.png`).
-   - Corner organic shape (`image1.png`) at bottom-right.
-   - Ideal for: 3 core promises, 3 offerings, 3 strategic pillars.
-2. **Asymmetric Hero + Stack**:
-   - Left: 1 prominent Hero Card (`w=4.20`, `h=2.80`) featuring the primary value message with an embedded 3D illustration.
-   - Right: 3 stacked horizontal compact cards (`w=4.60`, `h=0.85` each) detailing supporting factors.
-   - Corner organic shape (`image7.png`).
-   - Ideal for: Deep-dive topics, Architecture, Methodology.
-3. **Contrast Split-Screen (Before/After or Incompatible Worlds)**:
-   - 2 large cards side-by-side (`w=4.40`, `h=2.75` each) with distinct border weights and colors:
-     - Left: Warning / Danger / Unframed approach (Warm off-white with Burgundy `773344` border).
+### Atomic Building Blocks (Compose Freely)
+1. **Section Header**: Bold `0X` + Title in black at top-left, paired with a subtitle beneath preceded by a short vertical rule (`|`).
+2. **Highlighted Number Badge**: Bold `01..06` with a small offset `#FFDB9C` (or `#FFAB9A`) rectangle behind it (used in agendas, roadmaps, and numbered cards).
+3. **Cream Card (`#FEF9F3`)**: Rounded rectangle, borderless by default (or thin `#FFDB9C` border to spotlight one primary option). Inside: clean, airy prose or centered short text—avoid rigid bullet-and-arrow formulas.
+4. **Cardless 3D KPI**: White 3D illustration (`assets/icon assets/`) floating directly on the white canvas, above a large burgundy (`#773344`) figure and a short 2-line label.
+5. **Connected Flow / Roadmap**: Staggered cream cards linked by thin gray orthogonal connectors, optional dashed-border callout box for partners/transverse notes, and a dotted horizontal timeline arrow at the bottom.
      - Right: Serenity / Alter-SI integrated approach (Warm off-white with Deep Teal `115B6C` border, accented with `image18.png` Handshake icon).
    - Ideal for: Problem vs Solution, Commercial differentiation, Deterministic vs Probabilistic.
 4. **Linear Step Flow / Cascade (Domino Effect)**:

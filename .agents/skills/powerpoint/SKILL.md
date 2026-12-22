@@ -10,14 +10,14 @@ CLI wrapper around [office-powerpoint-mcp-server](https://github.com/GongRzhe/Of
 
 ## Default design for new presentations
 
-For new presentations, read and follow [the Alter-si design system](alter-si/DESIGN.md) and its bundled template and assets by default. Reuse actual example slides and their existing objects and embedded assets, or verified matching layouts from the bundled template.
+For new presentations, read and follow [the Alter-si design system](alter-si/DESIGN.md) and its bundled template and assets by default. Reuse actual example slides or compose freely using the Alter-SI visual grammar and atomic components.
 
-**Key Design & Layout Rules**:
-- **Anti-Monotony Rule**: Never repeat the exact same card layout across consecutive slides. Deliberately alternate among the 5 validated compositions: *Iconic 3D Triptych* (overlapping 3D icons), *Asymmetric Hero + Stack*, *Contrast Split-Screen*, *Linear Step Flow*, and *Security Shield Quadrants*.
-- **Mandatory Organic Assets**: Never leave bare, clinical white backgrounds on content slides. Place a bundled organic shape (`image1.png`, `image7.png`, `image2.png`, `image9.png`) in an edge or corner, cropped by the slide border.
-- **Brand 3D White Illustrations**: Actively feature the official 3D dimensional illustrations (`assets/icon assets/`) on key slides: `image19.png` (Robot/AI), `image12.png` (Clipboard/Framing), `image20.png` (Rocket/Fast Results), `image18.png` (Handshake/Partnership), `image15.png` (Lightbulb/Use Cases).
-- **Card Micro-Typography**: Inside cards, never write continuous prose. Enforce: `Category Tag (Burgundy)` + `Display Title (Changa One Teal)` + `Max 2 concise bullets (• Keyword in bold : 10-15 words)` + `Takeaway Callout Banner with sequence arrows (A ➔ B ➔ C)`.
-- **Alter-SI Wordmark**: Always position `assets/image4.png` at top-right `(8.15, 0.38, 1.40, 0.26)` on every content slide.
+**Key Design Philosophy**:
+- **Airy & Contrast-Driven**: Dominant white canvas with generous negative space. Hierarchy comes from typographic contrast (bold black display numbers/titles, burgundy `#773344` subtitles/KPIs, clean black body text) and **pastel highlights** (`#FFDB9C` pale gold, `#FFAB9A` coral) rather than heavy colored boxes.
+- **Anti-Monotony by Structure**: Vary slide structures naturally based on the message — alternate between card grids, cardless 3D KPIs, connected cascade roadmaps, 3-column comparisons, and clean agendas.
+- **Subtle Organic Anchors**: Place a bundled organic shape (`image1.png`, `image2.png`, `image7.png`, `image9.png`) in a corner or edge, cropped by the slide border, to frame the canvas without cluttering content.
+- **Atomic Components**: Compose with rounded cream cards (`#FEF9F3`, borderless or thin `#FFDB9C` border for emphasis), offset highlight bars behind `01..06` numbers, fine orthogonal connectors for flows, and dashed boxes for transverse/partner callouts. Use the 3D white illustrations (`assets/icon assets/`) sparingly where they add meaning (e.g., cardless KPIs or key pillars).
+- **Optional Wordmark**: Place `assets/image4.png` at top-right `(8.15, 0.38, 1.40, 0.26)` on cover/closing slides or when branding is requested, not forcibly on every content slide.
 
 Starting from a blank slide and merely applying the palette, a generic theme or a logo is not an acceptable substitute. Verify the presentation visually against the source before claiming fidelity; if that is not possible, report the limitation. Use another design only when the user explicitly opts out or requests an alternative design or template. When editing an existing presentation, preserve its design unless the user requests a redesign. This route does not authorize overwriting the source template or other unrequested writes.
 

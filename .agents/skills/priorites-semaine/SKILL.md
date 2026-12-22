@@ -17,10 +17,12 @@ Rédiger un message court, prêt à copier dans le canal de l'équipe, présenta
 
 ## Message
 - Commencer par « Bonjour à tous ! Voici mes priorités de la semaine : ».
-- Faire une liste unique avec une ligne concise par sujet, **par importance décroissante**. Commencer chaque ligne par un tiret simple suivi d'un espace (« - »), puis par le numéro de ticket ou le nom du sujet, suivi au besoin de « urgent » et de deux-points. Employer une formulation directe et courte, sans promettre une fin non confirmée.
+- Regrouper les sujets sous des rubriques simples adaptées à la semaine et aux usages du canal, par exemple « Avant-vente : », « Gestion / interne : », « Optimum : » ou « Seenorest : ». Distinguer clairement les sujets internes des sujets clients, sans inventer leur catégorie. Classer les rubriques et leurs sujets selon les priorités exprimées ou vérifiées ; si nécessaire, préciser que l'ordre est proposé.
+- Sous chaque rubrique, écrire une ligne concise par sujet, commençant par un tiret simple suivi d'un espace (« - »), puis par le numéro de ticket ou le nom du sujet et deux-points. Employer une formulation directe et courte, sans promettre une fin non confirmée.
+- Rédiger en texte simple, sans texte en gras ni autre mise en forme Markdown pour les rubriques.
 - Adopter un ton naturel et informel, proche des formulations de l'utilisateur, y compris une touche d'humour ou « ^^ » lorsqu'il les emploie. Éviter les détails et les formulations plus formelles que nécessaire.
 - Ne jamais utiliser le tiret cadratin « — » dans les réponses ou les brouillons ; préférer les deux-points, la virgule ou le point.
-- Après une ligne vide, ajouter une seule ligne « Contraintes : ... » si une absence, échéance, rendez-vous ou autre contrainte utile aux collègues est connue et pertinente. Regrouper les contraintes sur cette ligne.
+- Après une ligne vide, ajouter une seule ligne « Contraintes : ... » si une absence, un congé, un jour férié, une échéance, un rendez-vous ou une autre contrainte utile aux collègues est connu et pertinent. Regrouper les contraintes sur cette ligne et ne pas supposer qu'un jour férié est chômé sans confirmation.
 - Terminer à la ligne suivante par « Charge : ok », « Charge : élevée » ou la formulation fournie par l'utilisateur ; si inconnue, « Charge : à préciser ».
 - Précéder le brouillon d'un bref point sur les informations incertaines ou contradictoires lorsqu'il y en a. Ne pas ajouter de contexte inutile dans le message.
 

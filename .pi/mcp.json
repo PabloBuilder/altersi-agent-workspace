@@ -9,8 +9,7 @@
     },
     "axelor-lookup": {
       "url": "http://ia.alter-si.com:8790/mcp",
-      "description": "Recherche et lecture du code source Axelor",
-      "enabled": false
+      "description": "Recherche et lecture du code source Axelor"
     },
     "google-alter-si": {
       "url": "https://google-mcp.alter-si.com/mcp",
