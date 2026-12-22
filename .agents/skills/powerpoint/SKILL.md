@@ -12,12 +12,11 @@ CLI wrapper around [office-powerpoint-mcp-server](https://github.com/GongRzhe/Of
 
 For new presentations, read and follow [the Alter-si design system](alter-si/DESIGN.md) and its bundled template and assets by default. Reuse actual example slides and their existing objects and embedded assets, or verified matching layouts from the bundled template.
 
-**Key Design & Layout Rules**:
-- **Anti-Monotony Rule**: Never repeat the exact same card layout across consecutive slides. Deliberately alternate among the 5 validated compositions: *Iconic 3D Triptych* (overlapping 3D icons), *Asymmetric Hero + Stack*, *Contrast Split-Screen*, *Linear Step Flow*, and *Security Shield Quadrants*.
-- **Mandatory Organic Assets**: Never leave bare, clinical white backgrounds on content slides. Place a bundled organic shape (`image1.png`, `image7.png`, `image2.png`, `image9.png`) in an edge or corner, cropped by the slide border.
-- **Brand 3D White Illustrations**: Actively feature the official 3D dimensional illustrations (`assets/icon assets/`) on key slides: `image19.png` (Robot/AI), `image12.png` (Clipboard/Framing), `image20.png` (Rocket/Fast Results), `image18.png` (Handshake/Partnership), `image15.png` (Lightbulb/Use Cases).
-- **Card Micro-Typography**: Inside cards, never write continuous prose. Enforce: `Category Tag (Burgundy)` + `Display Title (Changa One Teal)` + `Max 2 concise bullets (• Keyword in bold : 10-15 words)` + `Takeaway Callout Banner with sequence arrows (A ➔ B ➔ C)`.
-- **Alter-SI Wordmark**: Always position `assets/image4.png` at top-right `(8.15, 0.38, 1.40, 0.26)` on every content slide.
+**Art Direction Principles (details in `alter-si/DESIGN.md`)**:
+- **DA over rigid blocks**: Treat the Alter-si theme as a visual identity and design philosophy (palette, `Changa One` / `Poppins`, generous whitespace, `assets/image4.png` wordmark top-right on content slides) — never as a mandatory template of cards, footers, or arrow banners.
+- **Content-first & anti-monotony**: Choose each slide's layout from the message and vary compositions organically across consecutive slides.
+- **Optional accents**: Organic background shapes and 3D white illustrations are available accents, not mandatory decorations on every slide.
+- **No forced takeaway bars**: Only use a bottom banner or arrow sequence (`A ➔ B ➔ C`) when the content genuinely expresses a process, causal chain, or explicit summary.
 
 Starting from a blank slide and merely applying the palette, a generic theme or a logo is not an acceptable substitute. Verify the presentation visually against the source before claiming fidelity; if that is not possible, report the limitation. Use another design only when the user explicitly opts out or requests an alternative design or template. When editing an existing presentation, preserve its design unless the user requests a redesign. This route does not authorize overwriting the source template or other unrequested writes.
 

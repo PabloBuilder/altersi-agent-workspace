@@ -14,20 +14,15 @@ A mini-agent may directly split an assigned row into independent requirements wi
 
 ## Lead-agent briefs
 
-For each row with a `Vérification nécessaire`, provide a short brief with: `row_id`, the precise missing fact, the most useful passage consulted and what it establishes or leaves open, the next targeted check, the first recommended connector, and a briefly justified `research` or `human` classification; add version or environment if relevant. `research` means an available source can probably resolve the issue; `human` means a client decision, human clarification or unavailable test is needed. Uncertainty alone does not rule out feasible research. State if no source could be consulted. No narrative reasoning, raw tool responses or exhaustive search lists. Briefs must enable resumption without repeating searches or inventing evidence. Preserve the source document's requirements and conditions.
+For each row with a `Vérification nécessaire`, provide a short brief with: `row_id`, the precise missing fact, the most useful passage consulted and what it establishes or leaves open, the next targeted check, the first recommended connector, and a briefly justified `research` or `human` classification; add version or environment if relevant. `research` means an available source can probably resolve the issue; `human` means a client decision, human clarification or unavailable test is needed. Uncertainty alone does not rule out feasible research. State if no source could be consulted. For a partial or conflicting historical match, include only the relevant CSV row and the decisive unresolved difference; do not send the full historical CSV. No narrative reasoning, raw tool responses or exhaustive search lists. Briefs must enable resumption without repeating searches or inventing evidence. Preserve the source document's requirements and conditions.
 
 ## Batch assignment
 
 After classifying briefs, save `research` IDs in a JSON array and run `../scripts/partition_grid.py --base <grille> --eligible <ids.json> --manifest <nouveau-manifeste>`. The script groups selected rows in source order into batches of at most four, including across sections, without modifying the grid. `human` rows remain unchanged with their caveat. The script does not determine research feasibility; it rejects existing manifests and duplicate IDs. It neither launches agents nor manages waves: the orchestrator keeps at most four mini-agents active, reuses a finished agent via `pendant_agent_message` for each subsequent batch, never assigns it two simultaneous batches, and respects any lower capacity. Give each batch an exclusive response path. Before launch, check that every assigned ID has a research brief.
 
-For each mini-agent, provide:
+At each mini-agent's initial launch, provide `verification-lignes.md`, the identified reference instance, read-only constraints and the prohibition on modifying other files, the base grid or Axelor data. Do not ask it to read all of `../SKILL.md`. A newly created child receives these instructions again.
 
-- the self-contained instructions `verification-lignes.md`; do not ask it to read all of `../SKILL.md`;
-- directly in the task, the complete assigned rows (all cells and `row_id` values), at most four, with only their corresponding briefs; do not provide or have it read the full grid or other batches' briefs;
-- the grid and source document paths only if a specific passage proves necessary, read-only;
-- its exclusive response CSV path;
-- the identified reference instance and read-only constraints; skill invocation authorizes necessary inspections without repeating that authorization in the prompt;
-- the prohibition on modifying other files, the base grid or Axelor data.
+For every batch, including follow-ups to the same child, provide directly the complete assigned rows (all cells and `row_id` values), at most four, only their corresponding briefs and an exclusive response CSV path. Resend session details only if changed. Give grid or source document paths read-only only if a specific passage is needed; do not provide the full grid or other batches' briefs.
 
 Do not select an ambiguous instance. Use explicitly agreed model and effort settings, subject to availability and effective profiles. Check calls and active Pendant configuration at execution time.
 

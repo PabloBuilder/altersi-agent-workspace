@@ -1,0 +1,1066 @@
+﻿Fonctionnalité,Décision,Conditions / limites,Mots-clés,Estimation historique
+ACHATS,,,,
+Gérer un achat fournisseur sans TVA dans le cadre d’une exportation.,STANDARD,,fournisseur ; achat ; TVA ; taxe sur la valeur ajoutée,
+Générer et suivre des demandes de prix et appels d’offres fournisseurs depuis les achats.,STANDARD,Paramétrage à inclure pour les consultations fournisseurs.,appel d’offres ; AO ; demande de prix ; consultation fournisseur ; achat,
+Alerter lorsqu’une facture fournisseur peut être débloquée après résolution d’un litige ou réception d’un reliquat.,SPÉCIFIQUE,Alerte après résolution d’un litige ou réception d’un reliquat ; la source indique que l’alerte n’est pas standard.,fournisseur ; achat ; litige ; réclamation fournisseur ; reliquat ; reste à livrer ; facture ; facturation,Estim (jours): 0.25
+Gérer une base de fournisseurs.,STANDARD,,fournisseur ; achat,
+Calculer les besoins de réapprovisionnement et générer les demandes d’achat.,STANDARD,,,
+Gérer les catalogues fournisseurs.,STANDARD,,fournisseur ; achat,
+Choisir un budget et consulter les consommations engagées et réalisées dès la demande d’achat.,STANDARD,,,Estim (jours): 0.0
+Regrouper les propositions d’achat issues du CBN par fournisseur avant validation et génération des commandes.,STANDARD,Avertissement en cas de délais dépassés.,CBN ; MRP ; calcul des besoins nets ; consolidation des propositions d’achat ; fournisseur,
+Contrôler la validité du certificat MASE des fournisseurs intervenant sur site et envoyer une alerte à l’expiration.,SPÉCIFIQUE,Courriel automatique au fournisseur à l’expiration du certificat.,fournisseur ; achat ; certificat MASE ; documents obligatoires,Estim (jours): 1.0
+"Contrôler les écarts entre commandes, réceptions et factures fournisseurs.",STANDARD,,fournisseur ; achat ; facture ; facturation ; rapprochement commande-réception-facture,
+"Rapprocher une facture fournisseur des quantités commandées, reçues et facturées.",STANDARD,,fournisseur ; achat ; facture ; facturation,Estim (jours): 0.0
+Gérer les demandes de prix et appels d’offres fournisseurs.,STANDARD,,appel d’offres ; AO ; demande de prix ; fournisseur ; achat,
+"Gérer les coordonnées, contacts, données bancaires, devise, transport et modalités de paiement sur la fiche fournisseur.",STANDARD,,fournisseur ; achat,
+"Émettre des demandes d’achat depuis les besoins, les valider puis les transformer en commandes.",PARAMÉTRAGE,Utilisation du calcul des besoins nets.,demande d’achat ; CBN ; calcul des besoins nets,Estim (jours): 0.5
+Affecter des emplacements précis par produit dans un entrepôt organisé en racks.,SPÉCIFIQUE,,emplacement ; rack ; entrepôt,Estim (jours): 0.75
+Alerter lorsque le cumul des besoins atteint le seuil de franco d’une commande fournisseur.,SPÉCIFIQUE,,fournisseur ; achat,Estim (jours): 0.25
+"Évaluer les fournisseurs selon la qualité, les délais, les coûts et leur segmentation.",STANDARD,,fournisseur ; achat,
+"Reprendre sur une commande les références fournisseur et internes, quantités, prix, remises, devise et dates attendues.",PARAMÉTRAGE,,fournisseur ; achat,Estim V2 (jours): 0.25
+Envoyer une commande fournisseur par courriel et conserver l’historique de l’envoi.,PARAMÉTRAGE,,fournisseur ; achat ; courriel ; historique d’envoi,Estim V2 (jours): 1.0
+Produire des étiquettes poissons à partir des informations de réception fournisseur.,PARAMÉTRAGE,Installation du module de gestion des étiquettes et paramétrage du premier modèle.,fournisseur ; achat,Estim V2 (jours): 1.5
+"Ventiler les frais réels de port, douane et frais généraux sur les produits reçus et leur coût de revient.",SPÉCIFIQUE,Ventilation des frais réels sur les produits reçus ; à distinguer du coefficient d’approche estimatif standard.,,Estim (jours): 4.0
+Générer une commande d’achat depuis une commande de vente.,STANDARD,,,
+"Gérer les contrats-cadres fournisseurs, prix négociés et conditions.",STANDARD,,fournisseur ; achat ; liste de prix,
+"Gérer les commandes de sous-traitance, plans de prévention, certificats et conformité.",PARAMÉTRAGE,Couverture partielle par achats et documents ; gestion métier des plans et certificats à configurer.,,Estim (jours): 1.0
+Suivre les litiges fournisseurs par alerte qualité reliée au fournisseur et à la réception.,PARAMÉTRAGE,Alerte qualité reliée au fournisseur et à la réception par un champ Studio ; retours et avoirs traités côté achat et facturation.,fournisseur ; achat ; litige ; réclamation fournisseur,Estim (jours): 0.25
+Suivre les stocks externes ou déportés chez des fournisseurs.,STANDARD,,fournisseur ; achat,
+Gérer les tarifs fournisseurs et les achats en plusieurs devises.,STANDARD,,fournisseur ; achat ; multidevise,
+"Importer ou connecter les tarifs Rexel, Schneider et Sonepar avec mise à jour régulière.",SPÉCIFIQUE,Connecteurs fournisseurs spécifiques ou imports à construire.,,
+Intégrer les frais d’approche au coût de revient.,STANDARD,,,
+Réaliser un inventaire tournant.,STANDARD,,,
+Lire automatiquement les documents fournisseurs par reconnaissance optique de caractères (OCR).,SPÉCIFIQUE,,OCR ; reconnaissance optique de caractères ; fournisseur ; achat,
+Générer automatiquement des commandes confirmées à partir des propositions d’achat.,PARAMÉTRAGE,Adaptation de la génération des commandes par CBN pour obtenir des commandes confirmées.,CBN ; calcul des besoins nets,Estim (jours): 0.5
+Coordonner les initiatives marketing et les approvisionnements par projet et workflow.,PARAMÉTRAGE,"Projet partagé avec tâches et jalons ; workflow BPM entre décisions et actions, prévisions et fiches articles communes.",,Estim (jours): 0.5
+Gérer les reliquats de commandes fournisseurs.,STANDARD,,fournisseur ; achat ; reliquat ; reste à livrer,
+Bloquer et débloquer le règlement d’une facture fournisseur selon le litige associé.,STANDARD,,fournisseur ; achat ; litige ; réclamation fournisseur ; facture ; facturation,
+Pouvoir bloquer le règlement des factures fournisseur tant que la totalité n'est pas réceptionnée,STANDARD,,,
+Pouvoir choisir le délai de paiement en fonction du fournisseur,STANDARD,,,
+Pouvoir demander des tarifs spécifiques aux transporteurs pour des affrètements,PARAMÉTRAGE,,,Estim (jours): 0.5
+"Pouvoir éditer le bon de réception marchandise associé, avec la ventilation en fonction des emplacements, avec notre référence et la référence fournisseur",STANDARD,,,
+Pouvoir envoyer des relances automatiques au fournisseurs,SPÉCIFIQUE,Relance par mail.,,Estim (jours): chiffré ligne 67
+Pouvoir envoyer les commandes en EDI à certains fournisseurs,SPÉCIFIQUE,,EDI ; échange de données informatisé,Estim (jours): pas chiffré ici
+"Pouvoir exporter des fichiers de tarifs de manière ciblée : par client, par famille, par fournisseur, par catégorie",STANDARD,Export des données au format CSV.,,
+Pouvoir faire un suivi PIC (besoin client / commande fournisseur),STANDARD,Visualisation des besoins via CBN et PIC ; saisie manuelle des prévisions.,,
+Pouvoir gérer le code fournisseur,STANDARD,Catalogue fournisseur.,,
+Pouvoir gérer les fournisseurs favoris d'un client,SPÉCIFIQUE,,,Estim (jours): 0.75
+Pouvoir gérer un minimum de commande par fournisseur,STANDARD,Catalogue fournisseurs.,,
+Pouvoir importer des fichiers de tarifs fournisseurs,STANDARD,,,
+Pouvoir importer des fichiers FAB-DIS des fournisseurs,SPÉCIFIQUE,,,Estim (jours): chiffré ligne 45
+Pouvoir mettre en attente une commande fournisseur jusqu'à ce que le Franco soit atteint,SPÉCIFIQUE,,,Estim (jours): 0.25
+Pouvoir relancer automatiquement les fournisseurs n’ayant pas répondu avec un accusé de réception de commande,SPÉCIFIQUE,,,Estim (jours): pas chiffré ici
+"Prévisionnel d'appro sur historique (12-24 sem., import)",PARAMÉTRAGE,Historique des ventes avec coefficient ou import ; statistiques avancées via SCM externe.,,Estim (jours): 1.0
+Réception en quarantaine avant contrôle,PARAMÉTRAGE,Emplacement exclu du stock disponible ; transfert interne après contrôle qualité.,,Estim (jours): 0.5
+"Réceptionner quantitativement/qualitativement, contrôler la conformité et lier stock/facture.",STANDARD,,,
+"recherche de fournisseurs : 
+- Nom de fournisseurs
+- Raison sociale
+- Ville
+- Code postal
+- Pays",STANDARD,Vue liste des tiers.,,
+référence article interne différente de la référence article fournisseur,STANDARD,,,
+Relance mail fournisseurs : pas d'accusé de réception/ relance préventive sur la livraison/ relance curative,SPÉCIFIQUE,Batch de relances par mail selon plusieurs critères.,,Estim (jours): 1.0
+Seuils d'autorisation (grosses commandes),PARAMÉTRAGE,"Workflow de validation BPM par seuil, à un ou plusieurs paliers.",,Estim (jours): 0.5
+"Sous-traitance (dépôt sous-traitant, coûts au PRI)",STANDARD,"OF ou phase sous-traitée ; commande d'achat générée, envoi des composants et réception du produit fini ; coût intégré au prix de revient.",ordre de fabrication ; OF ; prix de revient ; PRI,Estim (jours): 0.25
+Statut de commande + AR fournisseur,PARAMÉTRAGE,Statuts de commande natifs ; champ ou statut AR reçu à paramétrer pour les délais et quantités confirmés ; automatisation EDI possible.,accusé de réception ; AR,Estim (jours): 0.5
+Substitutions d'article,SPÉCIFIQUE,Grille de correspondance article–équivalent exploitable en achat et vente ; fonctionnalité spécifique à intégrer.,produit de remplacement ; équivalent,Estim (jours): 0.5
+"Suivi des commandes fournisseurs, délais et relances",STANDARD,,,
+"Suivre commandes fournisseurs, accusés de réception, délais et reliquats.",STANDARD,,AR ; accusé de réception,
+"Suivre les achats et enlèvements successifs réalisés au comptoir dans le cadre d’une commande ouverte, avec rattachement des BL et ventilation par affaire.",STANDARD,,bon de livraison ; BL,
+Tableau de bord BI,SPÉCIFIQUE,Pour la solution envisagée : licence pro et serveur Windows en cas d’actualisation programmée.,business intelligence,
+"Tarifs fournisseurs (prix net, multi-fournisseur, délai)",STANDARD,Catalogue fournisseur avec fournisseur principal.,,Estim (jours): 0.0
+Tenir les références et prix de plusieurs fournisseurs pour le même article.,STANDARD,,,
+traitement des retours clients,STANDARD,,,
+Ventes exceptionnelles et livraisons programmées,SPÉCIFIQUE,Livraisons planifiées par date ; exclusion des ventes exceptionnelles du prévisionnel par marquage spécifique ou via le SCM.,,Estim (jours): 0.25
+Voir la disponibilité par emplacement (quantité multiple),STANDARD,,,
+Vue sur les stocks chez les fournisseurs / disponibilité,STANDARD,,,
+"Workflow de validation à 1/ 2 niveaux (selon montant) avec délégation
+Envoi automatique du bon de commande par mail au fournisseur
+Informer le créateur de la demande à la validation de la commande",PARAMÉTRAGE,,,Estim (jours): 1.25
+ACHATS / STOCK ET LOGISTIQUE,,,,
+Acheter des quantités groupées dans le stock général puis imputer les consommations réelles aux différentes affaires.,STANDARD,,,
+Contrôler les sorties de stock par lot,STANDARD,Activer le numéro de suivi sur les articles concernés et saisir le lot pour les mouvements.,numéro de suivi,
+Définir des seuils min/max pour les stocks,STANDARD,"Paramétrer les règles de stock par produit et emplacement ; minimum, minimum de réapprovisionnement, quantité idéale et maximum.",minimum ; maximum,
+Réconcilier périodiquement le stock déporté,STANDARD,"Inventaire périodique par emplacement : saisie du physique, calcul des écarts et validation des régularisations ; cadence à organiser.",,
+Rendre visible le stock déporté des techniciens,STANDARD,Créer un emplacement par technicien et utiliser les mouvements internes pour transferts et consommations ; pas de module technicien dédié.,,
+Tracer les sorties de stock avec mise à jour en temps réel,STANDARD,À la réalisation du mouvement ; enregistrer la sortie avec le code associé.,mouvement de stock,
+CATALOGUE PRODUITS,,,,
+"Faire la création d'articles ""non référencés""",SPÉCIFIQUE,Création d'un article depuis une ligne de commande.,article hors catalogue,Estim (jours): 0.25
+Pouvoir générer des fiches produites à partir des éléments de la base produit,STANDARD,Fiche existante ; édition personnalisable.,,
+Pouvoir gérer le poids des produits,STANDARD,,,
+COMPTABILITÉ ET FINANCE,,,,
+Assister le lettrage des règlements groupés,STANDARD,Cas source : environ 100 factures en une passe ; performance et ergonomie à tester.,,Estim (jours): 0.0
+"Associer les familles d'articles/prestations à des comptes de produits et taxes, sous contrôle du service comptable.",STANDARD,,,
+"balance comparée, année N-1 ; N-2",SPÉCIFIQUE,,,Estim (jours): 0.5
+Budget filtré par service,PARAMÉTRAGE,Gestion des droits.,,Estim (jours): 0.5
+Calculer les intérêts des comptes courants d'associés et générer les écritures correspondantes.,STANDARD,,,
+Comptabilité analytique,PARAMÉTRAGE,,,
+Comptabilité analytique par affaire et gamme de produits,STANDARD,,,
+"Comptabilité BPF complète, l'entrepreneur peut saisir directement dans l'outil de gestion, pour chaque facture, le nombre de type d'apprenants, la durée de formation",PARAMÉTRAGE,,,
+Comptabilité multidevise,STANDARD,,comptabilité en devises,Estim (jours): 0.1
+"Comptabilité Qualiopi, même partielle - avec par ex. un workflow de documents obligatoires à uploader pour valider une facture (iso Baloop)",PARAMÉTRAGE,,,
+Définition de budgets par entité,STANDARD,,,
+Détecter les factures fournisseurs en doublon,STANDARD,"Avertissement à la saisie pour même numéro, même année et même fournisseur ; pas de détection sémantique.",facture fournisseur en double,Estim (jours): 0.0
+"Disposer d'une vue de révision détaillée des comptes : mouvements lettrés, non lettrés, lettrage complet/partiel et soldes.",STANDARD,,,
+Donner à 5–6 utilisateurs nommés un accès multi-modules selon leurs rôles et à l’expert-comptable un accès en lecture seule.,STANDARD,,,
+Écritures comptables automatiques à la ventilation des factures,STANDARD,Comptes et taxes générés automatiquement.,,
+"Émettre depuis Axelor des lots de virements fournisseurs vers les banques, avec séparation préparation/signature.",PARAMÉTRAGE,"EBICS, certificats et banques à valider.",,Estim (jours): Chiffré dans module
+Export du journal des ventes,STANDARD,,,
+Export vers logiciel comptable,SPÉCIFIQUE,,,Estim (jours): 0.0
+Exports FEC (compat INEXWEB),STANDARD,,,
+Facturation électronique conforme (agréé),STANDARD,,,
+Facture electronique complète,PARAMÉTRAGE,,,
+"Faire les déclarations fiscales (TVA, DEB)",STANDARD,,TVA ; taxe sur la valeur ajoutée,
+"Filtrer la liste des écritures par montant HT, libellé, date, journal et auteur de saisie.",STANDARD,,,
+"Gérer budgets par entité, affaire et centre de coût, avec révisions.",STANDARD,,,
+Gérer la comptabilisation annuelle de la CVAE et des acomptes éventuels.,PARAMÉTRAGE,Calcul fiscal externe ; écriture manuelle ou modèle ; déclaration exclue.,,Estim (jours): 0.25
+"Gérer les encaissements en doublon, paiements non affectés et régularisations clients.",STANDARD,,,
+"Gérer les immobilisations, dotations comptables et fiscales, cessions et écritures comptables.",STANDARD,,,
+Gestion des droits fine pour que l'utilisateur n'ai accès qu'aux lignes budgétaires de son service,PARAMÉTRAGE,,,Estim (jours): 0.5
+Gestion des écarts de change,STANDARD,,,
+Import de budget,PARAMÉTRAGE,,,Estim (jours): 0.0
+Intégration des relevés bancaires dans l'outil par l'utilisateur (fichier standardisé),STANDARD,,,
+Intégrer les écritures de paie Silae et récupérer les taux horaires par catégorie pour la valorisation des affaires.,SPÉCIFIQUE,Choix fichier ou API ; détail et fréquence mensuelle à cadrer.,,Estim (jours): Traité dans interfaces
+Le budget disponible est calculé en incluant l'engagé.,STANDARD,"Engagé : devis fournisseur demandé ou validé, non facturé.",,Estim (jours): 0.0
+"Marge brute, marge nette, par affaire, par projet, par entité.",PARAMÉTRAGE,,,Estim (jours): 0.5
+pas de connexion EBICS souhaitée,STANDARD,,,
+Plan comptable + Centres de profit (vue par activité),PARAMÉTRAGE,,,Estim (jours): 1.0
+Pouvoir faire le rapprochement bancaire de manière automatisée,PARAMÉTRAGE,Solution proposée : connexion EBICS.,,
+Préparer les déclarations de TVA avec gestion de l'exigibilité à l'encaissement.,STANDARD,Règles sur débits et encaissements et cas de sous-traitance à définir.,TVA ; taxe sur la valeur ajoutée,
+Prévoir la trésorerie à partir des échéances clients et fournisseurs et des commandes en cours.,PARAMÉTRAGE,,,
+Rapprochement bancaire dans l'outil à l'aide de règles de rapprochement à définir,STANDARD,Règles de relevés standardisées.,,Estim (jours): 0.25
+Rapprocher les opérations bancaires,STANDARD,"Comptes, journaux, format de relevé et règles à configurer ; parsing CAMT sous réserve.",,Estim (jours): 0.0
+Réaliser de manière automatisée le lettrage des comptes,PARAMÉTRAGE,,,
+Relances client + blocage des comptes,STANDARD,Relances automatiques ; blocage crédit des comptes en retard.,,Estim (jours): 0.25
+Répartition analytique des frais généraux,STANDARD,Axes et clés de ventilation à paramétrer.,,
+Reporting temps réel pour la direction générale.,STANDARD,,,
+"Reprendre les codes des journaux existants Quadra et créer plusieurs journaux OD, achats et ventes.",STANDARD,Nomenclatures historiques et règles d’affectation à paramétrer.,,
+Suivi de la trésorerie prévisionnelle,STANDARD,,,
+"Suivi des échéances, impayés et relances clients",STANDARD,,,
+Suivre et comptabiliser les écarts de change sur les achats USD.,PARAMÉTRAGE,,,
+Synchronisation avec le logiciel comptable et export FEC,SPÉCIFIQUE,,,
+Synchronisation bancaire / eBics,STANDARD,Module Paiement bancaire ; récupération des relevés et émission des virements et prélèvements SEPA.,,Estim (jours): 0.0
+Transfert des données au logiciel comptable,STANDARD,,,
+"Utilisation de la facturation électronique, éventuellement en passant par Pennylane",SPÉCIFIQUE,,,Estim (jours): 1.0
+Validation de budget à 1 niveau avec délégation,PARAMÉTRAGE,,,Estim (jours): 0.5
+"Ventiler analytiquement par affaire, projet et centre de coût.",STANDARD,,,
+COMPTABILITÉ ET FINANCE / FACTURATION ET PAIEMENTS,,,,
+"Bilan, trésorerie et résultats par enseigne",STANDARD,,,
+Comptabilité générale et analytique,STANDARD,,,
+CONTRATS,,,,
+Alerte quand on est pas couvert par le contrat,SPÉCIFIQUE,Solution source sur les BL : alerte et blocage si un produit n’est pas couvert ; vérifier contrat et devis additionnels.,,Estim (jours): 0.5
+Application de remise automatique en fonction du contrat (5% ou 10% selon les modalités choisies),PARAMÉTRAGE,Mise en place de listes de prix.,,Estim (jours): 2.0
+"Bouton ""renvoyer le lien de signature du contrat"" pour renvoyer le lien de signature au médecin depuis un contrat",SPÉCIFIQUE,,,Estim (jours): 1.0
+Contrat à l'acte (historique) : double facturation agence (mensuel) + médecin (à l'acte),SPÉCIFIQUE,Deux contrats standard reliés par un développement spécifique pour faire évoluer leurs statuts simultanément.,,Estim (jours): 1.0
+Contrat avec échéancier de paiement préalablement définis,STANDARD,,,
+Contrat définis sur 48 mois avec facturation mensuelle,STANDARD,,,
+Edition d'un document PDF de contrat de location,PARAMÉTRAGE,Modèle Word maintenable par les administrateurs.,,Estim (jours): 1.0
+Edition d'un document PDF de contrat de location pour la vente à l'acte,PARAMÉTRAGE,Modèle Word maintenable par les administrateurs.,,Estim (jours): 1.0
+Edition d'un document PDF de contrat de location pour la vente à terme,PARAMÉTRAGE,Modèle Word maintenable par les administrateurs.,,Estim (jours): 1.0
+Evolution des prix pendant le contrat,PARAMÉTRAGE,Revalorisation des contrats selon des indices ; paramétrage complexe.,,Estim (jours): 1.0
+Exporter facilement tous les contrats et les numéros de série des équipements associés,STANDARD,Export direct des contrats ou export avancé.,,
+"Génération des Factures ou Echéancier (masse, indiv, interruption facturation manuelle + motif)",STANDARD,,,
+"Gestion des abonnements, licences et services récurrents",SPÉCIFIQUE,,,
+"Gestion des renouvellements, échéances, proratas et résiliations",STANDARD,,,
+Imputation des règlements au fil de l'eau,STANDARD,,,
+L'activation du contrat calcule automatiquement la date de première facturation,SPÉCIFIQUE,,,Estim (jours): 0.5
+La signature électronique du contrat active automatiquement le contrat,SPÉCIFIQUE,,,Estim (jours): 1.0
+Lien entre commande et contrat,SPÉCIFIQUE,,,Estim (jours): 1.0
+Lien entre le contrat de prêt et le contrat de location,SPÉCIFIQUE,,,Estim (jours): 0.5
+Nombre de prise échantillon est définie par le contrat,PARAMÉTRAGE,À réaliser dans les questionnaires.,,
+Permettre le suivi des références des différents intermédiaires dans l'outil afin de faciliter le suivi,PARAMÉTRAGE,,,Estim (jours): 0.5
+"Pouvoir modifier la périodicité du contrat à tout moment, si le client souhaite une facturation au trimestre, par exemple.",STANDARD,,,
+Rattachement des abonnements aux équipements et contrats fournisseurs,SPÉCIFIQUE,,,
+Relance automatique rappel demande de déclaration des actes,SPÉCIFIQUE,Modèle de courriel et traitement automatique selon la périodicité paramétrée sur le contrat.,,Estim (jours): 1.5
+Renseigner sur le contrat le numéro de série et désignation produit,PARAMÉTRAGE,Écran d’affichage des numéros de série.,,Estim (jours): 0.5
+Suivre les contrats annuels de Pilote Énergie et leurs échéances de reconduction tacite.,STANDARD,Configurer le préavis et les échéances de facturation.,,
+Transfert de contrat (changement de tiers facturé) : transfert d'une machine d'un contrat à un autre.,STANDARD,Fermer les contrats terminés et créer de nouveaux contrats à durées personnalisées.,,
+Typer les contrats (Prêt/ Location/ Vente à terme/ A l'acte),SPÉCIFIQUE,,,Estim (jours): 0.25
+Visualisation des contrats de l'agence,SPÉCIFIQUE,,,Estim (jours): 4.0
+CRM ET MARKETING,,,,
+application mobile pour suivre les opportunités + créer des nouvelle fiche prospects,STANDARD,,,
+carte CRM petite personnalisation prévue sur les infos,STANDARD,,,
+Contrôler les doublons et enrichir automatiquement les fiches françaises par SIREN/SIRET via l’INSEE.,STANDARD,,SIRET ; SIREN,
+Création d'un contact (client ou prospect),STANDARD,,,
+CRM accéder à l'histo du client avec le tel,STANDARD,,,
+"CRM standard (contacts, historique, partage équipes)",STANDARD,"Échanges : appels, rendez-vous, e-mails, notes ; lien vers devis et commande.",,Estim (jours): 0.0
+Détection des doublons et enrichissement automatique des tiers,PARAMÉTRAGE,,,
+"Évaluer le suivi des opportunités, des propositions associées et des réponses occasionnelles aux appels d’offres.",STANDARD,"Appel d’offres géré comme opportunité, avec suivi des activités et conversion en proposition ou devis.",,
+"Fiche produit marketing (cross-ref, pièces liées, tarifs)",PARAMÉTRAGE,"Références croisées et pièces de remplacement via PIM ou objet dédié ; descriptions, tarifs et produits complémentaires natifs.",références croisées,Estim (jours): 0.5
+Gérer catégories de projets et workflows distincts.,PARAMÉTRAGE,Paramétrage Studio ; plusieurs menus à créer.,,Estim (jours): 0.5
+"Gérer une fiche client avec coordonnées de la société, adresses de facturation, livraison et sites multiples et contacts multiples par rôle (achats, technique, comptabilité).",STANDARD,,,
+Gestion d'envoi de newsletter aux prospects,PARAMÉTRAGE,"Interface avec un outil d’envoi de newsletters, par exemple Brevo.",,
+Gestion des opportunités et pipeline commercial pondéré,STANDARD,,,
+Gestion des prospects (sans créer un compte client),STANDARD,Passage au statut client à la confirmation de commande.,,
+"Gestion des prospects, clients, contacts et adresses multiples",STANDARD,,,
+Historique des interactions commerciales,STANDARD,"Sur la fiche prospect/client : appels, rendez-vous, devis et commandes.",,
+Historisation des interactions et synchronisation des mails et agendas,SPÉCIFIQUE,,,
+Import d'un contact (client ou prospect),PARAMÉTRAGE,Mise en place d’un import avancé.,,Estim (jours): 0.5
+interface IA en français.,STANDARD,,,
+Mise en place d'un portail client pour les Agences,PARAMÉTRAGE,,,Estim (jours): 3.0
+Plusieurs adresses et plusieurs contacts par client,STANDARD,,,
+Potentiel CRM simple : campagnes courriel marketing (via relai SMTP hors périmètre),STANDARD,Installation du module marketing.,,
+Pouvoir créer et des emailing clients avec suivi statistiques,SPÉCIFIQUE,Connecteur Brevo,,Estim (jours): pas chiffré ici
+Pouvoir remonter les demandes clients depuis le formulaire du site web,SPÉCIFIQUE,API ou connecteurs via Make,,Estim (jours): pas chiffré ici
+Pouvoir travailler des actions ciblées en fonction de la typologie de clients,STANDARD,Filtre sur les contacts dans le module marketing,,
+"Retrouver l’historique commercial d’une société, dont tous ses devis et commandes.",STANDARD,,,
+"Scoring opportunité > plan de charge industrielle
+Scoring de la probabilité de succès par opportunité (+, ++, +++) permettant d'alimenter le Plan Industriel et Commercial (PIC) et d'anticiper la charge future à peser sur le Bureau d'Études, l'Atelier et le Chantier",SPÉCIFIQUE,,,Estim (jours): 2.0
+"Segmentation client (tags, habitudes d’achat / non-achat)",STANDARD,,,
+"Segmentation des contacts, campagnes marketing et gestion RGPD",STANDARD,,,
+Statut sur le tiers pour valider les nouveaux clients qui vérifient le n° TVA Intracom pour tester le pro europe.,PARAMÉTRAGE,,TVA ; taxe sur la valeur ajoutée,Estim (jours): 0.25
+"Suivi de leur pipeline opportunités, statuts et sous-statuts",STANDARD,,,
+Suivi des contacts client/prospect,STANDARD,,,
+Suivi des opportunités commerciales (affaires),STANDARD,Pipeline commercial indépendant des devis formalisés,,
+"Transformer un lead en opportunité ou affaire puis générer le devis lié, sans ressaisie des données déjà connues.",STANDARD,,,
+Utilisation de la carte pour Prévoir un historique ; cibler sur la carte > ce que je peux avoir autour et dernière visite,STANDARD,,,
+Utilisation des relations entre tiers,STANDARD,,,
+Visualisation des médecins clients de l'agence,SPÉCIFIQUE,,,Estim (jours): 3.0
+DOCUMENTS ET COMMUNICATION,,,,
+Consulter sur mobile les documents techniques liés à une affaire et y déposer des photos terrain.,STANDARD,,,
+Partager les e-mails Outlook utiles à une affaire en respectant la confidentialité des boîtes individuelles. Définir les règles de rattachement.,PARAMÉTRAGE,,,Estim (jours): 1.0
+Permettre aux collaborateurs de discuter par chat dans l’ERP.,STANDARD,,,
+Pouvoir envoyer les emails de relance de manière automatique,SPÉCIFIQUE,Standard pour les factures (recouvrement) ; spécifique pour les autres données.,,Estim (jours): 1.0
+"Pouvoir savoir si un eMail a été reçu, lu",SPÉCIFIQUE,Avec connecteur.,,
+DOUANES ET ACCISES,,,,
+Déclaration d'Échange de Biens (DEB),STANDARD,"Intra-UE, à partir des codes de nomenclature douanière des articles.",,
+Émission DAE vers GAMMA2,SPÉCIFIQUE,,Document administratif électronique,Estim (jours): 10.0
+Émission DRM vers CIEL,SPÉCIFIQUE,,Déclaration récapitulative mensuelle,Estim (jours): 10.0
+Pouvoir gérer le code douanier et le pays d'origine,STANDARD,,,
+FACTURATION ET PAIEMENTS,,,,
+"Acompte puis facture de certaines lignes par exemple commande avec 3 salle de bains. 
+1 facture d'acompte de 20% au démarrage
+1 facture par salle de bain déduit du prorata de l'acompte. 
+facture de solde",STANDARD,,,
+Affichage optionnel du représentant sur la facture finale,PARAMÉTRAGE,Case à cocher par client.,,Estim (jours): chiffré plus haut
+Avoir des alertes de suivi des non-conformités,SPÉCIFIQUE,,,Estim (jours): 0.5
+Avoir la capacité de mettre à disposition de nouveaux champs de manière autonome (par paramétrage),STANDARD,,,
+Avoir un bon de préparation ordonné en fonction des emplacement,STANDARD,,,
+Avoir un calcul de besoin net (CBN) avec proposition de commande,STANDARD,,CBN ; MRP ; calcul des besoins nets,
+Avoir un guide des comptes pour factures,STANDARD,,,
+Avoir un suivi des reliquats de commande,STANDARD,,,
+Avoir une alerte sur les anomalies de transport,SPÉCIFIQUE,,,Estim (jours): 0.5
+Avoir une reconnaissance des comptes clients et fournisseurs par le nom ou code interne,STANDARD,,,
+"Blocage client (encours maximum, blocage commande, facturation etc...)",STANDARD,,,
+Calcul du prix de vente accises incluses,SPÉCIFIQUE,TVA calculée sur le prix accises incluses.,,Estim (jours): 0.5
+Capacité à envoyer et recevoir des factures électroniques via le Portail Public de Facturation (PPF) ou des PDP (Plateformes de Dématérialisation Partenaires) agréées.,STANDARD,,,
+CGA envoyées selon la société,STANDARD,En pièce jointe du modèle de mail.,,Estim (jours): 0.0
+Choix de facturer en fin de mois,STANDARD,,,
+"Conservation des pièces (factures, justificatifs) pendant les durées légales.",STANDARD,,,
+Consulter les échéanciers fournisseurs et clients ainsi que les relances clients dans l’ERP.,STANDARD,,,
+Distinguer les prestations ponctuelles de Consult Énergie et les contrats récurrents de Pilote Énergie dans le suivi commercial et la facturation.,STANDARD,Ponctuel : devis-commande-affaire ; récurrent : contrat avec périodes et renouvellement.,,
+"Éditer bilan, compte de résultat, flux et annexes.",STANDARD,Formats et états à paramétrer.,,
+"Édition de devis et factures (personnalisables par enseigne) externes (clients) et
+internes (à destination de membres ou d’enseignes d’Astrolabe)",PARAMÉTRAGE,"Logo, en-têtes et pieds de page par enseigne ; personnalisation complémentaire à définir.",,Estim (jours): 1.0
+"Edition de la facture (modèle unique, données sociétés dépendantes de la société émitrice)",PARAMÉTRAGE,Modèle Word maintenable par les administrateurs.,,Estim (jours): 1.0
+Émettre des factures d’avancement pour les missions de maîtrise d’œuvre et les études concernées. Retrouver les montants déjà facturés et le solde.,STANDARD,Utilisation du module Construction.,,
+"émission des factures clients, Facturation électronique",STANDARD,,,Estim (jours): 0.0
+Établir la facture finale au forfait en reprenant les prestations et les montants du devis accepté.,STANDARD,Circuit devis accepté → commande → facture ; facturation des prestations et montants restants.,,
+Être conforme aux exigences de la facturation électronique,STANDARD,,,
+EXI153 - Interpréter les factures fournisseurs non structurées au moyen d’une fonction d’OCR ou équivalente,SPÉCIFIQUE,,OCR ; reconnaissance optique de caractères,Estim V2 (jours): 2.0
+"facturation à la commande, à la livraison",STANDARD,,,
+Facturation centralisée multi-domaines,STANDARD,Facture unique pour les domaines partenaires via délégations entre tiers.,,
+Facturation depuis BL ou depuis commande client,STANDARD,,bon de livraison ; BL,
+Facturation des centrales (centres payeurs),STANDARD,Tiers payeur facturé à la place du distributeur livré.,,Estim (jours): 0.0
+"Facturation électronique : oui, on en a une, mais on peut changer.",PARAMÉTRAGE,,,Estim (jours): 0.5
+Facturation électronique et e-reporting,STANDARD,,,
+Facturation en masse de BL : filtrer les BL d'une période,STANDARD,,bon de livraison ; BL,
+Facture à partir du BL,STANDARD,,bon de livraison ; BL,
+facture après la livraison,STANDARD,,,
+Facture depuis BE / commande + regroupement,STANDARD,Regroupement possible de plusieurs BL sur une facture.,bon de livraison ; BL,Estim (jours): 0.0
+Facture électronique (conformité RFE 09/2026),STANDARD,Format Factur-X.,,Estim (jours): 0.25
+Facture individuelle par commande (exigence clients pharma),STANDARD,,,
+facture partielle ou totale en fonction de la livraison.,STANDARD,,,
+Facture unique regroupant plusieurs BL d'un même client,STANDARD,,bon de livraison ; BL,
+"Facturer à l'avancement par ligne et par phase de DPGF, en saisissant pourcentage/quantité et montants calculés.",STANDARD,,,
+Factures depuis les Bons de livraison,STANDARD,,bon de livraison ; BL,
+Formats d'édition adaptés automatiquement,PARAMÉTRAGE,Modèles Birt conditionnels selon le contexte (client ou format).,,Estim (jours): 0.75
+Génération automatique de factures au format Factur-X,PARAMÉTRAGE,,,
+"Gérer les différents cas de TVA rencontrés, dont l’autoliquidation en sous-traitance, et appliquer la position fiscale adaptée aux documents concernés.",STANDARD,,TVA ; taxe sur la valeur ajoutée,
+Gestion de l'éco-contribution,STANDARD,,,
+gestion des avoirs,STANDARD,,,
+Gestion des différents régimes de TVA et conformité réglementaire,STANDARD,,TVA ; taxe sur la valeur ajoutée,
+"Gestion des factures, avoirs, acomptes, soldes et factures récurrentes",STANDARD,,,
+"Identifier les affaires à facturer à partir des jalons atteints ou des heures réalisées, afin d’éviter les oublis et les ressaisies.",STANDARD,,,
+Import de fichier formaté afin de générer les factures clients au statut brouillon,PARAMÉTRAGE,,,Estim (jours): 1.0
+Intégration facture electronique,STANDARD,Compatible avec d’autres plateformes de facturation électronique selon le choix.,,
+Intéressé par le paiement bancaire,STANDARD,,,Estim (jours): Chiffré dans modules
+Jalon de paiement : suivi des jalons de paiement,STANDARD,,,
+"Le taux de TVA à appliquer à la vente doit tenir compte de la facture d’achat d’origine afin de définir la
+position fiscale.
+Par exemple : commande importée de D2M venant de UK et fournisseur français = TVA exonérée (0%) sur la commande de vente entre SMAR et D2M.",SPÉCIFIQUE,,TVA ; taxe sur la valeur ajoutée,Estim (jours): 2.0
+Paiement des factures fournisseurs en masse en sélectionnant la banque,STANDARD,,,
+Paiement en ligne et prélèvements SEPA,PARAMÉTRAGE,,SEPA,
+Paiement en ligne intégré,STANDARD,,,
+Personnalisation des devis/facture par enseigne,STANDARD,,,
+"Personnalisation des éditions sortantes (devis, ARC, BE, factures, CA)",PARAMÉTRAGE,Modèles Birt à paramétrer.,,Estim (jours): 2.0
+Portail fournisseur pour mettre à jour les documents et les données,PARAMÉTRAGE,,,
+Possibilité d'extraire des infos de la facturation,STANDARD,Extraction au format Excel ou CSV.,,
+possibilité de fusionner des factures à destination d'un même client.,SPÉCIFIQUE,,,Estim (jours): 0.5
+"Pour une convention horaire, regrouper les heures facturables du trimestre et appliquer le tarif convenu.",STANDARD,,,
+Pourvoir faire des virements au format SEPA,PARAMÉTRAGE,Connexion EBICS.,SEPA,
+Pouvoir choisir le délai de paiement en fonction du client,STANDARD,,,
+Pouvoir discriminer les factures de type formation pro,PARAMÉTRAGE,Ajout possible d’un type à la facture.,,Estim (jours): 0.5
+"Pouvoir envoyer les factures par mail automatiquement au client,",STANDARD,,,
+Pouvoir faire des factures Pro Forma,STANDARD,,,
+Pouvoir gérer des remises spécifiques à la ligne et à la facture,STANDARD,,,
+Pouvoir gérer l'affacturage (Factoring),STANDARD,,,
+Pouvoir lister les clients qui ne payent pas / depuis combien de temps / par contrat / par agence de rattachement,PARAMÉTRAGE,,,
+Pouvoir regrouper l’ensemble des factures d’un même client pour envoi en 1 fois par mail,STANDARD,,,
+Pouvoir renseigner les numéros de compte comptable,STANDARD,Compte paramétrable par défaut ou directement sur le client.,,
+Prix fonction de la quantité (volume),STANDARD,,,Estim (jours): 0.0
+"Processus de validation de facture selon écart, à 2 niveaux (alertes, relances)
+Envoi d'un mail de notif à chaque étape du workflow",PARAMÉTRAGE,,,Estim (jours): 1.0
+"Produire une facture mensuelle unique pour un même contrat-cadre à partir de plusieurs affaires ou lots, en conservant les références et la ventilation analytique de chaque affaire d’origine.",STANDARD,,,
+Projet en version Axelor 8.5 intégrant la première version de facturation électronique,PARAMÉTRAGE,,,
+"Raccorder l’ERP à une plateforme agréée, émettre Factur-X, UBL et CII et intégrer automatiquement les factures fournisseurs reçues.",PARAMÉTRAGE,,,
+Rapprochement bancaire avancé,PARAMÉTRAGE,Mise en place de règles de rapprochement.,,Estim (jours): 1.0
+Rapprochement bancaire et lettrage des règlements,STANDARD,,,
+Rapprochement de facture,STANDARD,Module standard de facturation électronique.,,Estim (jours): 0.0
+Regroupement de BL pour facturation mensuelle,STANDARD,,bon de livraison ; BL,
+Relances automatiques,STANDARD,Recouvrement : batch de relance disponible dans ce contexte.,,
+"Si fournisseur est différent du client à l'origine de la commande de vente 
+Par exemple : client Portugais et fournisseurs Anglais > Pas de TVA",SPÉCIFIQUE,,TVA ; taxe sur la valeur ajoutée,
+"Si fournisseur est identifque au client à l'origine de la commande
+Par exemple : client Allemand et fournisseur Allemand > TVA Allemande (19%)",SPÉCIFIQUE,,TVA ; taxe sur la valeur ajoutée,
+Suivi des encaissements,STANDARD,,,
+"Suivi des Factures (état : validée, envoyée, payée)",STANDARD,,,
+Suivi des statuts de facturation et règlement,STANDARD,"Si la comptabilité reste dans un outil externe, couverture partielle : synchronisation des statuts par import ou API à définir.",,
+Transmission Chorus Pro,PARAMÉTRAGE,,,
+Transmission des factures publiques vers Chorus Pro,PARAMÉTRAGE,,,
+TVA du client : position fiscale et conversion de compte comptable,STANDARD,,TVA ; taxe sur la valeur ajoutée,
+Un peu de modification de l'impression de la facture,PARAMÉTRAGE,Utilisation de modèles d’impression,,
+Utilisent Chorus,PARAMÉTRAGE,,,Estim (jours): ?
+Workflow de validation,STANDARD,"Facture : statuts brouillon, validée et ventilée ; autorisations fines à paramétrer.",,
+FACTURATION ET PAIEMENTS / TRANSVERSE,,,,
+Regroupement de plusieurs bons de livraison sur une facture,STANDARD,Option de regroupement par client.,bon de livraison ; BL,
+GESTION DE FLOTTE,,,,
+"Gérer référentiel des véhicules, affectations et contrats.",STANDARD,Module Fleet,,
+Réserver / affecter les véhicules aux chantiers et interventions.,PARAMÉTRAGE,"Lien entre flotte et affaires ; couverture partielle, règles de réservation à qualifier",,Estim (jours): 0.5
+"Suivre carburant, entretien, péages et assurances.",STANDARD,"Consommation dans Parc auto ; assurances, péages et entretien en notes de frais ou coûts du véhicule",,
+INTERFACES ET INTÉGRATIONS,,,,
+"Permettre à d’autres applications de récupérer des informations de manière automatisée (services web, export programmé de fichier etc.)",SPÉCIFIQUE,API ou connecteurs ; utilisation de Make envisagée dans le contexte source.,,Estim (jours): pas chiffré ici
+"Permettre de récupérer des informations depuis d’autres applications de manières automatisées (services web, export programmé de fichier etc.)",SPÉCIFIQUE,API ou connecteurs ; utilisation de Make envisagée dans le contexte source.,,Estim (jours): pas chiffré ici
+MAINTENANCE ET INTERVENTIONS,,,,
+"Accéder aux plans, permis feu, CERFA, fiches et photos sur chantier.",SPÉCIFIQUE,Liens à créer et application mobile à modifier ; GED et expérience tablette à qualifier,,Estim (jours): 1.0
+Connexion à Outlook/ Google,PARAMÉTRAGE,Pour retrouver les courriels entrants et sortants dans la solution,,Estim (jours): 5.0
+Contrats et suivi de maintenance,STANDARD,,,
+Croiser compétences technicien x type d'interventions pour affecter une intervention,SPÉCIFIQUE,Champ compétence sur les types d’intervention et filtre sur la carte de planification,,Estim (jours): 0.25
+"Génération et signature électronique des procès-verbaux directement sur
+tablette avec le client, rattachement automatique à l’affaire / au chantier et
+archivage du document signé.",STANDARD,Avec questionnaires.,,
+Intégration avec l'affaire,SPÉCIFIQUE,,,Estim (jours): 0.5
+Intervention de maintenance géré manuellement,STANDARD,,,
+"Inventorier équipements de production, contrôle, mesure et sécurité.",STANDARD,,,
+Marge recommandée,SPÉCIFIQUE,,,Estim (jours): 5.0
+"Modifier les périodicités d'intervention pour prendre en compte les périodes types
+1x/mois 
+1x/ trimestre
+3x par an hiver 
+4x an hiver",SPÉCIFIQUE,Ajouter les dates de début et de fin de période et modifier le fonctionnement du batch.,,Estim (jours): 1.0
+"Module de maintenance, pour la maintenance préventive + curative",PARAMÉTRAGE,,,Estim (jours): 0.5
+Multi intervention possible ajoutée manuellement,STANDARD,,,
+Planifier les interventions à partir d'une carte,SPÉCIFIQUE,,,Estim (jours): 0.75
+Planifier les visites selon leur fréquence,SPÉCIFIQUE,"Proposition automatique depuis les contrats, puis planification et affectation manuelles ; action à adapter pour plusieurs lignes. Adaptation saisonnière à valider si nécessaire.",,Estim (jours): 0.25
+Possibilité d'imprimer les informations avant les interventions,PARAMÉTRAGE,,,Estim (jours): 1.0
+Signer les réception electroniquement : visual Planning  (cocher des cases et signer dirctement sur une tablette),PARAMÉTRAGE,Questionnaires d’intervention avec signatures ; accès mobile ou navigateur.,,
+Stockage de documentation par machine :,STANDARD,,,
+suivi des interventions et saisie des récapitulatif,STANDARD,,,
+Ventes de pièces détachées et de prestations,STANDARD,,,
+PILOTAGE ET REPORTING,,,,
+"Donner à la direction une vue des quelque 30 affaires en cours pour repérer les dossiers bloqués, en retard ou nécessitant un arbitrage.",PARAMÉTRAGE,"Vue enregistrée des affaires ouvertes avec statut, responsable, dates et états bloquée/arbitrage.",,Estim (jours): 0.25
+État des commissions paramétrable périodicité,SPÉCIFIQUE,Périodicité mensuelle ou trimestrielle selon l’agent.,,Estim (jours): chiffré plus haut
+Export des données de pilotage,STANDARD,,,Estim (jours): 0.0
+"Filtres d'états : par représentant, par taux, par famille client",SPÉCIFIQUE,États de commissions.,,Estim (jours): chiffré plus haut
+Fournir des tableaux de bord par rôle,PARAMÉTRAGE,Configurer le contenu et les droits par rôle.,,
+Fournir tableaux de bord commerciaux,PARAMÉTRAGE,"Pour les tableaux envisagés : pipeline, taux de transformation et de gain, délai moyen de réponse.",,Estim (jours): 15.0
+"Gérer KPI, jauges, alertes, self-service et rapports récurrents automatisés.",STANDARD,,,Estim (jours): inclus
+"Permettre filtres, drill-down et export Excel/PDF.",STANDARD,,,Estim (jours): inclus
+Pouvoir paramétrer nos propres indicateurs de reporting sous forme de tableaux de bord,STANDARD,Personnalisation via Studio.,,
+Reporting d'activité,STANDARD,"Pour le reporting envisagé : CA, marges et performance par segment, agent et produit.",,
+Statistiques exportables,STANDARD,Export Excel ou CSV.,,
+Suivre le chiffre d'affaires par famille en MTD et YTD,PARAMÉTRAGE,Adapter la période MTD et la correspondance des familles.,MTD : cumul mensuel ; YTD : cumul annuel,
+Suivre le chiffre d'affaires récurrent,PARAMÉTRAGE,"Définir le récurrent : contractuel ou facturé, période et suspension.",,
+"Suivre les devis envoyés, en attente et convertis",PARAMÉTRAGE,Vérifier la correspondance des états et configurer le décompte par période.,,
+Suivre les ruptures de stock,PARAMÉTRAGE,Définir le seuil et les emplacements du KPI.,,
+"Tableaux de bord
+- analyse des dépenses par collaborateur, service, entité, catégorie de frais et période; export des données au format Excel
+- Les données budgétaires doivent pouvoir être analysées selon plusieurs dimensions : par type de budget (Investissement / CAPEX ou Charges / OPEX), par entité (GEDRC ou SMCA), par service, par centre analytique et par exercice budgétaire",PARAMÉTRAGE,Solution envisagée : création de deux rapports avec Axelor BI.,,Estim (jours): 2.0
+PILOTAGE ET REPORTING / PROJETS ET AFFAIRES,,,,
+"Créer la vue portefeuille avec affaire, % d’avancement, marge vendue, marge actuelle et marge à terminaison.",PARAMÉTRAGE,,,Estim (jours): 0.125
+PRODUCTION,,,,
+Actualisation de la date de livraison sur les ordre de fabrication,SPÉCIFIQUE,,,Estim (jours): 2.0 | Estim (jours): Chiffré dans récurrent
+Affecter les tâches à des postes distincts | Charge atelier visible par poste | Centres de charge | Haute,STANDARD,,,
+Ajout des champs nécessaires à l'import des lignes de nomenclature,SPÉCIFIQUE,,,Estim (jours): 0.5
+Alerte sur le temps vendu sur la vue planification,SPÉCIFIQUE,Indicateur à côté du projet et des tâches dans la vue de planification.,,Estim (jours): 0.5
+"Alertes de données : Arrivée à une certaine étape, envoyer une notif (alerte) à un utilisateur X",PARAMÉTRAGE,BPM ou tableau de bord sur le profil utilisateur.,,
+Calcul des besoins nets (CBN),PARAMÉTRAGE,"Définir horizon, périmètre et fréquence ; valider les propositions d’achat et de fabrication.",CBN ; MRP ; calcul des besoins nets,Estim (jours): 0.25
+Calcul du prix de revient (postes de charge → coûts),STANDARD,,,
+Calculer automatiquement les besoins nets à partir des commandes clients et du stock de sécurité.,PARAMÉTRAGE,,,
+CBN / PDP (Calcul des Besoins Nets / Plan Directeur de Production),STANDARD,Intégration des prévisions de vente et des mouvements de stock.,CBN ; MRP ; calcul des besoins nets,
+composant sont sortis du stock dès le passage en production,STANDARD,,,
+Contrainte de planification : exemple PMR capacité différente par semaine/ pas même besoin de moule.,PARAMÉTRAGE,Utilisation du module de production HKM.,,Estim (jours): 1.0
+"dans la planification de la prod : 
+permettre d'ajouter des règles pour prioriser les OF selon certains critères par exemple classement par couleur, par catégorie de client (A,B,C,D)",SPÉCIFIQUE,,,Estim (jours): 0.0
+Déclaration de fabrication et consommations,STANDARD,Déclaration depuis l’ordre de fabrication ou l’opération ; enregistrer les écarts aux consommations théoriques.,,
+Déclarer temps prévu vs réel d'opération | Historique de performance par opération | Déclarations atelier | Haute,STANDARD,,,
+Étiquetage défini dans la nomenclature (formats),PARAMÉTRAGE,Champs Studio sur la nomenclature et modèles d’étiquette par format.,,Estim (jours): 1.0
+EXI180 - Déclencher une période d’acclimatation lors de la mise en bac lorsque celle-ci est requise,SPÉCIFIQUE,Déclenchement dépendant du fournisseur.,,Estim V1 (jours): 0.5 | Estim V2 (jours): 1.0
+EXI181 - Proposer une durée d’acclimatation modifiable par l’utilisateur,SPÉCIFIQUE,Durée issue du catalogue fournisseur ; tout changement de statut annule le passage automatique au statut vendable.,,Estim V1 (jours): 0.0 | Estim V2 (jours): 1.0
+"EXI182 - Déclencher les protocoles, opérations, besoins en produits, contrôles et échéances associés à l’acclimatation",SPÉCIFIQUE,,,Estim V1 (jours): 0.0 | Estim V2 (jours): 0.0
+EXI184 - Calculer les quantités de produits sanitaires à employer à partir des règles de dosage et du volume d’eau,SPÉCIFIQUE,Règles métier à affiner.,,Estim V1 (jours): 0.5 | Estim V2 (jours): 0.25
+"EXI190 - Permettre de signaler en mobilité une mortalité, une maladie, un problème d’eau ou une autre anomalie",SPÉCIFIQUE,Signalement sur un lot ou un emplacement ; saisie mobile en masse des mortalités.,,Estim V1 (jours): 0.5 | Estim V2 (jours): 0.5 | Estim V2 (jours): 2.0
+EXI191 - Proposer un protocole curatif à partir du symptôme ou de la maladie constatée,SPÉCIFIQUE,Sélection de la procédure avec filtre par mots-clés de symptômes ou maladies.,,Estim V1 (jours): 0.0 | Estim V2 (jours): 0.0
+"Fabriquer à la commande et sur stock via OF, lancement, suivi et livraison.",STANDARD,,,
+"Fiche article (produit fini, semi-fini, composant, matière)",STANDARD,,,
+FIFO pour la conso des matières premières,STANDARD,,,
+Finir un OF sans libérer le sous-ensemble | Stock bloqué dans l'attente du contrôle | Fin OF et statut qualité | Critique,PARAMÉTRAGE,Envoyer les OF finis en zone de contrôle.,,Estim (jours): 0.5
+"Gammes de fabrication (phases, opérations, postes de charge",STANDARD,,,
+Gammes et instructions de fabrication,STANDARD,"Phases ordonnées, postes de charge, machines, temps et coûts ; instructions jointes ; contrôle qualité par opération à paramétrer.",,
+Gammes et nomenclatures,STANDARD,,,
+"Gammes, postes, collecte de temps (échantillonnage)",STANDARD,"Temps initialisés par échantillonnage, par exemple sur prototype et lors de l’industrialisation.",,Estim (jours): 0.0
+"Génération d'états de production (reporting OF, quantités, lots)",PARAMÉTRAGE,,,
+Gérer nomenclatures multi-niveaux liées aux achats et au BE.,STANDARD,,,
+Gérer rupture d'approvisionnement | OF signalé avec pièces manquantes | Disponibilité / MRP | Critique,PARAMÉTRAGE,Vue d’alerte à paramétrer avec Studio.,CBN ; MRP ; calcul des besoins nets,Estim (jours): 0.25
+Gestion de pointage / GPAO (temps passés par opération),PARAMÉTRAGE,Suivi du nombre de pièces produites et des temps réels comparés aux temps estimés.,,
+Gestion des ordres de fabrication,STANDARD,Génération depuis commandes ou CBN ; OF multiniveaux pour semi-finis.,OF,
+Gestion des références et variantes,STANDARD,Variantes simples activables dans Base jusqu’à cinq attributs ; configurateur envisagé pour une personnalisation plus complexe.,,
+Gestion des versions de nomenclatures (obsolescence),STANDARD,,,
+Gestion multi-unités (unités au millier),PARAMÉTRAGE,Paramétrer les conversions entre unités de stockage et de vente ou production.,,
+"historique des formules : modification, raison de changement
+tracer les modifs sur les formules (nomenclature et gamme) - à renforcer pour norme ISO",SPÉCIFIQUE,Ajouter une table d’historique ; le standard ajoute seulement des commentaires successifs pour les modifications.,,Estim (jours): 0.75
+Import des lignes de fichiers texte correspondant à leur différentes nomenclature,PARAMÉTRAGE,,,Estim (jours): 1.0
+Info à ajouter sur les machines (température pour les extruseuses par ex),PARAMÉTRAGE,,,Estim (jours): 0.25
+L'ordre de fabrication doit être bloqué si les composants ne sont pas disponible,STANDARD,,,
+Lancer un OF de sous-ensemble | Consommation et stock d'encours corrects | OF imbriqués | Critique,STANDARD,,,
+Lancer un OF du produit fini | Explosion des besoins composants | OF / calcul besoins | Critique,STANDARD,,,
+les of sont imprimés aujd,STANDARD,,,
+Maintenance préventive (règles par cycles / heures / jours machine),PARAMÉTRAGE,Génération automatique des demandes de maintenance,,
+Mesures dimensionnelles pendant production / Gammes de contrôle qualité,PARAMÉTRAGE,,,Estim (jours): 0.25
+Mis à jour des prix des produits finis avec une nomenclatures si on modifie le tarif d'un article de base,STANDARD,,,
+Modèles d'étiquettes,STANDARD,,,
+Nomenclatures,STANDARD,"Composants et quantités, semi-finis imbriqués et gamme associée",,
+Nomenclatures de kits + changement d'unité,STANDARD,"Production du kit par OF ; unités et conversions à paramétrer, par coefficient ou formule",,Estim (jours): 0.0
+Nomenclatures multi-niveaux (composants + semi-finis),STANDARD,Fabrication automatique des semi-finis en cas de stock manquant,,
+OF de reconditionnement (création / clôture auto),PARAMÉTRAGE,Automatisation de la création et de la clôture par paramétrage BPM,,Estim (jours): 0.0
+Ordres de fabrication - déclenchement manuel ou automatique,STANDARD,,,
+Planification de la production et charge,PARAMÉTRAGE,"Paramétrage des postes de charge, plannings, temps et capacités",,Estim (jours): 1.0
+Planification flux tendu (remonter depuis date expédition cliente),STANDARD,,,
+Planning charge / capacité,STANDARD,Capacité finie ou infinie ; charge par poste en vue graphique,,Estim (jours): 0.0
+planning de production,SPÉCIFIQUE,"Règles de priorité spécifiques, dates réelles et recalcul en cascade des opérations suivantes",,Estim (jours): 3.0
+Planning de production par poste de charge / capacité finie,SPÉCIFIQUE,Création d’une vue,,Estim (jours): 0.25
+Pouvoir gérer des nomenclatures et gammes simples,STANDARD,,,
+Production sur stock (règles qté min/max) + production à la commande,STANDARD,,,
+"proposer une des 3 balances suivant le poid du PF
+Code barre par balance pour alerte si mauvaise balance ?",SPÉCIFIQUE,,,
+puis ajouter sur le devis à la main : des articles types où on rajoute des phases opérateurs etc..),STANDARD,,,
+récap des matières à récupérer dans les stocks pour réaliser les OF du jour,PARAMÉTRAGE,,,Estim (jours): 0.25
+Répercuter le déplacement d’une ligne de planification sur le jalon suivant. Définir quelles tâches sont liées et quand recalculer le jalon.,SPÉCIFIQUE,,,Estim (jours): 1.0
+Reprendre une opération et recontrôler | Réouverture / rework traçables | Reprises de fabrication | Haute,SPÉCIFIQUE,Finalisation bloquée tant qu’aucun contrôle n’a réussi.,,
+Saisir les temps et activités en atelier / chantier pour alimenter la charge.,STANDARD,,,
+Si sous-traitance avec un délai de 6 semaines : actualisation de la date de lancement des étapes suivantes,SPÉCIFIQUE,,,Estim (jours): 0.0
+Sous-traitance complexe PSF (envoi semi-fini → retour autre code article),STANDARD,Pour l’injection plastique : sortie et entrée de stock automatisées via OF.,,
+Sous-traitance simple (phase externalisée → commande achat auto),STANDARD,,,
+"Suivi des consommables (type, lot, certification), lien avec les OF.",STANDARD,,,
+Suivi des cycles machine pour déclenchement maintenance,PARAMÉTRAGE,,,
+Suivi des temps de cycle,STANDARD,"Durée réelle par opération, comparée au temps théorique de gamme.",,
+"Suivi opérationnel des OF (découpe, soudage, montage…) en atelier",STANDARD,,,
+taux de perte liées aux OF,SPÉCIFIQUE,,,Estim (jours): 0.5
+Un moule peut être utilisé sur pls sdb / ateliers,STANDARD,,,
+Une partie de leur production est sous-traitée,STANDARD,,,
+Utilisation des machine et des outils pour l'utilisation des moules,STANDARD,,,
+PROJETS ET AFFAIRES,,,,
+"Affecter simultanément plusieurs personnes à une même tâche, en précisant les périodes et charges individuelles, tout en conservant une tâche commune et les pointages de chacun.",SPÉCIFIQUE,,,Estim (jours): 0.25
+Afficher sur l’application mobile et sur tous les documents l’indicateur nucléaire pertinent de l’affaire ou de l’intervention et appliquer les règles associées.,SPÉCIFIQUE,,,Estim (jours): 0.5
+"Afficher toutes les tâches dans une liste groupée par responsable et par projet, pour permettre au chargé d’affaires de travailler sans ouvrir chaque dossier.",PARAMÉTRAGE,,,Estim (jours): 0.125
+Ajouter en cours de mission une tâche imprévue et l’attribuer à un chargé d’études.,STANDARD,Création depuis l’affaire avec saisie de l’échéance.,,
+"Alerter sur les échéances d’offres, commandes, jalons, livrables, documents attendus et
+facturation prévisionnelle.",STANDARD,,,
+"Assigner des tâches avec échéance, priorité et statut, avec vue personnelle de la journée et vue d’équipe.",STANDARD,,,
+"Capacité par ressource, affectation aux affaires,
+suivi de l'avancement",STANDARD,,,
+"Centralisation des devis, commandes, achats, livraisons et factures par affaire",STANDARD,,,
+Centraliser les e-mails associés à une affaire dans un onglet de correspondances.,SPÉCIFIQUE,,,Estim (jours): 0.25
+Co-traitant : non facturable,PARAMÉTRAGE,,,Estim (jours): 0.25
+Comparer les heures prévues au devis aux heures réellement passées pour identifier les dépassements par affaire.,STANDARD,"Temps budgété, planifié et passé par tâche, consolidé par affaire.",,
+Consulter en un seul endroit les tâches attribuées à un collaborateur sur l’ensemble de ses affaires.,STANDARD,Liste transversale filtrée par responsable ; recherches enregistrables.,,
+"Créer depuis le devis accepté une affaire avec un modèle de phases, tâches et sous-tâches adapté à la prestation.",STANDARD,Configurer les modèles d’affaires et de tâches.,,
+Disponibilité des équipes de montage,STANDARD,,,
+"Distinguer les tâches à faire, en cours, terminées et en attente d’un tiers. Identifier ce qui bloque et qui relancer.",STANDARD,"Configurer les statuts, dont bloquée, en colonnes Kanban.",,
+Faire un Gantt sur le global,SPÉCIFIQUE,,,Estim (jours): 0.5
+Fournir une vision de la charge par activité et par ressource.,STANDARD,,,
+Génération automatique des chantiers et tâches depuis la commande,STANDARD,,,
+Gerer le planning des équipes de montage.,STANDARD,,,
+"Gérer l’affaire de bout en bout : Devis, revue d’offre, commande, contrats-cadres, planification, achats, production/intervention, contrôles, réception, facturation et clôture. Chaque jalon doit être historisé.",STANDARD,,,
+Identifier séparément l’entreprise cliente et les autres entreprises décisionnaires du projet.,SPÉCIFIQUE,Collection d’entreprises décisionnaires avec rôle et contacts.,,Estim (jours): 0.0
+"Le cycle de l'affaire (devis → revue → commande → exécution → facturation) est le processus structurant du
+groupe D3D. Le futur ERP doit en assurer la fluidité et la traçabilité.",STANDARD,,,
+Lien direct depuis la fiche affaire / client / fournisseur / chantier.,STANDARD,Sous réserve du modèle documentaire retenu.,,
+lien entre les tâches = si une tâche est décalé impact sur les suivantes.,SPÉCIFIQUE,,,Estim (jours): 1.5
+Lien entre taches et opérations de fabrication (1 pour 1 et lien entre les dates),SPÉCIFIQUE,,,Estim (jours): 1.0
+"Modèle de base de projet avec des phases, assemblage, etc.. qu'on peut customiser",STANDARD,Modèles de tâches associés au modèle de projet.,,
+Modifier les vues projets pour améliorer la visibilité des CP,PARAMÉTRAGE,,,Estim (jours): 0.5
+Planifier des intérimaire et des personnes qui ne sont pas encore positionnées sur l'affaires,STANDARD,Utilisation d’un utilisateur provisoire.,,
+"Pointage atelier, études et chantier (heures, activités, affaire, lot), alimentation
+du plan de charge. Saisie par activité ([Coller les blocs ateliers pour exemple])",STANDARD,,,
+Pouvoir caler des rendez-vous fixes et rendez-vous modifiables,SPÉCIFIQUE,Ajout d’un champ et gestion des droits.,,Estim (jours): 0.25
+"Pouvoir visualiser le plan de charge par équipe, par filiale et au global",SPÉCIFIQUE,,,Estim (jours): 0.5
+"Présenter l’avancement physique et la charge par activité, affaire, équipe et ressource, avec
+comparaison capacité/charge, reste à faire, dérives et replanification",STANDARD,,,
+"Produire une planification ferme à court terme et une vision prévisionnelle, avec alertes sur retards, surcharges, jalons et compétences/habilitations manquantes.",PARAMÉTRAGE,,,Estim (jours): 0.5
+Rattacher a posteriori à une affaire le matériel pris au comptoir sans commande préalable.,STANDARD,Régularisation par un responsable.,,
+"Rattacher plusieurs entreprises à une boucle et retrouver, depuis une entreprise, les boucles auxquelles elle participe.",SPÉCIFIQUE,,,Estim (jours): 0.5
+"Reprendre le dossier d’un collègue absent avec son historique, les échanges utiles et les actions restantes.",STANDARD,Historique à renseigner sur l’affaire et tâches à prendre en charge.,,
+Retrouver toutes les affaires successives d’un client depuis une fiche unique et éviter de recréer le client pour chaque projet.,SPÉCIFIQUE,Dashlet Affaires filtré sur le client et trié chronologiquement.,,Estim (jours): 0.25
+Saisie des temps sur les affaires. (soit les taches soit les heures de fabrication),STANDARD,,,
+"Saisir quotidiennement les heures de chaque collaborateur en identifiant le client, l’affaire et la tâche, même si ce client a plusieurs affaires.",STANDARD,Activer les feuilles de temps et le temps projet.,,
+"Stockage, lien avec les interventions / chantiers, historique.",STANDARD,,,
+Suivi des marges prévisionnelles et réelles par affaire,STANDARD,,,
+Suivi projet de création de références / gammes,STANDARD,,,Estim (jours): 0.0
+Suivre le contrat propre à chaque participant d’une même boucle.,STANDARD,Créer un contrat standard par participant et lier contrats et affaires.,,
+"Suivre l’avancement physique par affaire et par activité, rapproché du budget, des temps
+passés, des quantités réalisées et de la facturation.",STANDARD,,,
+Suivre une tâche commune à plusieurs dossiers d’une même boucle.,STANDARD,Utiliser une tâche sur un dossier parent.,,
+Temps passé remonté dans l'ERP,STANDARD,,,
+Visualisation globale des temps et de la progression du projet.,PARAMÉTRAGE,,,Estim (jours): 0.5
+"Voir pour chaque affaire la dernière action réalisée et la prochaine action, avec son responsable et sa date butoir.",SPÉCIFIQUE,Indicateurs calculés : dernière tâche terminée et prochaine tâche ouverte ; règles de tri à valider.,,Estim (jours): 0.5
+Vue d’ensemble des tâches à venir et des disponibilités par collaborateur pour répartir la charge avant les pics d’activité.,STANDARD,,,
+Workflows / BPM (projet et achats),PARAMÉTRAGE,Validations via BPM / Studio.,,Estim (jours): 0.5
+PROJETS ET AFFAIRES / CATALOGUE PRODUITS,,,,
+Modification des bibliotèques d'ouvrage pour pouvoir les catégoriser et vérouiller,SPÉCIFIQUE,,,Estim (jours): 0.25
+QUALITÉ,,,,
+Accepter un lot puis libérer le stock | Changement de disponibilité journalisé | Workflow de libération | Critique,STANDARD,Mouvement interne manuel.,,
+"Certifications qualité : conservation des certificats de conformité, PV de réception, rapports d'essais CVC.",STANDARD,,,
+Contrôle avant départ en préparation,PARAMÉTRAGE,,,Estim (jours): 0.25
+"Contrôle des retours (stock, retraitement, rebut)",PARAMÉTRAGE,"À réception, le contrôle oriente la remise en stock, le retraitement ou le rebut.",,Estim (jours): 0.1
+Contrôle documentaire,SPÉCIFIQUE,"Solution envisagée : OCR/IA locale, règles DMN et approbation qualité via BPM ; prototype à réaliser.",,Estim (jours): 6.0
+Contrôle qualité des articles produit en sous-traitance + lors de la production,STANDARD,,,
+Contrôle qualité en production,STANDARD,Contrôles qualité rattachés aux ordres de fabrication.,OF,Estim (jours): 0.0
+contrôle qualité pour débloquer des lots à l'entrée en stocks,PARAMÉTRAGE,,,Estim (jours): 0.25
+"Contrôle réception (échantillon, 1re série, selon valeur)",PARAMÉTRAGE,Plans de contrôle natifs ; stratégies et règles de déclenchement à paramétrer.,,Estim (jours): 0.5
+Contrôles qualité à réception,PARAMÉTRAGE,Caractéristiques mesurables et seuils min/max sur la fiche produit ; contrôle sur le numéro de suivi ; option pour le rendre obligatoire.,,Estim (jours): 0.5
+Contrôles qualité en production,PARAMÉTRAGE,"Gammes par produit ou opération, fréquences et types ; relevés liés aux OF ; critères spécifiques via Studio ou formules si nécessaire.",,Estim (jours): 0.5
+Créer 18 plans et 108 critères de contrôle | Bibliothèque versionnée et exploitable | Paramétrage qualité | Critique,PARAMÉTRAGE,,,Estim (jours): 1.0
+"Créer un statut ""Laboratoire"" sur les interventions",PARAMÉTRAGE,,,Estim (jours): 0.15
+"Créer une NC depuis un relevé | NC reliée au lot, à l'article et à l'OF | Non-conformités | Haute",STANDARD,,,
+"Déclarer et traiter les non-conformités, causes et actions correctives.",STANDARD,,,
+Déclencher contrôle suite à fin OF | Contrôle visible sans création manuelle | Déclenchement automatique | Critique,SPÉCIFIQUE,Automatiser la création et l’assignation du contrôle ; pas de blocage ni de création automatique en standard,,Estim (jours): 0.5
+Déclencher contrôle suite à une réception | File d'attente du contrôleur à jour | Contrôle entrant | Critique,SPÉCIFIQUE,Automatiser la création et l’assignation du contrôle ; pas de blocage ni de création automatique en standard,,Estim (jours): 0.5
+FNC déclenchée en réception,PARAMÉTRAGE,Déclenchement automatique via BPM.,,Estim (jours): 0.25
+"ISO : tracer, mettre des verrous sur les équivalents avec des scans, scan pour valider la pesée,",SPÉCIFIQUE,À préciser en ateliers,,Estim (jours): 2.0
+Libération des matières après contrôle,SPÉCIFIQUE,Couverture partielle ; quarantaine et règle de libération par la qualité à prévoir ; blocage de consommation à tester,,Estim (jours): 0.5
+Modifier les contrôles pour les relier aux flux,SPÉCIFIQUE,,,Estim (jours): 0.5
+Proposer une commande de réactifs et kits terrain,STANDARD,"Standard sous réserve du paramétrage des articles stockés, emplacements et approvisionnements ; proposition de réapprovisionnement à valider.",,
+"Radioprotection : suivi des doses, certificats CCPU, contrôles des moyens (à confirmer avec la PCR).",SPÉCIFIQUE,Enveloppe d’intégration,,Estim (jours): 1.0
+"Réaliser contrôles qualité, gérer moyens valides et rapports d’essais CVC.",SPÉCIFIQUE,"Couverture partielle ; modification et connexion du module Qualité, modèles métier à configurer",,Estim (jours): 1.0
+"Restituer dossier de fabrication et qualité | Historique article, lot, OF, relevés et NC | Traçabilité dossier | Critique",STANDARD,,,
+Résultats des tests de contrôle qualité effectués à la réception,STANDARD,,,
+"Saisir une mesure et sa décision | Valeur, unité, limite, résultat, visa | Relevé / visa | Critique",STANDARD,,,
+Suivi des déclarations de conformité des fabricants,SPÉCIFIQUE,,,
+"Suivi des vulnérabilités, alertes de sécurité et conformité CRA",SPÉCIFIQUE,,,
+RESSOURCES HUMAINES,,,,
+Absences & Congés,STANDARD,,,
+Certifications employés et alertes lorsque celles-ci expirent,STANDARD,,,
+Congés + workflow de validation,STANDARD,Calendrier partagé.,,
+"Contrôler habilitations, EPI et plans de prévention avant intervention.",SPÉCIFIQUE,Couverture partielle des habilitations et documents ; logique de contrôle spécifique.,,Estim (jours): 0.5
+Création et paramétrage des sessions,STANDARD,,,
+Faire valider hiérarchiquement les pointages.,STANDARD,,,
+"Formations, contrats et entretiens",STANDARD,,,
+"Génération des documents réglementaires (conventions, convocations, émargements, attestations)",PARAMÉTRAGE,Modèle unique.,,Estim (jours): 4.0
+Génération ou export des éléments de paie,STANDARD,Prépa-paie et export aux formats Silae ou Nibelis.,,
+"Gestion d'un catalogue d'ateliers, formations et rendez vous",STANDARD,,,
+Gestion des feuilles de temps,STANDARD,,,
+Gestion des notes de frais,STANDARD,"Web et mobile, sans OCR.",,Estim (jours): 0.0
+"Habilitations opérateurs : suivi des formations, recyclages, validités.",STANDARD,,,
+Historique des actions par entrepreneur,PARAMÉTRAGE,,,Estim (jours): 0.5
+"Inscription, convocations, suivi des présences",STANDARD,,,
+Intégration et paramétrage standard du module Training-Management,PARAMÉTRAGE,Avec gestion multi-société.,,Estim (jours): 3.0
+interfaçage LMS,SPÉCIFIQUE,,,
+Interface SiRH,SPÉCIFIQUE,Interface Silae : import des écritures comptables et des données de virement de paie.,,Estim (jours): 4.0
+"Notes de frais (TVA, catégories)",STANDARD,Validation puis export comptable.,TVA ; taxe sur la valeur ajoutée,
+Organisation administrative des sessions via l'outil de gestion,STANDARD,,,
+Reporting par enseigne/Session/Financeur,PARAMÉTRAGE,Tableaux de bord intégrés et/ou Power BI envisagés ; besoins à définir.,,
+SSO,PARAMÉTRAGE,,authentification unique,Estim (jours): 1.0
+"Suivi des coûts financement, OPCO, BPF, qualiopi",STANDARD,,,
+"Suivi des inscriptions, absences, abandons",STANDARD,,,
+temps sur les OF : chrono,STANDARD,,ordre de fabrication,
+Tenir compte des congés dans la capacité disponible. Préciser comment reprendre le planning partagé actuel.,STANDARD,"Déduire les congés validés ; import du planning existant proposé, à confirmer.",,
+SÉCURITÉ,,,,
+Ajouter ou retirer facilement les utilisateurs.,STANDARD,,,
+Pouvoir appliquer les droits jusqu’au niveau du champ,STANDARD,Droits à configurer.,,
+Pouvoir faire le blocage/déblocage de comptes,STANDARD,,,
+"Proposer des rôles/profils utilisateur (consultation, modification, suppression, utilisation)",STANDARD,Droits à configurer.,,
+STOCK ET LOGISTIQUE,,,,
+"* Bons de livraison automatiques  
+* Le pont à bascule fait une requête de création de BL avec renseigné un certain poids qui se traduit en quantité de matériau acheté
+
+ex : client arrive avec un camion > le charge de gravier > à la sortie il est pesé pour calculer le poids de gravier et éditer un BL / Facture. 
+Cron API possible avec la balance et lancer l'édition auto du BL au statut brouillon avec client + poids. 
+Sur la balance info client/ matériaux et lancement du calcul du poids.",SPÉCIFIQUE,Cron côté application externe envisagé dans le contexte source ; API Axelor.,bon de livraison ; BL,
+* Bons de retour automatiques (générer des BR exploitables pour remboursement et/ou facturation avec l'API),SPÉCIFIQUE,,,
+"* Centraliser les données exportées depuis l'app externe SelfBeton et générer des bons de livraison
+
+ex : vente de m3 de ciment. Ils voudraient importer un fichier excel pour générer un BL avec prix, produit, client (standardisé) pour générer une facture.",PARAMÉTRAGE,Import CSV prévu.,bon de livraison ; BL,Estim (jours): 1.0
+"Accepter partiellement une réception | Une partie disponible, l'autre isolée | Réception partielle | Haute",STANDARD,,,
+"Affectation, maintenance, remplacement, consommation.",PARAMÉTRAGE,Lien à créer entre maintenance et ressources projets.,,Estim (jours): 0.5
+Afficher alertes de seuils et disponibilité | Vue des manquants par OF et date | Pilotage approvisionnement | Haute,PARAMÉTRAGE,Calcul automatique du seuil de stock et CBN automatique.,calcul des besoins nets,Estim (jours): 0.5
+"Alerter en cas de composant manquant, retard fournisseur, réception partielle ou composant disponible mais
+non routé vers son besoi",STANDARD,,,
+Autorisation du stock négatif,SPÉCIFIQUE,,,Estim (jours): 0.5
+Avoir l'information du stock réel dès la saisie du devis,STANDARD,,,
+Avoir une alerte lorsque le reliquat est reçu du fournisseur,SPÉCIFIQUE,,,Estim (jours): 0.5
+BE valorisé ou non selon le client (EDI / GED),PARAMÉTRAGE,Deux modèles sélectionnés par champ client ; diffusion EDI par interface.,EDI ; échange de données informatisé,Estim (jours): 0.25
+"BI : 
+- Le suivi des fournisseurs (retard de livraison, non-conformité).
+- Le suivi de la qualité des pièces en production.
+- Les alertes automatiques selon les règles de stock mini/maxi",PARAMÉTRAGE,,,Estim (jours): 15.0
+Bon de livraison / Bon de réception,STANDARD,,bon de livraison ; BL,
+Bons de livraison depuis les Devis,STANDARD,,bon de livraison ; BL,
+Chaque payeurs a ses sites / adresses de livraison,STANDARD,,,
+Clé de répartition stock par pays / secteur,PARAMÉTRAGE,Allocation du stock disponible entre canaux.,,
+connaissance des variations de stocks,STANDARD,,,
+Connexion bancaire : gestion des traites,STANDARD,Émission LCR/BOR au format CFONB 160 ; format du retour ACR à clarifier.,,
+Constituer et transférer un kit vers l'atelier | Mouvements de stock sans double sortie | Kitting / transfert | Haute,STANDARD,,,
+Création manuelle de la facture à partir du BL,STANDARD,,bon de livraison ; BL,
+date de péremption,STANDARD,,,
+Déclencher le réapprovisionnement automatique et les suggestions d’achat.,STANDARD,,,
+Dépôt quarantaine pour lots non-conformes (qualité),STANDARD,Configurer un emplacement dédié au blocage qualité.,,
+Disponibilité par millésime,SPÉCIFIQUE,Ajouter l’attribut millésime à la configuration du numéro de suivi.,,Estim (jours): 0.25
+durée de garantie,STANDARD,,,
+Effectuer inventaire tournant avec écart | Validation et historique de correction | Inventaire | Moyenne,STANDARD,,,
+Equivalences de matière première,SPÉCIFIQUE,,,Estim (jours): 1.0
+Equivalences mais besoin de 10% de matière supp par ex,SPÉCIFIQUE,,,Estim (jours): 1.5
+Etapes de réception : Les étapes achevées et celles en attente pour finaliser la réception.,STANDARD,,,
+EXI069 - Calculer le prix moyen pondéré du stock à partir des coûts de revient et non des seuls prix d’achat,SPÉCIFIQUE,Le standard calcule le PMP sur le prix d’achat ; modification par développement.,PMP ; prix moyen pondéré ; coût moyen pondéré,Estim V1 (jours): 0.25 | Estim V2 (jours): 0.25
+"EXI133 - Distinguer dans le calcul le stock physique, le stock vendable, le stock réservé et le stock indisponible pour raison sanitaire",SPÉCIFIQUE,Statut ajouté au numéro de lot ; indicateurs de suivi dépendant de ce statut.,,Estim V2 (jours): 1.0
+"EXI166 - Recalculer le coût de revient lors d’un avoir, d’un retour ou d’une modification du stock vendable, jusqu’à la vente du produit concerné",SPÉCIFIQUE,,,Estim V1 (jours): 1.0 | Estim V2 (jours): 1.0
+"EXI198 - Gérer un changement de référence en diminuant l’ancienne référence, augmentant la nouvelle et conservant le lien d’origine",SPÉCIFIQUE,Deux mouvements de stock et changement de référence produit sur le numéro de lot ; menu web et fonction mobile.,,Estim V2 (jours): 1.0
+EXI203 - Constituer un portefeuille de préparation à partir des commandes validées,SPÉCIFIQUE,"Fiches logistiques standard et action personnalisée d’alimentation par ligne de BL, selon la zone.",,Estim V1 (jours): 0.5 | Estim V2 (jours): 0.5
+"EXI213 - Recommander le type de poche, le nombre de poissons par poche, le nombre de poches et les précautions propres à l’espèce",SPÉCIFIQUE,Caractéristiques sur la fiche article ; calcul d’emballage existant appelé sur les fiches logistiques.,,Estim V1 (jours): 0.25 | Estim V2 (jours): 0.5
+EXI223 - Rendre l’emplacement disponible après validation du nettoyage,SPÉCIFIQUE,,,Estim V1 (jours): 0.0 | Estim V2 (jours): 0.0
+Faire une gestion multi-dépôts,PARAMÉTRAGE,,,
+Génération automatique des numéros de lot produit fini,STANDARD,,,
+"Gérer la nomenclature IBOM (signification et niveaux à confirmer) et les demandes/flux de
+matières entre magasin, atelier et chantier, avec réservation, sortie, retour et écart.",STANDARD,,,
+"Gérer les mouvements de matières et composants par code-barres ou QR code, avec
+traçabilité du lot, de l’emplacement, de l’affaire, de l’ordre et de l’opérateur.",STANDARD,,,
+"Gérer les réceptions partielles, reliquats et retours fournisseurs (RMA).",PARAMÉTRAGE,,,
+"Gérer les retours, reliquats, rebuts, écarts et transferts entre dépôts sans perdre la traçabilité du lot ou du
+numéro de série",STANDARD,,,
+"Gérer plusieurs dépôts, dont véhicules et bases chantiers.",STANDARD,,,
+Gestion de la durée de vie sur certains produits,STANDARD,Numéro de suivi périssable,,
+Gestion de stock avec des zones définies.,STANDARD,,,
+Gestion des documents douaniers et d'exportation,STANDARD,,,
+Gestion des emplacements (entrepôt racké),STANDARD,,,
+Gestion des emplacements fixes par article,PARAMÉTRAGE,Ajout de champs en low code,,Estim (jours): 1.0
+"Gestion des identifiants techniques : DevEUI, IMEI, ICCID, MAC et firmware",STANDARD,,,
+Gestion des numéros de lot matière (utilisation n° lot fournisseur),STANDARD,,,
+"Gestion des préparations, colis, expéditions et suivi des livraisons",STANDARD,,,
+gestion des reliquats : expédition partielle avec création auto du reliquats,STANDARD,,,
+Gestion des stocks industriels,STANDARD,Socle sans WMS avancé.,,
+"Gestion des stocks physiques, réservés, disponibles et prévisionnels",STANDARD,,,
+Gestion des stocks tampons,PARAMÉTRAGE,"Règles de stock minimum et idéal, délais fournisseurs et délai de sécurité dans le CBN",,Estim (jours): 0.25
+"Gestion du matériel de location en intégrant une gestion du parc matériel en location, le  planning de disponibilité du matériel, la maintenance.
+Aujd 1 seul camion. Besoin de suivre la maintenance (vidange etc...)",SPÉCIFIQUE,Réservation exclusive par ressource et date ; commande générée automatiquement depuis la demande de réservation.,,Estim (jours): 1.0
+Gestion et visualisation des stocks en temps réel,STANDARD,,,
+"Importation, gestion et transmission des clés LoRaWAN",STANDARD,,,
+Informations sur les entités de livraisons sur les écritures,PARAMÉTRAGE,,,Estim (jours): 0.25
+Inventaire tournant et annuel (scan),STANDARD,Comptage à la douchette via l’application mobile.,,Estim (jours): 0.0
+"Journal des réceptions : Détails chronologiques des événements, des actions prises, des modifications apportées, etc.",STANDARD,,,
+Logistique ERP en mobilité,STANDARD,"Application mobile native pour réceptions, préparations, inventaires et mouvements.",,Estim (jours): 1.0
+"Lorsqu'un colisage est indisponible, signaler la disponibilité d'un autre colisage du même article",SPÉCIFIQUE,,,
+Lotification + traçabilité fournisseur / client,STANDARD,Numéro de lot généré à réception ; recherche par numéro de suivi sur les mouvements.,,Estim (jours): 0.0
+Masquer les informations de prix sur le BL,SPÉCIFIQUE,,bon de livraison ; BL,Estim (jours): 0.1
+Mise en place de règles de stock : impact sur le CBN/ par mail,STANDARD,,CBN ; MRP ; calcul des besoins nets,
+"Pilotage des manquants (arrivées, complétude commande)",PARAMÉTRAGE,"Solution proposée : allocation aux commandes en attente, les plus anciennes d’abord ; notification ou BPM à ajouter pour l’arrivée du reliquat.",,Estim (jours): 0.25
+Plan comptable : spé par produit et client,PARAMÉTRAGE,,,Estim (jours): 0.25
+"Pourvoir enregistrer les dates de livraisons demandées, confirmées, réelles des fournisseurs",STANDARD,,,
+Pouvoir envoyer les demandes de transport EDI,SPÉCIFIQUE,,EDI ; échange de données informatisé,Estim (jours): pas chiffré ici
+Pouvoir faire des sorties de stock hors facture,STANDARD,Mouvement de stock interne ou externe.,,
+Pouvoir faire la valorisation des stocks + dernier prix d’achat,STANDARD,,,
+Pouvoir flasher des codes barres pour enregistrer le prélèvement,PARAMÉTRAGE,,,Estim (jours): 0.25
+"Pouvoir gérer des commandes d'achats dédiées à une commande vente, avec gestion séparée du stock associé à cette commande",STANDARD,,,
+Pouvoir gérer des emplacement de stock,STANDARD,,,
+Pouvoir gérer des stocks réservés à certains clients,STANDARD,"Scénario envisagé : emplacement spécifique en arborescence et réservation activée, sans numéro de série.",,
+Pouvoir gérer le changement de colisage en amont de la préparation de commande,SPÉCIFIQUE,,,
+Pouvoir gérer le stock en fonction des colisages,SPÉCIFIQUE,,,Estim (jours): 2.0
+Pouvoir gérer les reliquats,STANDARD,,,
+Pouvoir imprimer la liste de colisage avec notre référence interne et la référence du client,SPÉCIFIQUE,,,
+Pouvoir intégrer les délais de transporteur,STANDARD,,,
+Pouvoir intégrer les tarifs des transporteurs,STANDARD,"Barèmes nécessitant un paramétrage complexe, puis modifiables.",,
+Pouvoir modifier la composition des colis après coup,SPÉCIFIQUE,,,
+Pouvoir modifier le BL,STANDARD,,bon de livraison ; BL,
+Pouvoir ordonner les commandes en fonction des horaires de départ,PARAMÉTRAGE,,,Estim (jours): 0.25
+Pouvoir profiter des échanges EDI transporteur pour l'impression des fins de journées,SPÉCIFIQUE,,EDI ; échange de données informatisé,Estim (jours): pas chiffré ici
+Pouvoir profiter des échanges EDI transporteur pour la génération des étiquettes,SPÉCIFIQUE,,EDI ; échange de données informatisé,Estim (jours): pas chiffré ici
+Pouvoir réaliser des inventaires réguliers,STANDARD,,,
+"Pouvoir scanner les articles et quantité prélevées, en indiquant le colis",STANDARD,,,
+Prélèvements clients,STANDARD,Fichiers SEPA SDD au format pain.008.,,
+Préparer plusieurs colis avec poids et dimensions par colis.,PARAMÉTRAGE,,,
+Récupération du n° de série/lot des fournisseurs,STANDARD,,,
+"Référentiel unique : équipements de production, de contrôle, de mesure, de sécurité.",STANDARD,,,
+Relances clients,STANDARD,"Cycle paramétrable : niveaux, modèles, frais et échéances.",,
+réservation de stock,STANDARD,,,
+Réservation de stock dès le devis,PARAMÉTRAGE,,,Estim (jours): 0.0
+Réserver des composants pour trois OF simultanés | Pas de surallocation des quantités | Réservation | Haute,PARAMÉTRAGE,,,
+Scan code-barres via douchette (sans WIFI industriel),STANDARD,Opérations de stock et de fabrication.,,
+scan via douchette pour picking (vérification de commandes à la préparation d'un BL),STANDARD,,bon de livraison ; BL,
+"Séparer les stocks commercial, SAV, démonstration ou prêt, et transit dans des dépôts distincts.",PARAMÉTRAGE,,,
+Sérialisation des réservoirs,STANDARD,Configurer l’identification unitaire par numéro de suivi ; série affectée à la fabrication puis aux mouvements et livraisons.,,
+"Seuils d'alerte stock (stock tampon, rotation 7-10 jours)",PARAMÉTRAGE,Seuil minimum et alertes par article et dépôt.,,Estim (jours): 0.5
+Solde automatique des reliquats (selon le client),PARAMÉTRAGE,Champ client et BPM : solder après livraison partielle pour les clients concernés.,,Estim (jours): 0.5
+Stock en consignation,STANDARD,,,
+"Suggérer le transporteur en fonction de critères, à partir des caractéristiques de la livraison",SPÉCIFIQUE,,,Estim (jours): 1.0
+"Suivi des dates d'étalonnage / vérification, alertes de péremption, blocage si non valide.",STANDARD,Via numéro de suivi.,,
+Suivi des numéros de lot/série sur les expéditions,STANDARD,,,
+Suivi des retours liés à une commande client : contrôle de la conformité du produit avant d'être remis en stock.,PARAMÉTRAGE,,,Estim (jours): 0.25
+"Suivi du transport simplifié (dates prévues / réalisées, transporteur) et génération de mails types pour les demandes d'enlèvement",STANDARD,,,
+Suivi par lot avec date de péremption,STANDARD,,,
+Suivre stocks de sécurité par article ou projet critique.,STANDARD,Seuils de stock standard ; règles par projet à paramétrer.,,
+Tableau de bord par utilisateurs qui récapitule toutes les affaires par personnes (accès du suivi des temps par utilisateur),PARAMÉTRAGE,,,
+Traçabilité des articles + numéros de série,STANDARD,Utilisation des numéros de suivi.,,
+Traçabilité des équipements par numéro de série,STANDARD,,,
+Traçabilité des matières et composants par lot,STANDARD,Configurer les numéros de suivi par lot et les associer aux réceptions et mouvements.,,
+"Traçabilité totale : lots, numéros de série, conformité qualité, certificats CCPU, habilitations et qualifications des opérateurs.",STANDARD,,,
+"Tracer entrées, sorties et transferts, par lot / série, reliés aux documents.",STANDARD,Documents gérés dans les numéros de lots.,,
+"Tracer le métal d’apport par type, lot, certification et OF.",SPÉCIFIQUE,,,Estim (jours): 0.5
+Vue état du stock en temps réel (stock actuel + stock futur),STANDARD,,,
+SUPPORT CLIENT,,,,
+Accords de retour client (rattachés à une facture),PARAMÉTRAGE,Retours et avoirs natifs ; rattachement à la facture à paramétrer.,,Estim (jours): 0.25
+API REST ou Mecanismes d'import/export ouverts,STANDARD,API REST standard ; outil d’import-export CSV paramétrable.,,
+Authentification et gestion des sessions : mécanismes robustes d'authentification et de gestion des sessions,STANDARD,,,
+Authentification forte et gestion sécurisée des sessions,PARAMÉTRAGE,,,
+Centraliser et suivre les demandes de support technique dans des tickets.,STANDARD,,,
+Chiffrement systèmatique des données sensibles (au repos et en transit),STANDARD,,,
+"Comptabilité (factures, écritures)",STANDARD,,,
+Création de tickets par l'utilisateur à la réception d'appels téléphoniques,STANDARD,,,
+Création de tickets par mail,SPÉCIFIQUE,Flux Make à la réception d’un mail sur une boîte dédiée.,,Estim (jours): 1.0
+Création de tickets par portail web,SPÉCIFIQUE,Formulaire à créer pour la saisie des tickets.,,Estim (jours): 1.0
+Création ticket sur l'interface ERP,STANDARD,,,
+CRM et clients,STANDARD,,,
+Décote / dépréciation des retours (A/B/C),SPÉCIFIQUE,"Règle dédiée selon le type d’article, incluant la nouveauté, à développer.",,Estim (jours): 0.75
+"Données RH (contrats, absences)",STANDARD,,,
+Entités externes XML (XXE) : Protection contre les attaques via documents XML malveillants,STANDARD,,,
+Experience adaptée aux profils variés,STANDARD,,,
+"Exposition des données sensibles : Chiffrement des données au repos et en transit, masquage",STANDARD,,,
+Gestion d'une base de connaissances et suivi de la satisfaction,SPÉCIFIQUE,,,
+"Gestion des retours matériels (RMA), garanties et réparations",SPÉCIFIQUE,,,
+"Gestion des tickets SAV liés aux clients, produits et numéros de série",SPÉCIFIQUE,,,
+Gestion fine des rôles,STANDARD,Complexité du paramétrage à évaluer selon la finesse des rôles,,
+Hebergement par Astrolabe (serveurs internes ou prestataire librement choisi),STANDARD,,,
+Historique ateliers et documents,STANDARD,,,
+"Injection : Protection contre les injections SQL, LDAP, NoSQL et autres vecteurs",STANDARD,,,
+Intégration avec un annuaire LDAP pour l'authentification centralisée,STANDARD,,,
+"Interface claire, moderne, responsive",STANDARD,,,
+Interopérabilité obligatoire avec :  Exact Online (comptabilité),PARAMÉTRAGE,,,
+Interopérabilité obligatoire avec : Chorus Pro (facturation B2G),PARAMÉTRAGE,,,
+"Interopérabilité obligatoire avec : Stripe, Lyra, Paypal (paiement en ligne)",SPÉCIFIQUE,,,
+Journalisation des accès et alertes sur comportements anormaux,STANDARD,,,
+Journalisation des actions / historique,STANDARD,,,
+"Journalisation et surveillance insuffisantes : Systèmes de logs, alertes, réponses aux incidents",STANDARD,,,
+Limitation des droits d'accès selon le principe du moindre privilège,PARAMÉTRAGE,,,
+Litiges clients : avoir avec ou sans mouvement,STANDARD,,,Estim (jours): 0.0
+Mauvaise configuration de sécurité : Configuration sécurisées par défaut et gestion centralisée,STANDARD,,,
+Mise à jour régulière des dépendances et composants tiers,STANDARD,,,
+"Plan de réponse aux incidents défini, testé et documenté",STANDARD,,,
+"Portail client : commandes, factures, documents, abonnements et SAV",PARAMÉTRAGE,,,
+Possibilité de lier un ticket à un module ou à une fonctionnalité de l'ERP,PARAMÉTRAGE,,,Estim (jours): 0.25
+Priorisation et catégorisation des demandes,STANDARD,,,
+Prise en charge d'une solution de SSO (single sign-on) compatible avec les standards SAML ou OAuth2,PARAMÉTRAGE,,,
+Réalisation régulière de tests de vulnérabilité et audits sécurité,STANDARD,,,
+Suivi des statuts,STANDARD,,,
+Suivi par tickets des sujets à suivre et des réponses aux demandes. Affectation et mise à jour manuelle des tickets par les utilisateurs.,STANDARD,,,
+TRANSVERSE,,,,
+Accès à une application mobile,STANDARD,,,
+Activer la gestion des filiales. (option à voir),STANDARD,,,
+Adresse e-mail,STANDARD,,,
+"adresses postales (facturation, livraison etc...)",STANDARD,,,
+Affecter et historiser les contacts aux sites,PARAMÉTRAGE,"Objet de rattachement Site–Contact dans Studio, avec rôle et dates ; ancienne affectation clôturée. Parcours et droits à tester.",,Estim (jours): 0.25
+Ajout des traduction d'article par import,PARAMÉTRAGE,,,Estim (jours): 0.5
+Analyse des ventes sur mouvements (kits inclus),PARAMÉTRAGE,"Restitution sur mouvements de livraison et consommations d’OF, incluant les composants des kits.",,Estim (jours): 0.25
+"article = 1 emballage, 1 étiquette, 1 formule",PARAMÉTRAGE,Scénario envisagé : emballages sans numéro de série.,,Estim (jours): 0.25
+"Assistance IA : recherche, rédaction, synthèse et détection d'anomalies",SPÉCIFIQUE,,,
+Aujourd'hui 1 client = 1 code ils faut donc connaître son code par coeur. Demain la solution doit être plus simple,STANDARD,Recherche par autocomplétion sur une partie du nom du client.,,
+authentification à double facteur et pour le SSO(M365),PARAMÉTRAGE,,,Estim (jours): 0.5
+Authentification unique (SSO),STANDARD,,,
+autorisation SEPA si prélèvement,STANDARD,,SEPA,
+Bascule du site en automatique : dupliquer le site et les sous-sites,SPÉCIFIQUE,Copie de l’architecture globale en excluant certains champs.,,Estim (jours): 0.25
+Base article avec traduction,STANDARD,Traduction manuelle sur chaque article ou par import.,,
+base produit commune entre les agences,STANDARD,,,
+Bloc EDI sur fiche client,SPÉCIFIQUE,"Contenu envisagé : GLN par fonction, étiquettes colis et palette, indicateur de dématérialisation des factures.",EDI ; échange de données informatisé,Estim (jours): chiffré plus haut
+CA consolidé par distributeur (ventes indirectes),SPÉCIFIQUE,"Table analytique dédiée ; dans le scénario envisagé, volumes indirects déjà vendus aux plateformes, à exclure du CA supplémentaire.",,Estim (jours): 1.0
+Centres et tiers payeurs,STANDARD,La centrale peut être facturée à la place du distributeur livré.,,Estim (jours): 0.0
+"Champs client pilotant l'opérationnel (port, reliquats, tiers payeur)",SPÉCIFIQUE,Port par barème et seuil franco ; développement dédié pour conserver ou solder automatiquement le reliquat selon le client.,,Estim (jours): 0.25
+Champs Franco de port / Frs : = Montant (avoir sur le réf fournisseur),STANDARD,,,
+Chaque agence possède un numéro FINESS (numéro unique établissement de santé),SPÉCIFIQUE,,,
+"Chaque produit a des paliers de prix. Au total d'unités de la commande (même sur un autre produit), on vient appliquer le tarif dégresssif de chaque produit*",SPÉCIFIQUE,,,
+"Codification article par marque, code commercial non modifiable",SPÉCIFIQUE,Solution envisagée : séquence dédiée par marque et code verrouillé après création ; séquence conditionnée à configurer ou à développer selon le cas.,,Estim (jours): 0.3
+Commission différente possible par article tarifaire,PARAMÉTRAGE,Taux par article dans une catégorie tarifaire donnée.,,Estim (jours): 1.0
+Commissions agents : poucentage par type de client / type de produit / type d'agent,SPÉCIFIQUE,,,
+compte comptable client (compte auxiliaire),STANDARD,,,
+Connexion avec la boîte mails avec Outlook : garder les mails qui sortent,PARAMÉTRAGE,,,
+Connexion en tant qu'utilisateur d'une agence au portail de la SOMODEM,STANDARD,,,
+Consentement,SPÉCIFIQUE,Champ à créer.,,Estim (jours): 0.25
+Contact,STANDARD,,,
+coordonnées bancaires,STANDARD,,,
+Création d'article,STANDARD,,,
+Cross-referencing OE / OES / OEM (multi-codes) dans l'ERP,SPÉCIFIQUE,Plusieurs codes OEM pour un OE et recherche par code OE ; objet dédié ou approche par catalogues fournisseurs envisagés.,,Estim (jours): 1.0
+Délais de livraison (par défaut + mise à jour en cas de retard),STANDARD,Mise à jour manuelle sur la commande.,,
+description sur les produits,STANDARD,,,
+"Désignation article
+Référence interne Article
+Code UDI
+Numéro de lot
+Numéro de série
+Famille (ex : sommeil)
+Sous-famille (masque facial...)
+Etiquette (consommable, DM)
+Nom Fournisseurs
+Référence Fournisseur",SPÉCIFIQUE,,,Estim (jours): 1.0
+"Disposer d'une interface utilisateur ergonomique permettant aux utilisateurs d'ajouter, de modifier et de supprimer de l'information",STANDARD,Droits à configurer.,,
+Disposer de filtres sur les résultats de recherche,STANDARD,,,
+Disposer de fonctions de recherche sur l’ensemble des données pour cibler directement l'information à consulter,STANDARD,,,
+Distinguer prospect et client,STANDARD,Cases prospect et client sur la fiche tiers.,,Estim (jours): 0.0
+"Données suivies sur la fiche produit
+* Nomenclature
+* Famille produit
+* EAN
+*Contenance 
+*% alcool 
+*N° lot
+*Médailles
+*Certifications Bios",SPÉCIFIQUE,,,Estim (jours): 1.0
+"Elaboration en direct de Devis, Bons de livraison (BL), Factures",STANDARD,,bon de livraison ; BL,
+Enveloppe de developpements supplémentaires (à affiner lors des ateliers de conception),SPÉCIFIQUE,,,Estim (jours): 20.0
+Enveloppe de personnalisation,PARAMÉTRAGE,,,Estim (jours): 1.0
+"Enveloppe de personnalisation de certains champs clés ou BPM parmi tous ceux indiqués dans l'annexe (EXI036, EXI086, EXI119, EXI158, EXI193, EXI202, EXI257, ...)",PARAMÉTRAGE,,,Estim V1 (jours): 1.0 | Estim V2 (jours): 1.0
+Enveloppe de personnalisation des modèles de mails,PARAMÉTRAGE,,,Estim (jours): 1.0
+Enveloppe de sécurité lot 1,SPÉCIFIQUE,,,Estim (jours): 0.25
+Enveloppe de sécurité lot 2,SPÉCIFIQUE,,,Estim (jours): 0.0
+Envoi de mails depuis Axelor,STANDARD,Connexion SMTP.,,
+Export du catalogue en pdf + excel,STANDARD,,,
+Fiche agent commercial : Modélisation de l'agent commercial en tant que tiers,SPÉCIFIQUE,Contenu envisagé : marqueur agent et champs propres au réseau et aux départements gérés.,,Estim (jours): chiffré plus haut
+Fiche agent commercial : onglet Commissions,SPÉCIFIQUE,"Contenu envisagé : base et taux, déductions des droits et ristournes ; frais de port déduits si franco de port ; versement sur ventes ou encaissements.",,Estim (jours): chiffré plus haut
+Fiche article : champs métier vin,SPÉCIFIQUE,"Champs envisagés notamment : nomenclature douanière, contenance, alcool, cuvée et millésime.",,Estim (jours): chiffré plus haut
+"Fiche article enrichie (technique, photos, GED)",PARAMÉTRAGE,Ajouter les caractéristiques techniques structurées via Studio.,,Estim (jours): 0.2
+Fiche client : champs métier obligatoires,SPÉCIFIQUE,"Champs envisagés notamment : identité, coordonnées, fiscalité, règlement et comptabilité.",,Estim (jours): chiffré plus haut
+"Fiche client : onglet ""Accises""",SPÉCIFIQUE,"Contenu envisagé : numéros d’accises, CVI/EVV, statut des mouvements et habilitations.",,Estim (jours): 1.0
+"Fiche client/prospect complète : adresses, contacts, TVA/Siret, banque, conditions de règlement",STANDARD,,TVA ; taxe sur la valeur ajoutée ; SIRET,Estim (jours): 0.0
+"Fiche fournisseur (contacts, devise, import)",STANDARD,,,Estim (jours): 0.0
+Fiche fournisseur : N° d'autorisation vigneron,SPÉCIFIQUE,Champ dédié au numéro d’autorisation douanière des vignerons.,,Estim (jours): chiffré plus haut
+Formes d'impression différentes selon le client,PARAMÉTRAGE,"Paramètres envisagés par client : support et exemplaires, modèle d’e-mail, langue et compatibilité EDI, selon le document.",,
+Gamme de produit distincte des familles,PARAMÉTRAGE,Catégories natives arborescentes pour familles et sous-familles ; champ dédié pour la gamme.,,Estim (jours): 0.1
+GED : documents articles et pièces,STANDARD,Documents attachés et consultables depuis la fiche ; classement par dossiers et tags.,,Estim (jours): 0.0
+Générer les fichiers de devis et autres documents selon la nomenclature définie dans le système qualité du groupe.,PARAMÉTRAGE,,,Estim (jours): 0.25
+Gérer l'adresse et les horaires du site,PARAMÉTRAGE,"Modèle Site à créer ou régler dans Studio, lié à Adresse, avec champs d’horaires ; vérifier l’adresse unique et les horaires dans le formulaire.",,Estim (jours): 0.15
+Gérer les droits d'accès par rôle,STANDARD,"Permissions objet, champ et menus associées aux rôles ; affectation aux utilisateurs ou groupes.",,Estim (jours): 0.0
+"Gérer les droits par utilisateur, rôle, société, site et périmètre de données ; permettre une revue périodique
+des habilitations.",STANDARD,,,
+Gérer les points de prélèvement du site,STANDARD,"Points représentés au niveau le plus bas de la hiérarchie des équipements, pour rattacher les analyses.",,Estim (jours): 0.0
+"Gérer plusieurs sociétés, sites, agences, centres de travaux et futurs périmètres dans une même architecture
+ou dans des solutions interopérables.",STANDARD,,,
+"Gestion collaborative des tâches, alertes et rappels",STANDARD,,,
+Gestion des accès aux données sensibles,PARAMÉTRAGE,"Permissions objets, champs, menus et exports ; droits DMS sur dossiers ; accès API et journalisation à recetter.",,
+Gestion des droits.,STANDARD,,,
+Gestion documentaire et historique des modifications,STANDARD,,,
+Hiérarchie plateforme / distributeurs régionaux et locaux,STANDARD,"Lien de tiers parent et catégories de tiers, sur plusieurs niveaux.",,Estim (jours): 0.25
+Import dans le logiciel des douanes GAMMA2 : export json et import,SPÉCIFIQUE,,,
+Impressions étiquettes,SPÉCIFIQUE,,,
+Info sur client à faire apparaitre sur le BL,PARAMÉTRAGE,,bon de livraison ; BL,Estim (jours): 0.25
+"Informations obligatiures sur la fiche client
+* Ajout d'un onglet ""accises""",SPÉCIFIQUE,"Contenu envisagé de l’onglet : numéros d’accises, CVI/EVV et UT, statut des mouvements et habilitations.",,Estim (jours): 1.0
+Informations obligatiures sur la fiche fournisseur,SPÉCIFIQUE,,,Estim (jours): 1.0
+Le Franco port dépend du Fournisseur.,STANDARD,Paramétrage des modes de livraison,,
+Lister tous les NS vendus et/ou loués ainsi que les numéros de lot.,SPÉCIFIQUE,,,Estim (jours): 0.5
+Mail : traçabilité : connexion ++,STANDARD,,,
+Maintenir le patrimoine matériel attaché au site,PARAMÉTRAGE,"Améliorer le lien équipements-sites lors de la mise à jour des clients, y compris en cas de cession",,Estim (jours): 0.25
+MAJ en masse : Export / import,STANDARD,,,
+Mise à jour des tarifs par export/ import,STANDARD,,,
+Modèles d'emails à paramétrer,PARAMÉTRAGE,,,Estim (jours): 0.0
+Modèles de mail.,PARAMÉTRAGE,,,Estim (jours): 1.0
+multi-société,STANDARD,,,
+Numéro de compte comptable,STANDARD,,,
+numéro de TVA intracommunautaire.,STANDARD,,TVA ; taxe sur la valeur ajoutée,
+Numéros de série associé à la fiche article,STANDARD,Paramétrage sur la fiche article et consultation dans une vue de stocks dédiée,,
+Numéros de téléphone,STANDARD,,,
+Paramètrage société supplémentaires + GDD,PARAMÉTRAGE,,,Estim (jours): 3.0
+Paramétrer les modalités de paiement en fonction des accords commerciaux,STANDARD,Modes de paiement entrants et sortants,,
+Paramétrer par défaut les délais de livraison en fonction de critères spécifiques,STANDARD,,,
+"Partager les référentiels groupe nécessaires (clients, fournisseurs, articles, affaires) en distinguant les
+données communes et les données propres à chaque entité.",STANDARD,,,
+"Permettre la consolidation groupe et les restitutions par filiale, avec des flux inter sociétés traçables lorsque
+le scénario financier le requiert.",STANDARD,,,
+"Personnalisation des champs, vues, filtres, droits et modèles de documents",STANDARD,,,
+Possibilité de lier un article à plusieurs fournisseurs,STANDARD,Association d’un catalogue fournisseur aux articles,,
+Pouvoir intégrer le GENCODE,STANDARD,,,
+Pouvoir moduler le top 5 affichage produit,STANDARD,Rapport personnalisé à créer avec Studio.,,
+Pouvoir sauvegarder et partager les configurations d'export et créées par les utilisateurs,STANDARD,,,
+Pouvoir sauvegarder et partager les critères de recherche,STANDARD,,,
+Proposer des modèles de paramétrage réutilisables pour intégrer rapidement une future filiale,STANDARD,,,
+"Proposer nativement les contrôles associés aux types de données standards (dates, montants, …)",STANDARD,,,
+Rapporté la mention + la TVA intracommunautaire sur la facture,PARAMÉTRAGE,,TVA ; taxe sur la valeur ajoutée,
+Références client et fournisseur reportées sur les documents,STANDARD,Codes des catalogues client et fournisseur reportés sur les documents de vente et d’achat.,,Estim (jours): 0.0
+"référentiel de tiers X et de tiers Y 
+Médecins/ clients.",STANDARD,Catégories de tiers ; catégories supplémentaires si nécessaire.,,
+"Règle : si montant global de la commande client < Franco de port Fabricant => Nécessite une validation
+Admin
++ Frais",STANDARD,,,
+Rendre des champs client obligatoires,PARAMÉTRAGE,"Attribut obligatoire, éventuellement conditionnel, via Studio.",,Estim (jours): 0.1
+Réserver la création des articles à un administrateur,PARAMÉTRAGE,Droit de création réservé au rôle administrateur ; vérifier imports et accès API.,,Estim (jours): 0.1
+"Saisie unique, propagation automatique, API / EDI, scan code-barres / QR, OCR CERFA, intégration native devis→commande→BL→facture.",STANDARD,,bon de livraison ; BL ; OCR ; reconnaissance optique de caractères ; EDI ; échange de données informatisé,
+signature électronique,PARAMÉTRAGE,,,Estim (jours): 0.5
+Signature electronique des planning,PARAMÉTRAGE,Module DocuSign.,,Estim (jours): 3.0
+Siret,STANDARD,,SIRET,
+Tableaux de bord personnalisables et suivi des indicateurs,STANDARD,,,
+Taux de change dollar (achats import),STANDARD,Taux saisi manuellement ou actualisé automatiquement par service web.,,Estim (jours): 0.0
+Templates de documents PDF (BDC + Facture client),PARAMÉTRAGE,Logo et couleurs à préciser pour les éditions.,,Estim (jours): 1.0
+Transporteur : infos transporteur pour la livraison,SPÉCIFIQUE,,,Estim (jours): 0.5
+"Travail en secteur d'activité, filtrer en secteur d'activités.",STANDARD,,,
+"Type / famille de produit ""Accises""",STANDARD,,,
+Type de client,STANDARD,,,
+"Un agent commercial est un tiers. Différentes catégories, VRP ou agent, type établissement (e (TRAD, GD ou EX) , onglet commissions où les calculs de commissions sont renseignés",SPÉCIFIQUE,,,
+TRANSVERSE / VENTES,,,,
+Listes de prix par segments de clients,STANDARD,,,
+VENTES,,,,
+Accusé de réception (AR) client,STANDARD,,,
+Affichage d'images dans le configurateur,PARAMÉTRAGE,,,
+Afficher les interventions où un devis est en attente,SPÉCIFIQUE,,,Estim (jours): 0.25
+"Ajout automatique de la notion ""livré à la place de"" sur les tiers importé de Odoo + Medicare (tiers livré identique au client ou distinct)",SPÉCIFIQUE,Gestion complexe des tiers via API.,,Estim (jours): 1.5
+Allocation / réservation de stock à la commande (éviter vente à tiers),STANDARD,,,
+ARC de commande - édition,PARAMÉTRAGE,Modèle BIRT à paramétrer ; personnalisation à examiner en atelier.,accusé de réception de commande,Estim (jours): 0.5
+Avoir un historique des devis sur la fiche client,STANDARD,,,
+Avoir un tableau de l'avancement des devis,PARAMÉTRAGE,,,
+"Base de 15 000 articles avec recherche optimisée (tags, filtres, champs spécifiques)",PARAMÉTRAGE,,,
+Blocage des commandes selon les encours et impayés,STANDARD,,,
+Bons de livraison (BL),STANDARD,,bon de livraison ; BL,
+Bons de préparation,STANDARD,,,
+"Bouton ""renvoyer le lien de signature du devis"" pour renvoyer le lien de signature au médecin depuis un devis",SPÉCIFIQUE,,,Estim (jours): 1.0
+Calcul automatique du port (selon fiche client),PARAMÉTRAGE,"Transporteur et mode par défaut du client, barème au poids et seuil de franco.",,Estim (jours): 0.5
+Calcul des frais de port et de l'éco-participation DEEE,SPÉCIFIQUE,,,
+Calcul des marges et affichage des disponibilités et délais,STANDARD,,,
+Centrale récupère le devis et le complète,STANDARD,Action dans l’ERP et passage au statut finalisé.,,
+Chiffrage rapide des devis à partir des catalogues fournisseurs,STANDARD,,,
+client qui n'achète plus depuis x temps,PARAMÉTRAGE,,,
+Commande en achat-revente (dropshipping) de consommables,STANDARD,,,
+Commande importée de Prestashop,SPÉCIFIQUE,,,
+Commande saisie directement dans l'ERP,STANDARD,,,
+"commerciaux font des devis selon des modèles pré-établi. car les devis sont toujours sur-mesure
+article pré-configuré",STANDARD,,,
+Conditions de paiement par défaut (report auto sur devis/factures),STANDARD,,,
+"Configurateur
+Prix en fonction du mètre ou de la longueur, à calculer avec le configurateur",PARAMÉTRAGE,,,Estim (jours): 6.0
+Contrôle des tarifs à réception de la commande,SPÉCIFIQUE,Comparer le prix importé au tarif applicable ; alerte et validation en cas d’écart.,,Estim (jours): 0.25
+Création d'un contrat  X (Agence) pour client Y (médecin) créée manuellement à partir de la demande de mail,STANDARD,,,
+Création d'un devis par l'entrepreneur·e,STANDARD,,,
+création d'une commande fournisseur manuellement,STANDARD,,,
+"Création de devis et commandes clients (objet unique, changement de statut)",STANDARD,,,
+Création des factures clients,STANDARD,,,Estim (jours): 0.0
+"Création, suivi et conversion des devis en commandes",STANDARD,,,
+"Dans le devis, le Descriptif techniques : besoin de bcp de place : pj et coller des choses",PARAMÉTRAGE,Générer un document Word depuis un modèle puis le modifier.,,
+"Deux types de produits et de nomenclatures : 1 partie utilisée par les commerciaux, une pour la partie production. Quand le commercial signe le devis, le BE élabore un article qui peut avoir des composants très différents que ce qui est vendu par le commercial. Ce qui est important c'est l'enveloppe budgétaire.",STANDARD,"Saisie avec budget global, puis personnalisation de la nomenclature après confirmation de commande.",,
+Devis converti en commande,STANDARD,"Sans ressaisie ; reprise automatique des prix, remises et délais.",,Estim (jours): 0.0
+Devis Type par secteur d'activité (feuille de route) (Option 1 : dupliquer un devis qui existe déjà/ Option 2 : Ajouter une notion de pack),STANDARD,,,
+Droit au versement : sur ventes OU sur encaissements,SPÉCIFIQUE,Choix par représentant.,,Estim (jours): chiffré plus haut
+"Edition du devis (modèle unique, données sociétés dépendantes de la société émitrice)",PARAMÉTRAGE,"Formulaire basé sur un modèle Word, maintenable par les administrateurs.",,Estim (jours): 1.0
+"Editions
+Utilisation de Template pour établir leurs devis",PARAMÉTRAGE,,,Estim (jours): 1.0
+Envoi d'un lien de signature électronique du devis par mail pour signature par le client Y (médecin),PARAMÉTRAGE,Interface Yousign.,,
+Envoi de mail auto,PARAMÉTRAGE,Processus BPM à définir pour les envois à d’autres étapes que la confirmation du devis.,,
+envoi des devis,STANDARD,Connexion SMTP.,,
+Envoi des documents commerciaux par courriel,STANDARD,,,
+Envoi du certificat d'analyse en + du BDC (ou BL) si demandé,STANDARD,Certificat ajouté manuellement au mail.,bon de livraison ; BL,
+ERP est maître sur la base de produits,SPÉCIFIQUE,,,
+Estimation des coûts de transport / colisage : Calcul des frais transporteurs dès le devis basé sur les poids et les informations de colisage,STANDARD,,,
+Établir un devis de consommation prévisionnelle,PARAMÉTRAGE,Document supplémentaire préparé avec un template à partir du contrat.,,Estim (jours): 0.5
+Facturer les consommables à la consommation réelle,STANDARD,Produit présent dans le contenu de facturation du contrat ; règles de saisie et de rattachement à paramétrer.,,Estim (jours): 0.0
+"Fiche client complète (infos facturation, secteur, TVA, contacts)",STANDARD,,TVA ; taxe sur la valeur ajoutée,
+Filtrer les articles et ensembles proposés lors du chiffrage selon le contrat-cadre sélectionné et appliquer les tarifs associés.,SPÉCIFIQUE,Filtrage par listes de prix,,Estim (jours): 0.25
+"Flux EDI clients (commande, ARC, BE)",SPÉCIFIQUE,"Interface EDI à construire ; estimation source limitée à une configuration par message, à revoir si plusieurs formats.",EDI ; échange de données informatisé,Estim (jours): 9.0
+Fusion des commandes fournisseurs issue de différentes demandes client,STANDARD,,,
+"Gammes de produits : low-cost / qualité, produit privilégié",SPÉCIFIQUE,Produits complémentaires comme options de gamme,,Estim (jours): 0.75
+Génération de commande d'achat par l'utilisateur à partir de la commande de vente,STANDARD,,,
+Générer automatiquement les factures récurrentes d'abonnement,STANDARD,"Activer le type abonnement et configurer périodicité, dates et batch de facturation",,Estim (jours): 0.0
+Générer le contrat depuis le devis validé,SPÉCIFIQUE,Adaptation de conversion et de correspondance des données à prévoir ; assimilation au cas construction à valider,,Estim (jours): 0.1
+"Gérer contrats-cadres, avenants, facturation périodique et engagements.",STANDARD,Module Contract ; paramétrage requis,,
+"Gestion de tarifs complexes (ex : tarifs particuliers en dessous d’1 tonne, tarifs particuliers au-dessus d’1 tonne, tarif artisans, tarif négocié spécifique).",STANDARD,,,
+Gestion des devis,STANDARD,Transformation des devis en commandes de vente,,
+Gestion des devis et commandes clients,STANDARD,,,
+"Gestion des grilles tarifaires, remises et tarifs dégressifs",STANDARD,,,
+"Gestion des livraisons partielles, reliquats et livraisons directes",STANDARD,,,
+"Gestion des prix : Adapter ses offres de vente en fonction du pays de vente, en fonction de ses clients.
+Référencement des prix de vente, de la devise, gestion des promotions clients, gestion des tarifs spécifiques par client.
+Pouvoir paramétrer la TVA du pays.",STANDARD,"Paramétrage sur le client de la devise, de la liste de prix spécifique et de la position fiscale",TVA ; taxe sur la valeur ajoutée,
+Gestion des prix spéciaux fabricants et dérogations tarifaires,STANDARD,,,
+Gestion des reliquats automatique,STANDARD,Génération d’un bon de livraison partiel si la quantité n’est pas entièrement livrée,,
+"Gestion des remises commerciales, gestion des conditions spéciales pour certains clients",STANDARD,,,
+"Gestion des versions de devis, modèles, kits, accessoires et options",STANDARD,,,
+"Grilles tarifaires complexes (remises, quantité, période)",SPÉCIFIQUE,"Règles dédiées à cadrer pour les mécanismes avancés : cascade, panachage, cadeau et seuil",,Estim (jours): 3.0
+Historique des tarifs et de leurs causes,PARAMÉTRAGE,Champ motif à créer pour chaque évolution de tarif,,Estim (jours): 0.25
+info transporteur par défaut en fonction du client,STANDARD,,,
+La signature électronique du devis/ contrat active automatiquement la contrat,SPÉCIFIQUE,,,Estim (jours): 1.0
+Lancement automatique ou manuel d'OF depuis commande client,STANDARD,,,
+Le BE peut modifier la nomenclature au cours de la commande > c'est important que les achats aient l'information de la modification d'un article/ composants pour l'approvisionnement.,SPÉCIFIQUE,"Version de nomenclature, indicateur visible sur la commande et tableau de bord des commandes modifiées.",,Estim (jours): 0.5
+Le devis devient une affaire : une affaire chez eux comprend aussi bien la production que la gestion des temps de livraisons... Etcs,STANDARD,,,
+Lecture automatique des commandes clients par OCR,SPÉCIFIQUE,,OCR ; reconnaissance optique de caractères,
+les commerciaux utilisent des produits génériques sur les devis différents des produits pour la production,STANDARD,,,
+"Les heures de préparation/fabrication à l'atelier ne doivent pas être sélectionnées manuellement mais calculées par des abaques/formules (selon la longueur de rail, le nombre de groupes moteurs, renvois, etc.).",PARAMÉTRAGE,,,
+Lignes de devis : besoin réel sur les composants : à la vis / à l'écrou près,STANDARD,,,
+Livraison directement au client final : BR édité directement à l'adresse du client final,SPÉCIFIQUE,Nom et adresse récupérés sur la ligne de commande fournisseur pour les fusions.,,Estim (jours): 1.0
+Livraison directement au client final : suivi en générant BR à la SMAR (faux stock) puis BL à D2M,STANDARD,,bon de livraison ; BL,
+Livrer et facturer partiellement et suivre les reliquats et commandes en attente.,STANDARD,,,
+Mettre plusieurs contacts sur le devis,SPÉCIFIQUE,,,Estim (jours): 0.25
+Multi-représentants par client,SPÉCIFIQUE,Chaque représentant dispose de son propre taux.,,Estim (jours): chiffré plus haut
+obliger à passer par un devis dans certains cas à définir,SPÉCIFIQUE,Règle métier avec blocage du workflow.,,Estim (jours): 0.25
+Personnaliser le contenu et le chiffrage de la proposition avant de produire le PDF destiné au client.,STANDARD,"Lignes, quantités, prix, remises et textes modifiables ; PDF via modèle d’impression.",,
+Plusieurs configurateurs (On rentre le nombre de rail et aiguillage; cela compte le nb d'éléments),PARAMÉTRAGE,,,
+Pouvoir alimenter en standard les tarifs des clients divers du futur site web,SPÉCIFIQUE,"Solution envisagée : API ou connecteurs, par exemple via Make.",,Estim (jours): pas chiffré ici
+Pouvoir alimenter en standard les tarifs des clients référencés du futur site web,SPÉCIFIQUE,"Solution envisagée : API ou connecteurs, par exemple via Make.",,Estim (jours): pas chiffré ici
+Pouvoir attribuer des tarifs nets à des clients spécifiques,STANDARD,Liste de prix appliquée aux clients concernés.,,
+Pouvoir attribuer un niveau de remise à chaque client,PARAMÉTRAGE,Barème avec formule à paramétrer.,,Estim (jours): 0.5
+"Pouvoir éditer le devis avec : notre référence produit, la référence spécifique du client, le code douanier/pays d'origine, le poids",STANDARD,,,
+Pouvoir envoyer l'accusé de réception de commande par eMail depuis l'ERP avec traçabilité,SPÉCIFIQUE,Connecteur.,,Estim (jours): 2.0
+Pouvoir envoyer l'eMail de commande depuis l'ERP avec traçabilité,SPÉCIFIQUE,,,Estim (jours): pas chiffré ici
+Pouvoir envoyer le devis par eMail depuis l'ERP,STANDARD,,,
+Pouvoir gérer les codes clients de chaque référence,STANDARD,Catalogue client.,,
+Pouvoir gérer un conversion unité de vente et unité d'achat,STANDARD,Paramétrage requis.,,
+Pouvoir insérer des mentions systématiques dans les devis,STANDARD,,,
+"Pouvoir passer des commandes depuis le site web (pour un client référencé, à son tarif spécifique)",SPÉCIFIQUE,Solution envisagée : API ou connecteurs ; réservation de stock et calcul régulier des besoins nets.,,Estim (jours): pas chiffré ici
+Pouvoir rattacher des modèles de tarification par famille de produit et par typologie de client,STANDARD,"Créer et rattacher les listes de prix aux produits, catégories ou clients.",,
+Priorité de service (liée au client),PARAMÉTRAGE,"Champ priorité sur commande, valeur par défaut depuis le client, utilisé au tri de préparation.",,Estim (jours): 0.25
+"Procès-verbal de réception (signé client) déclenchant automatiquement la facture
+(totale ou partielle selon avancement).",PARAMÉTRAGE,Utilisation du BPM.,,Estim (jours): 0.5
+"Proforma + acompte pour les clients Dom-Tom, avec blocage de la commande avant envoi au WMS jusqu'au règlement de l'acompte",PARAMÉTRAGE,Édition proforma à créer ; statut et BPM à paramétrer pour le blocage avant WMS.,,Estim (jours): 0.1
+réception d'un BR par client facturé,STANDARD,,,
+Regroupement de plusieurs commandes sur un seul BL,STANDARD,,bon de livraison ; BL,
+Remises en cascade et panachage de gamme,SPÉCIFIQUE,Module spécifique proposé ; faisabilité par barèmes chaînés à tester.,,Estim (jours): 0.5
+Répercuter automatiquement et proportionnellement toute modification de quantité d’un ensemble sur ses sous-lignes de fournitures et prestations.,STANDARD,Avec gammes et nomenclatures.,,
+"Revues d'offres internes : Workflow de validation interne à plusieurs niveaux (technique, commercial et contractuel) avant l'émission du devis final au client.",PARAMÉTRAGE,Workflow BPM selon types de devis.,,Estim (jours): 0.5 | Estim (jours): 0.75
+"Saisir des Tarifs : Gestion des tarifs ventes avec spécificité (pouvoir paramétrer des fonctionnalités
+spécifiques : taux de remise individualisé...)",STANDARD,Listes de prix affectées par défaut aux clients ; remises ponctuelles possibles sur devis.,,
+"Sélectionner les prestations dans un catalogue et réutiliser des modèles adaptés au type de mission, par exemple une étude photovoltaïque en toiture ou au sol.",STANDARD,Catalogue de services et modèles de projet ou tâches choisis par l’utilisateur.,,
+Séparation BL par commande (exigence certains clients),STANDARD,,bon de livraison ; BL,
+Stats de vente,STANDARD,,,
+Suggérer accessoires et articles liés et proposer des lignes optionnelles sur les devis.,STANDARD,,,
+"Suivi des devis, relances automatiques et signature électronique",STANDARD,,,
+"Sur les lignes du devis, On peut choisir ce qui est compté dans le prix (optionnel),  ce qui est imprimé, et si le prix est optionnel",SPÉCIFIQUE,Ajout de champs.,,Estim (jours): 1.0
+Taux de commission posé sur la fiche client OU hérité du représentant,SPÉCIFIQUE,Taux remonté du représentant ; modifiable sur la commande ou une ligne produit.,,Estim (jours): 8.0
+Taux variable par couple représentant × type client × type produit,SPÉCIFIQUE,Code agent unique.,,Estim (jours): chiffré plus haut
+Tiers facturé = client ou différent du client de la commande,STANDARD,,,
+TNG / PVP (coefficient) et tarifs Dom-Tom / Belgique,PARAMÉTRAGE,Listes de prix par zone ; coefficient incluant le passage en TTC à cadrer.,,Estim (jours): 0.25
+Transformation des devis en commandes sans ressaisie,STANDARD,,,
+"Transformation en Commande : Passage automatique d'une offre gagnée en commande client avec propagation des données vers le dossier d'affaire, les achats et la production.",STANDARD,,,
+Transformer l’offre signée en commande et déclencher production / achats.,STANDARD,Règles de déclenchement à configurer.,,
+Transporteur dédié + délai de livraison par client,STANDARD,Onglet Livraison de la fiche client.,,
+"Typologies de projets : Prise en compte des spécificités de chiffrage selon le contrat : au forfait, clé en main, BPU (Bordereau de Prix Unitaires) et DPGF (Décomposition du Prix Global et Forfaitaire).",STANDARD,,,Estim (jours): Modules
+Validation des tarifs par workflow (devis et commande),PARAMÉTRAGE,Validation avant confirmation si prix ou remise franchit un seuil ; règles à préciser.,,Estim (jours): 0.5
+Validation par l'équipe support (si applicable),STANDARD,Sur le devis : autorisations paramétrables selon critères pour bloquer la finalisation et permettre la validation par le support.,,
+Vente à l'export sans TVA,STANDARD,,TVA ; taxe sur la valeur ajoutée,
+Vente au comptoir avec espèces ou CB par TPE (émission de factures),STANDARD,,,
+Vente de produit et de prestation,STANDARD,,,
+ventes de packs de produits,STANDARD,,,
+Vérification stock disponible à la confirmation de commande,STANDARD,,,
+"Vue 360° client : historique devis, commandes, expéditions",STANDARD,,,
+À CLASSER,,,,
+Base de calcul paramétrable,SPÉCIFIQUE,"Pourcentage HT ; déductions possibles des droits, ristournes et frais de port si franco.",,Estim (jours): chiffré plus haut
+Deux états distincts à produire,SPÉCIFIQUE,Commissions à verser sur factures réglées pendant la période ; commissions restant à verser sur factures non réglées. Rattachement à la période d’encaissement.,,Estim (jours): chiffré plus haut

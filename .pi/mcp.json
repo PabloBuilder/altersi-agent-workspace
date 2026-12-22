@@ -4,7 +4,7 @@
       "command": "node",
       "args": [
         "--use-system-ca",
-        "C:/Users/Pablo/Documents/Alter-si/AgenticAxelor/dist/index.js"
+        "g:/doc/Ecole/professional/Alter-si/AgenticAxelor/dist/index.js"
       ]
     },
     "axelor-lookup": {

@@ -67,54 +67,32 @@ The following describes the user's supplied source and screenshot, not a generic
 
 The supplied screenshot is a visual reference for composition, not proof of font fidelity in every environment. In particular, visible text rendering can differ when fonts are substituted. Reproduce the actual source geometry and inspect rendering on the target system.
 
-## Creative content slides & Anti-Monotony Rule
+## Design philosophy & optional composition patterns
 
-**CRITICAL ANTI-MONOTONY RULE**: Never repeat the exact same card layout across consecutive slides. Varying layouts and incorporating background assets is mandatory to maintain executive engagement and deliver high-value presentations.
+Treat this file as an **art direction**, not a mandatory block template. Let the message dictate the layout — never force specific blocks, cards, arrows, or decorations onto every slide.
 
-### Mandatory Asset Integration
-1. **Background Organic Shapes (Never a bare clinical white canvas)**:
-   - Every content slide MUST integrate at least one bundled organic backdrop shape (`image1.png`, `image2.png`, `image7.png`, `image9.png`) positioned in an edge or corner (e.g. `(7.5, 3.2, 2.5, 2.3)` inches), slightly cropped by the slide boundary.
-2. **Iconic 3D White Illustrations**:
-   - The white dimensional illustrations in `assets/icon assets/` are signature brand assets. Use them prominently on key commercial, technical and conclusion slides:
-     - `image19.png` (3D Robot) for AI agent capabilities.
-     - `image12.png` (3D Clipboard) for rules, framing, and governance.
-     - `image20.png` (3D Rocket) for quick wins and immediate results.
-     - `image18.png` (3D Handshake) for partnership, trust, and Alter-SI value proposition.
-     - `image15.png` (3D Lightbulb) for business use cases and ROI.
-   - Placement pattern: Place the 3D illustration overlapping the top edge of rounded cards (as demonstrated on Slide 4 of the template), or anchored dynamically on a hero block.
+### Core Principles
+- **Content-first hierarchy**: Choose the lightest structure that makes the slide's single core idea instantly scannable.
+- **Anti-monotony**: Avoid repeating the exact same layout across consecutive slides; vary rhythm naturally (e.g., editorial text, visual split, data/table, timeline, key metric, structured blocks) to match each slide's purpose.
+- **Generous whitespace**: Keep slides open and breathable. Negative space is part of the brand look.
+- **Subordinate brand accents**: Keep decorative graphics secondary to the message.
 
-### Repertoire of Validated Alter-SI Compositions
-Alternate deliberately among these 5 proven patterns across a deck:
-1. **The Iconic 3D Triptych (Slide 4 of Template)**:
-   - 3 tall vertical cards side-by-side (`w=2.85`, `h=2.45`, `top=1.85`).
-   - Each card is topped with an overlapping 3D white illustration (`image12.png`, `image19.png`, `image20.png`).
-   - Corner organic shape (`image1.png`) at bottom-right.
-   - Ideal for: 3 core promises, 3 offerings, 3 strategic pillars.
-2. **Asymmetric Hero + Stack**:
-   - Left: 1 prominent Hero Card (`w=4.20`, `h=2.80`) featuring the primary value message with an embedded 3D illustration.
-   - Right: 3 stacked horizontal compact cards (`w=4.60`, `h=0.85` each) detailing supporting factors.
-   - Corner organic shape (`image7.png`).
-   - Ideal for: Deep-dive topics, Architecture, Methodology.
-3. **Contrast Split-Screen (Before/After or Incompatible Worlds)**:
-   - 2 large cards side-by-side (`w=4.40`, `h=2.75` each) with distinct border weights and colors:
-     - Left: Warning / Danger / Unframed approach (Warm off-white with Burgundy `773344` border).
-     - Right: Serenity / Alter-SI integrated approach (Warm off-white with Deep Teal `115B6C` border, accented with `image18.png` Handshake icon).
-   - Ideal for: Problem vs Solution, Commercial differentiation, Deterministic vs Probabilistic.
-4. **Linear Step Flow / Cascade (Domino Effect)**:
-   - 4 horizontal step cards (`w=2.12`, `h=2.55`) connected by directional arrows (`Right Arrow` shape).
-   - Progressive border colors showing escalation (Teal ➔ Burgundy).
-   - Ideal for: Causal chains, Process flows, Error propagation.
-5. **Security Shield / 4 Quadrants**:
-   - 2 thematic columns of paired horizontal cards (`w=4.40`, `h=1.35`), each addressing a specific layer (e.g. Tools vs Access, Permissions vs Audit).
-   - Accented with `image2.png` (Burgundy organic shape) and `image12.png` (Clipboard/Audit icon).
+### Optional Asset Usage
+- **Organic background shapes** (`image1.png`, `image2.png`, `image7.png`, `image9.png`, etc.): Available to warm up a canvas or anchor a corner slightly cropped by the slide edge. Optional — leave a slide clean if it already feels balanced.
+- **3D white illustrations** (`assets/icon assets/`): Signature accents to use sparingly when the metaphor directly fits the content (e.g. `image19.png` AI/robot, `image12.png` framing/audit, `image20.png` launch/results, `image18.png` partnership, `image15.png` ideas/use cases). Do not force them as default decoration.
 
-### Card Micro-Typography & Scannability Contract
-- **Never write long continuous prose or dense text walls inside cards.**
-- Every card must follow this exact atomic anatomy:
-  1. `Category Tag`: 9pt uppercase bold in Burgundy (`773344`).
-  2. `Display Title`: 12.5-14pt in Changa One Deep Teal (`115B6C`).
-  3. `Bullets`: Maximum 2 concise bullets per card formatted as `• Bold keyword : 10-15 word punchy explanation`.
-- **Takeaway Callout Banner**: Include a rounded rectangle banner at the bottom (`top=4.50-4.55`, `w=9.10`, `h=0.72-0.75`) with a sequence arrow synthesis (`Step A ➔ Step B ➔ Outcome`).
+### Optional Pattern Repertoire
+Use these as inspiration when they fit the message — never as a fixed checklist or rigid coordinate grid:
+- **3-Column Triptych** (echoes Slide 4): Useful for 3 parallel pillars, offerings, or steps; optionally accented with matching 3D illustrations.
+- **Asymmetric Hero + Stack**: One focal statement paired with concise supporting points (good for deep dives or architecture).
+- **Contrast Split-Screen**: Two side-by-side panels highlighting opposites (e.g., Before/After, Problem/Solution) using subtle Burgundy vs. Deep Teal accents.
+- **Linear Flow / Cascade**: Sequential stages linked with directional arrows — use **only** when illustrating a genuine process, causal chain, or escalation.
+- **Quadrants / Grid**: Compact grouped dimensions (e.g., governance layers, 2×2 comparisons).
+- **Editorial / Data / Timeline**: Freeform headline + concise body, big KPI callouts, clean tables/charts styled in the palette, or horizontal timelines (echoes Slide 6).
+
+### Scannability & Component Guidelines
+- Avoid dense prose walls; favor clear titles, short keywords, and tight supporting points (adapt typography and structure to the content rather than forcing a single card formula on every slide).
+- **Bottom banners & arrows are optional, never default**: Do **not** systematically add a bottom callout banner or `Step A ➔ Step B ➔ Outcome` arrow bar. Only include a synthesis footer or arrow sequence when the slide explicitly calls for a takeaway summary or a linear flow.
 
 ## Composition guide
 
