@@ -9,4 +9,7 @@ Use when a workflow selects, moves, uploads or verifies documents in Drive or Ax
 - On the examined Axelor installation `Accept: application/pdf` returned 406 with an empty body while `Accept: */*` worked. Verify the target installation; distinguish HTTP download failure from a genuine hash mismatch.
 - An existing attachment search helps reuse but cannot alone prevent concurrent duplicate uploads. See [recovery and idempotence](recovery-idempotence.md).
 
+- Send upload headers as an array of individual header parameters, not one expression string in `headerParameters.parameters`: on the tested n8n, the string form silently dropped the `X-File-*` headers while the array form delivered name/type/offset/exact size and bytes. Require the exact byte size from Drive metadata before sending.
+- If the connector `addAttachments` step fails after `uploadFile` created the MetaFile (observed silent/400 failure with the file created), fall back to a direct REST create of MetaAttachment (`objectName`, `objectId`, `metaFile.id`) prepared in a Code node. Verify by downloading the linked MetaFile and comparing SHA-256 with the source bytes.
+
 Sources: [lessons learned §§18–19](../../../docs/retour-experience-axelor-n8n-factures.md); [Axelor API cheatsheet](../../../docs/axelor-api-cheatsheet.md). For document interpretation see [documents and OCR](documents-ocr.md).

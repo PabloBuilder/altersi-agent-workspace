@@ -4,12 +4,19 @@
       "command": "node",
       "args": [
         "--use-system-ca",
-        "g:/doc/Ecole/professional/Alter-si/AgenticAxelor/dist/index.js"
+        "C:/Users/Pablo/Documents/Alter-si/AgenticAxelor/dist/index.js"
       ]
     },
     "axelor-lookup": {
       "url": "http://ia.alter-si.com:8790/mcp",
-      "description": "Recherche et lecture du code source Axelor"
+      "description": "Recherche et lecture du code source Axelor",
+      "exposure": "deferred",
+      "toolExposure": {
+        "code_search": "direct",
+        "code_resolve": "direct",
+        "code_read": "direct",
+        "code_refs": "direct"
+      }
     },
     "google-alter-si": {
       "url": "https://google-mcp.alter-si.com/mcp",
@@ -23,6 +30,14 @@
       },
       "description": "Talkspirit MCP (Holacratie, gouvernance, triage, publications, salons, membres)",
       "enabled": false
+    },
+    "n8n": {
+      "url": "https://automation.alter-si.fr/mcp-server/http",
+      "headers": {
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI0YTVkODM0My04MTk5LTQxOGUtYTlkZS1jYjIxODVhMThjYzAiLCJpc3MiOiJuOG4iLCJqdGkiOiJhZWExMDZhZC01M2EwLTRiMWEtYTczYy0yMTMyMGQ3MTgyNGQiLCJpYXQiOjE3OTgwMjI5NTgsImF1ZCI6Im1jcC1zZXJ2ZXItYXBpIn0.APnIIf_xqVmLNbr-ox6Q4WfFclAntYc2Ju9ACmKWU70"
+      },
+      "description": "Serveur MCP natif n8n",
+      "type": "http"
     }
   }
 }

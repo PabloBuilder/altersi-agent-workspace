@@ -9,7 +9,9 @@ disable-model-invocation: true
 
 ## Role references
 
-For delegated first-pass work, read [first-grid instructions](references/premiere-grille.md). For delegated targeted verification, read [line-verification instructions](references/verification-lignes.md). The [agent handoff contract](references/echanges-agents.md) defines temporary identities, assignments and response formats. Detailed business rules are in [business rules](references/regles-metier.md); the orchestration and delivery requirements here remain authoritative.
+The agent instructions are already included in this skill's `references/` subdirectory: [first-grid instructions](references/premiere-grille.md) and [line-verification instructions](references/verification-lignes.md). Pass these files to the respective agents; do not ask the user to provide them. The [agent handoff contract](references/echanges-agents.md) defines temporary identities, assignments and response formats. Detailed business rules are in [business rules](references/regles-metier.md); the orchestration and delivery requirements here remain authoritative.
+
+These instruction files are distinct from the native Pendant runtime profiles `grille-premiere-passe` and `grille-verification` required below. Their presence does not register those profiles. If a launch reports a profile unavailable, accurately report that the runtime profile is unavailable—not that its instruction file is missing. Check the active Pendant profile configuration and, when authorized and feasible, configure the missing profiles or ask for a settings reload before retrying. Do not silently substitute a different profile or change the required model or reasoning level.
 
 The nine-column schema and permitted availability verdicts below are mandatory unless the user explicitly requests a different format. Never substitute a self-designed layout, `Partielle`, or one row per source bullet merely to simplify output. A failed or skipped final validation blocks delivery; correct and rerun it first.
 

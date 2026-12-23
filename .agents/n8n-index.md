@@ -1,6 +1,6 @@
 # n8n Operational Index
 
-Use the installed external n8n CLI for workflows and execution diagnosis. It is not an MCP server and does not use the Axelor Bridge. For n8n operations, read and follow [n8n-axi knowledge](knowledge/n8n-axi/index.md) for CLI commands and task-specific references; the safeguards in this index remain applicable.
+Use the installed external n8n CLI for workflows and execution diagnosis. It is not an MCP server and does not use the Axelor Bridge. When configured on the Pi side, the agent may also have native MCP n8n access (`mcp__n8n`): it can only operate workflows with MCP access enabled, under the same safeguards as the CLI; keep the CLI as fallback when an MCP tool is unavailable. For n8n operations, read and follow [n8n-axi knowledge](knowledge/n8n-axi/index.md) for CLI commands and task-specific references; the safeguards in this index remain applicable.
 
 Use the [lessons learned](docs/retour-experience-axelor-n8n-factures.md) selectively before designing changes or repeating tests. It distinguishes live evidence, local simulations and unresolved limits; historical evidence does not prove the current state or grant permission. Environment-specific IDs remain in `Work_data/`.
 

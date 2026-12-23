@@ -130,7 +130,7 @@ each dwarf all of this).
 | Webhook payload unreachable | It is under `{{ $json.body.x }}` — see [`expressions.md`](expressions.md) |
 | Expressions render as literal text | Missing `{{ }}`, or missing the `=` prefix on the parameter value |
 | Node runs per item, you wanted once | *Execute Once* in node settings, or aggregate upstream |
-| 401 / 403 on an API node | Credential missing or wrong. Credentials **cannot** be created through the API — the id must already exist in the instance |
+| 401 / 403 on an API node | First distinguish edge-proxy 403 (answered before n8n itself — check VPN/IP allow-list, do not regenerate the key) from API 401/403 returned by the target service (credential missing or wrong; credentials **cannot** be created through the API — the id must already exist in the instance) |
 | Loop body runs only once | SplitInBatches wired to `main[0]` instead of `main[1]` |
 | Data lost after the loop | `.all()` only returns the last batch — accumulate via `$getWorkflowStaticData('global')` |
 | Wrong branch data after a Merge | Anchor the convergence with a named NoOp |

@@ -303,3 +303,8 @@ of a NoOp, to normalise both into one shape.
 - [`workflow-patterns.md`](workflow-patterns.md) — where these expressions sit in a graph
 - [`error-handling.md`](error-handling.md) — error branches and retries
 - [`node-catalog.md`](node-catalog.md) — exact `type` / `typeVersion` per node
+
+## Complex request bodies: prepare in Code, send verbatim
+
+- Build multi-hundred-line request bodies (Axelor actions, REST saves) in a Code node and pass the validated JSON string to the HTTP node. Embedding the same logic as one giant expression in `jsonBody` can fail only on the installed runtime with `The value in the JSON Body field is not valid JSON`, even when the expression compiles and runs locally.
+- Fail in the Code node before any request is sent if the prepared body is missing or not a non-empty string; the HTTP node should only reference the prepared field.

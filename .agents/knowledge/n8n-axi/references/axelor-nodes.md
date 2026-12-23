@@ -94,6 +94,8 @@ params:
     uploadIds: ={{ $json.fileId }}
 ```
 
+> **Observed failure (2026-12-23, installed connector):** `addAttachments` can fail after `uploadFile` has created the MetaFile, leaving the record without its attachment. Prefer a direct REST MetaAttachment create (see [files and Drive](files-drive.md)) and verify the linked bytes by download/hash before continuing.
+
 ### C. Generic REST Call (`resource: generic`, `operation: makeApiCall`)
 Bypasses `OneToMany` limitation while keeping automated `axelorApi` authentication:
 ```yaml
